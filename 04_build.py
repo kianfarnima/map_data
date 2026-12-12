@@ -1,14 +1,55 @@
-"""Build final datasets for Tehran District 22 from OSM extract."""
+"""Build final datasets for the configured Tehran district from the OSM extract."""
 import json
 import math
 import csv
 import html
 from collections import Counter, defaultdict
 from shapely import wkt
-from shapely.geometry import Point, mapping
+from shapely.geometry import Point, mapping, shape
 
-poly = wkt.loads(open("data/boundary_22.wkt").read())
+CFG = json.load(open("data/config.json"))
+SLUG = CFG["slug"]
+TITLE = CFG["title_fa"]
+BBOXINFO = json.load(open("data/bbox.json"))
+DISTRICT_ID = BBOXINFO.get("osm_id", "")
+poly = wkt.loads(open("data/boundary.wkt").read())
 MINX, MINY, MAXX, MAXY = poly.bounds
+
+NEIGH = []  # (name, level, geometry, share of the polygon inside the district %)
+for f in json.load(open("data/areas.geojson"))["features"]:
+    lvl = str(f["properties"].get("level", ""))
+    if lvl == "9":  # the district polygon itself is the study area
+        continue
+    p = f["properties"]
+    NEIGH.append((p.get("name", ""), lvl, shape(f["geometry"]),
+                  float(p.get("share_pct", 100) or 100)))
+
+
+def area_of(lon, lat):
+    """Neighbourhood name, level and how it was assigned for a point.
+
+    A point on a shared border is covered by more than one polygon. Prefer a
+    polygon that lies inside the district over a small part of a neighbour from
+    another district, then take the smallest polygon.
+    """
+    p = Point(lon, lat)
+
+    def pick(cands):
+        cands.sort(key=lambda n: (0 if n[3] >= 50 else 1, n[2].area, n[0]))
+        return cands[0]
+
+    nb = [n for n in NEIGH if n[1] == "11" and n[2].covers(p)]
+    if nb:
+        best = pick(nb)
+        return best[0], best[1], ("داخل محله" if len(nb) == 1 else "هم‌پوشانی مرزها")
+    zone = [n for n in NEIGH if n[1] == "10" and n[2].covers(p)]
+    if zone:
+        best = pick(zone)
+        return best[0], best[1], "ناحیه (بدون محله)"
+    near = min(NEIGH, key=lambda n: n[2].distance(p))
+    if near[2].distance(p) * 111320 <= 200:
+        return near[0], near[1], "نزدیک‌ترین محله"
+    return "", "", "خارج از محدوده محله‌ها"
 
 # ---------------------------------------------------------------- categories
 FOOD = {"restaurant", "fast_food", "cafe", "food_court", "ice_cream", "bar", "pub",
@@ -181,7 +222,7 @@ def load(path):
             continue
         if not poly.contains(Point(lon, lat)) and not poly.touches(Point(lon, lat)):
             continue
-        if t.get("__osm") == "relation/6729506":
+        if t.get("__osm") == DISTRICT_ID:
             continue
         recs.append(t)
     return recs
@@ -196,10 +237,22 @@ rows = []
 for t in allrecs:
     group, sub = classify(t)
     name = gname(t)
+    nb = t.get("addr:subdistrict") or t.get("addr:district") or ""
+    nb_level = ""
+    nb_match = ""
+    if nb and (nb.isdigit() or nb.strip() in ("۱۱", "11")):
+        nb = ""
+    if nb:
+        nb_match = "برچسب آدرس"
+    else:
+        nb, nb_level, nb_match = area_of(t["__lon"], t["__lat"])
     row = {
         "osm_id": t["__osm"],
         "name": name,
         "name_en": t.get("name:en", ""),
+        "neighborhood": nb,
+        "neighborhood_level": nb_level,
+        "neighborhood_match": nb_match,
         "group": group,
         "category": lab(sub),
         "category_raw": sub or "",
@@ -257,6 +310,7 @@ for line in open("data/raw_roads.jsonl"):
             continue
         ln = round(ln * inside / len(pts))
     streets.append({"name": t.get("name", ""), "name_en": t.get("name:en", ""),
+                    "neighborhood": area_of(mid[0], mid[1]),
                     "type": lab(t.get("highway", "")), "highway": t.get("highway", ""),
                     "length_m": ln, "lanes": t.get("lanes", ""), "surface": t.get("surface", ""),
                     "oneway": t.get("oneway", ""), "maxspeed": t.get("maxspeed", ""),
@@ -274,7 +328,8 @@ for s in streets:
     slen[s["name"]] += s["length_m"]
     scnt[s["name"]] += 1
 
-TOP = ["name", "name_en", "group", "category", "category_raw", "lat", "lon", "has_name",
+TOP = ["name", "name_en", "neighborhood", "neighborhood_level", "neighborhood_match",
+       "group", "category", "category_raw", "lat", "lon", "has_name",
        "addr:street", "addr:housenumber", "addr:postcode", "phone", "mobile",
        "contact:phone", "website", "contact:website", "email", "contact:email",
        "opening_hours", "operator", "brand", "cuisine", "capacity", "wheelchair",
@@ -282,14 +337,14 @@ TOP = ["name", "name_en", "group", "category", "category_raw", "lat", "lon", "ha
        "wikipedia", "wikidata", "internet_access", "outdoor_seating", "takeaway",
        "delivery", "area_m2", "osm_id", "other_tags"]
 
-with open("out/region22_pois.csv", "w", newline="", encoding="utf-8-sig") as f:
+with open(f"out/{SLUG}_pois.csv", "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=TOP, extrasaction="ignore")
     w.writeheader()
     for r in rows:
         w.writerow(r)
 
-with open("out/region22_streets.csv", "w", newline="", encoding="utf-8-sig") as f:
-    w = csv.DictWriter(f, fieldnames=["name", "name_en", "type", "highway", "length_m",
+with open(f"out/{SLUG}_streets.csv", "w", newline="", encoding="utf-8-sig") as f:
+    w = csv.DictWriter(f, fieldnames=["name", "name_en", "neighborhood", "type", "highway", "length_m",
                                       "lanes", "surface", "oneway", "maxspeed", "bridge",
                                       "tunnel", "lat", "lon", "osm_id"],
                        extrasaction="ignore")
@@ -299,21 +354,32 @@ with open("out/region22_streets.csv", "w", newline="", encoding="utf-8-sig") as 
 
 # GeoJSON
 feats = [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [r["lon"], r["lat"]]},
-          "properties": {k: r.get(k, "") for k in ("name", "name_en", "group", "category",
-                                                   "category_raw", "phone", "website",
-                                                   "opening_hours", "osm_id")}}
+          "properties": {k: r.get(k, "") for k in ("name", "name_en", "neighborhood",
+                                                   "neighborhood_level", "neighborhood_match", "group",
+                                                   "category", "category_raw", "phone", "website",
+                                                   "opening_hours", "addr:street", "osm_id")}}
          for r in rows]
 feats.append({"type": "Feature",
               "geometry": {"type": "Polygon", "coordinates": [list(map(list, poly.exterior.coords))]},
-              "properties": {"name": "منطقه ۲۲ تهران", "kind": "boundary"}})
+              "properties": {"name": TITLE, "kind": "boundary"}})
 json.dump({"type": "FeatureCollection", "features": feats},
-          open("out/region22_pois.geojson", "w"), ensure_ascii=False)
+          open(f"out/{SLUG}_pois.geojson", "w"), ensure_ascii=False)
 
+nb_count = Counter(r["neighborhood"] or "(خارج از محله‌های نام‌دار)" for r in rows)
 stats = {
+    "title": TITLE,
+    "slug": SLUG,
+    "district": CFG["district"],
+    "boundary_osm": DISTRICT_ID,
+    "area_km2": BBOXINFO.get("area_km2"),
+    "neighborhoods": [{"name": n, "n": c} for n, c in nb_count.most_common()],
     "total": len(rows),
     "named": sum(1 for r in rows if r["name"]),
     "groups": dict(gcount.most_common()),
     "cats": [{"group": g, "cat": c, "n": n} for (g, c), n in ccount.most_common()],
+    "neighborhood_areas": json.load(open("data/areas_meta.json")),
+    "neighborhood_skipped": len(json.load(open("data/areas_skipped.json"))),
+    "match_kinds": dict(Counter(r["neighborhood_match"] for r in rows).most_common()),
     "streets": len(streets),
     "street_names": len(slen),
     "top_streets": sorted(slen.items(), key=lambda x: -x[1])[:25],

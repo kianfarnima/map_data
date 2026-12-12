@@ -1,0 +1,3392 @@
+relations: 3735
+level 11 polygons: 18, union in district 12.084 km2 of 12.084 km2 (100.0%)
+sum of polygon shares: 12.084 km2 (overlap if larger)
+
+lvl  name                             full   in-dst   share parts
+10   ناحیه ۳                         3.681    3.681  100.0%     1
+10   ناحیه ۴                         2.820    2.820  100.0%     1
+10   ناحیه ۲                         2.815    2.815  100.0%     1
+10   ناحیه ۱                         2.768    2.768  100.0%     1
+11   حر                              1.184    1.184  100.0%     1
+11   شیخ هادی                        1.156    1.156  100.0%     1
+11   منیریه                          1.003    1.003  100.0%     1
+11   آذربایجان                       0.924    0.924  100.0%     1
+11   امیریه                          0.834    0.834  100.0%     1
+11   هلال احمر                       0.786    0.786  100.0%     1
+11   فلسطین - انقلاب                 0.688    0.688  100.0%     1
+11   انبار نفت                       0.659    0.659  100.0%     1
+11   مخصوص                           0.608    0.608  100.0%     1
+11   فروزش - امیر بهادر              0.562    0.562  100.0%     1
+11   عباسی                           0.532    0.532  100.0%     1
+11   خرمشهر                          0.489    0.489  100.0%     1
+11   اسکندری                         0.482    0.482  100.0%     1
+11   آگاهی                           0.469    0.469  100.0%     1
+11   جمالزاده                        0.468    0.468  100.0%     1
+11   جمهوری                          0.449    0.449  100.0%     1
+11   قلمستان - براداران جوادیان      0.417    0.417  100.0%     1
+11   راه آهن                         0.373    0.373  100.0%     1
+9    منطقه ۱۱ شهر تهران             12.084   12.084  100.0%     1
+
+skipped relations: 3361
+   relation/8040883 گرجیان 11 rings stay open
+   relation/8040905 محمود آباد 11 rings stay open
+   relation/8055780 محراب 11 rings stay open
+   relation/8321553 شهرک دانشگاه تهران 11 rings stay open
+   relation/8321554 شهرک کوهسار 11 rings stay open
+   relation/8321555 المهدی - سیمون بولیوار 11 rings stay open
+   relation/8321556 مهران - پیامبر 11 rings stay open
+   relation/8321557 شهر زیبا 11 rings stay open
+   relation/8321558 زیبادشت 11 rings stay open
+   relation/8321559 اندیشه - جوانمردان 11 rings stay open
+   relation/8321560 کن 11 rings stay open
+   relation/8321561 بهاران 11 rings stay open
+   relation/8321562 کوهسار 11 rings stay open
+   relation/8321563 فرحزاد 11 rings stay open
+   relation/8321564 مراد آباد 11 rings stay open
+   relation/8321565 شهرک نفت - سیمون بولیوار 11 rings stay open
+   relation/8321566 پرواز 11 rings stay open
+   relation/8321567 شهرابی 11 rings stay open
+   relation/8321569 نبی اکرم 11 rings stay open
+   relation/8321570 فرزانه 11 rings stay open
+   relation/8321571 شکیبا 11 rings stay open
+   relation/8321572 شیوا 11 rings stay open
+   relation/8321580 صد دستگاه 11 rings stay open
+   relation/8321582 پرستار 11 rings stay open
+   relation/8321583 ابوذر 11 rings stay open
+   relation/8321584 دهقان - کوکاکولا 11 rings stay open
+   relation/8321596 اشراقی 11 rings stay open
+   relation/8321597 اسلام آباد - والفجر 11 rings stay open
+   relation/8321598 بلوار ابوذر - آهنگ 11 rings stay open
+   relation/8321599 بروجردی - دهقان 11 rings stay open
+   relation/8321614 عباس آباد شهر ری 11 rings stay open
+   relation/8321615 تقی آباد 11 rings stay open
+   relation/8321616 امین آباد 11 rings stay open
+   relation/8321617 علایین 11 rings stay open
+   relation/8321618 محله استخر شهرری 11 rings stay open
+   relation/8321619 هاشم آباد شهر ری 11 rings stay open
+   relation/8321620 ولی آباد 11 rings stay open
+   relation/8321621 سرتخت 11 rings stay open
+   relation/8321622 اقدسیه شهرری 11 rings stay open
+   relation/8321623 فیروز آبادی 11 rings stay open
+   relation/8321624 شهید غیوری 11 rings stay open
+   relation/8321692 باغ فیض 11 rings stay open
+   relation/8321696 صفاییه 11 rings stay open
+   relation/8321698 ظهیر آباد 11 rings stay open
+   relation/8321699 حمزه آباد 11 rings stay open
+   relation/8321700 شهید بهشتی 11 rings stay open
+   relation/8321703 سازمان آب 11 rings stay open
+   relation/8321704 ارم 11 rings stay open
+   relation/8321706 فردوس 11 rings stay open
+   relation/8321707 شهرک پرواز 11 rings stay open
+   relation/8321708 سازمان برنامه جنوبی 11 rings stay open
+   relation/8321710 سیزده آبان 11 rings stay open
+   relation/8321719 شاد آباد 11 rings stay open
+   relation/8321720 شهرک فرهنگیان 11 rings stay open
+   relation/8321722 اکباتان 11 rings stay open
+   relation/8321723 سعید آباد 11 rings stay open
+   relation/8321724 یافت آباد جنوبی 11 rings stay open
+   relation/8321725 هفده شهریور 11 rings stay open
+   relation/8321726 شهرک امام خمینی 11 rings stay open
+   relation/8321728 هاشم آباد 11 rings stay open
+   relation/8321729 شهرک رضویه 11 rings stay open
+   relation/8321730 مسعودیه 11 rings stay open
+   relation/8321732 شهید رجایی 11 rings stay open
+   relation/8321733 صاحب الزمان 11 rings stay open
+   relation/8321750 تاکسیرانی 11 rings stay open
+   relation/8321756 افسریه شمالی 11 rings stay open
+   relation/8321757 آهنگ 11 rings stay open
+   relation/8321764 مشیریه 11 rings stay open
+   relation/8321765 ویلاشهر 11 rings stay open
+   relation/8321766 شهرک غزالی 11 rings stay open
+   relation/8321767 شهرک آزادی 11 rings stay open
+   relation/8321768 ورزشگاه آزادی 11 rings stay open
+   relation/8321769 شهرک صدرا 11 rings stay open
+   relation/8321770 سرو آزاد 11 rings stay open
+   relation/8321771 شهرک شهید باقری 11 rings stay open
+   relation/8321772 گلستان 11 rings stay open
+   relation/8321773 دهکده المپیک 11 rings stay open
+   relation/8321774 آبشار تهران 11 rings stay open
+   relation/8321775 شهران شمالی 11 rings stay open
+   relation/8321778 فرودگاه مهرآباد 11 rings stay open
+   relation/8321779 چیتگر 11 rings stay open
+   relation/8321780 دریاچه 11 rings stay open
+   relation/8321781 شهرک استقلال 11 rings stay open
+   relation/8321782 خلیج فارس 11 rings stay open
+   relation/8321786 پیروزی 11 rings stay open
+   relation/8321787 نیروی هوایی 11 rings stay open
+   relation/8321794 وحیدیه 11 rings stay open
+   relation/8321795 وردآورد 11 rings stay open
+   relation/8321796 شهرک دانشگاه شریف 11 rings stay open
+   relation/8321798 حافظیه 11 rings stay open
+   relation/8321799 شورا 11 rings stay open
+   relation/8321801 زرکش 11 rings stay open
+   relation/8321802 تسلیحات 11 rings stay open
+   relation/8321804 میدان امامت 11 rings stay open
+   relation/8321805 فدک 11 rings stay open
+   relation/8321806 کرمان 11 rings stay open
+   relation/8321808 هفت حوض 11 rings stay open
+   relation/8321809 مدائن 11 rings stay open
+   relation/8321810 آشتیانی 11 rings stay open
+   relation/8321811 شهرک زینبیه 11 rings stay open
+   relation/8321812 دردشت 11 rings stay open
+   relation/8321813 حصارک 11 rings stay open
+   relation/8321814 شاهین - مخبری 11 rings stay open
+   relation/8321815 جنت آباد مرکزی 11 rings stay open
+   relation/8321816 پونک 11 rings stay open
+   relation/8321817 ایوانک 11 rings stay open
+   relation/8321819 شهرک قدس 11 rings stay open
+   relation/8321820 درختی 11 rings stay open
+   relation/8321821 شهرک مخابرات 11 rings stay open
+   relation/8321822 شهرک بوعلی 11 rings stay open
+   relation/8321823 آسمان 11 rings stay open
+   relation/8321826 آرارات 11 rings stay open
+   relation/8321827 سعادت آباد 11 rings stay open
+   relation/8321828 نمایشگاه بین المللی 11 rings stay open
+   relation/8321829 درکه 11 rings stay open
+   relation/8321830 اوین 11 rings stay open
+   relation/8321831 محمودیه 11 rings stay open
+   relation/8321834 ونک 11 rings stay open
+   relation/8321835 میرداماد 11 rings stay open
+   relation/8321837 بنی‌هاشم 11 rings stay open
+   relation/8321838 حسینیه ارشاد - قبا 11 rings stay open
+   relation/8321839 قلهک 11 rings stay open
+   relation/8321840 کاوه 11 rings stay open
+   relation/8321841 باغ فردوس 11 rings stay open
+   relation/8321842 زرگنده 11 rings stay open
+   relation/8321843 جردن - پارک ملت 11 rings stay open
+   relation/8321844 الهیه 11 rings stay open
+   relation/8321845 تجریش 11 rings stay open
+   relation/8321846 قیطریه 11 rings stay open
+   relation/8321847 دروس 11 rings stay open
+   relation/8321848 اختیاریه 11 rings stay open
+   relation/8321849 پاسداران - ضرابخانه 11 rings stay open
+   relation/8321850 هروی - حسین آباد 11 rings stay open
+   relation/8321851 حکمت 11 rings stay open
+   relation/8321852 چیذر 11 rings stay open
+   relation/8321853 دیباجی - فرمانیه 11 rings stay open
+   relation/8321854 اقدسیه 11 rings stay open
+   relation/8321855 ولنجک 11 rings stay open
+   relation/8321856 زعفرانیه 11 rings stay open
+   relation/8321857 دربند 11 rings stay open
+   relation/8321858 گلاب دره 11 rings stay open
+   relation/8321859 امام زاده قاسم 11 rings stay open
+   relation/8321860 جماران 11 rings stay open
+   relation/8321861 نیاوران 11 rings stay open
+   relation/8321862 کاشانک 11 rings stay open
+   relation/8321863 شمس آباد 11 rings stay open
+   relation/8321864 نیروی دریایی 11 rings stay open
+   relation/8321865 شهرک گلها 11 rings stay open
+   relation/8321866 داراباد 11 rings stay open
+   relation/8321867 شهرک نفت (البرز) 11 rings stay open
+   relation/8321868 شهرک محلاتی 11 rings stay open
+   relation/8321869 سوهانک 11 rings stay open
+   relation/8321870 ازگل 11 rings stay open
+   relation/8321871 لویزان - شیان 11 rings stay open
+   relation/8321872 نارمک 11 rings stay open
+   relation/8321873 شمیران نو 11 rings stay open
+   relation/8321874 علم و صنعت 11 rings stay open
+   relation/8321875 اوقاف 11 rings stay open
+   relation/8321876 سرخه حصار 11 rings stay open
+   relation/8321877 قاسم آباد شیان 11 rings stay open
+   relation/8321878 قنات کوثر 11 rings stay open
+   relation/8321879 تهران پارس 11 rings stay open
+   relation/8321880 مجید آباد - استقلال 11 rings stay open
+   relation/8321881 جوادیه تهرانپارس 11 rings stay open
+   relation/8321882 گلشن 11 rings stay open
+   relation/8321883 استخر 11 rings stay open
+   relation/8321884 حکیمیه 11 rings stay open
+   relation/8643439 طبرستان 11 rings stay open
+   relation/8644178 ششصد دستگاه 11 rings stay open
+   relation/8644876 مهیار 11 rings stay open
+   relation/8644985 دخانیات 11 rings stay open
+   relation/8648527 اتحاد 11 rings stay open
+   relation/8648631 میر زمانی 11 rings stay open
+   relation/8649145 شهرک نساجی 11 rings stay open
+   relation/8649469 قره باغیلار 11 rings stay open
+   relation/8649534 لاله 11 rings stay open
+   relation/8649618 منصور 11 rings stay open
+   relation/8649657 بهادری 11 rings stay open
+   relation/8649796 دانشسرا 11 rings stay open
+   relation/8649928 میرزا رضا 11 rings stay open
+   relation/8653362 شهرک طلاییه فاز یک 11 rings stay open
+   relation/8653363 رضانژاد 11 rings stay open
+   relation/8653364 بابک 11 rings stay open
+   relation/8653378 خطیب 11 rings stay open
+   relation/8653380 آبرسان 11 rings stay open
+   relation/8653403 کلانتر کوچه 11 rings stay open
+   relation/8653423 فلکه دانشگاه 11 rings stay open
+   relation/8653426 شهرک آیت الله مدنی 11 rings stay open
+   relation/8653458 اشکان 11 rings stay open
+   relation/8653466 میدان قطب 11 rings stay open
+   relation/8653592 ماندانا 11 rings stay open
+   relation/8653759 گلگشت 11 rings stay open
+   relation/8654364 شورین 11 rings stay open
+   relation/8665112 ورزش 11 rings stay open
+   relation/8665119 میدان منصور 11 rings stay open
+   relation/8665137 شهرک بسیج 11 rings stay open
+   relation/8665145 ۱۳ آبان 11 rings stay open
+   relation/8665466 شهرک طلاییه فاز ۲ 11 rings stay open
+   relation/8665482 ششگیلان 11 rings stay open
+   relation/8665504 شهرک سجادیه 11 rings stay open
+   relation/8665519 شهرک باهنر 11 rings stay open
+   relation/8665520 نظام پزشکی 11 rings stay open
+   relation/8665525 مارالان 11 rings stay open
+   relation/8665551 کوچه باغ 11 rings stay open
+   relation/8665560 شهرک کشاورز 11 rings stay open
+   relation/8665580 قره آغاج 11 rings stay open
+   relation/8665582 هدیش 11 rings stay open
+   relation/8666070 منجم 11 rings stay open
+   relation/8666091 غفور 11 rings stay open
+   relation/8666199 شهرک جانبازان 11 rings stay open
+   relation/8666200 کلکه جار 11 rings stay open
+   relation/8666213 شهرک نور 11 rings stay open
+   relation/8666225 دمشقیه 11 rings stay open
+   relation/8666228 سورو 11 rings stay open
+   relation/8666248 تکیه و چمن 11 rings stay open
+   relation/8666277 بازار 11 rings stay open
+   relation/8666291 شهرک نبوت 11 rings stay open
+   relation/8666293 کوی فیروز 11 rings stay open
+   relation/8666302 مبارک آباد 11 rings stay open
+   relation/8666341 زعفرانیه 11 rings stay open
+   relation/8666345 امير آباد جنوبي 11 rings stay open
+   relation/8666346 الهیه شمالی 11 rings stay open
+   relation/8666354 بلوار شبلی 11 rings stay open
+   relation/8666437 خانقاه/ خسرو آباد 11 rings stay open
+   relation/8666460 امیر آباد شمالي 11 rings stay open
+   relation/8666464 شهرک نیایش 11 rings stay open
+   relation/8666469 کوی شبنم 11 rings stay open
+   relation/8666530 شهرک نور 11 rings stay open
+   relation/8666545 شهرک اندیشه فرهنگیان 11 rings stay open
+   relation/8666580 میرداماد 11 rings stay open
+   relation/8666606 ششصد دستگاه 11 rings stay open
+   relation/8667774 رجائی شهر 11 rings stay open
+   relation/8667884 ویلاشهر 11 rings stay open
+   relation/8668040 کوی دادگستری 11 rings stay open
+   relation/8668146 کوی ابریشم 11 rings stay open
+   relation/8669559 شهرک سفیر امید 11 rings stay open
+   relation/8669584 فرهنگ شهر 11 rings stay open
+   relation/8669593 منظریه 11 rings stay open
+   relation/8669616 تپه روسی 11 rings stay open
+   relation/8669619 صائب تبریزی 11 rings stay open
+   relation/8669623 قطارچیان 11 rings stay open
+   relation/8669647 پارکینگ 11 rings stay open
+   relation/8669654 کوی یغما 11 rings stay open
+   relation/8669656 بارون آواک 11 rings stay open
+   relation/8669657 چمران 11 rings stay open
+   relation/8669658 شهرک توحید 11 rings stay open
+   relation/8669677 علی آباد 11 rings stay open
+   relation/8669678 تپلی باغ 11 rings stay open
+   relation/8669696 کوی بزرگمهر 11 rings stay open
+   relation/8669713 آقا زمان 11 rings stay open
+   relation/8669723 دو هزار 11 rings stay open
+   relation/8669726 قوپال 11 rings stay open
+   relation/8669732 حکیم آباد 11 rings stay open
+   relation/8669742 رودگر محله 11 rings stay open
+   relation/8669754 شهرک سعدی 11 rings stay open
+   relation/8669768 رشتیان 11 rings stay open
+   relation/8669791 شالمان 11 rings stay open
+   relation/8669817 کوی پلیس 11 rings stay open
+   relation/8669824 ملت 11 rings stay open
+   relation/8669855 شهرک مدرس 11 rings stay open
+   relation/8669889 شریف آباد 11 rings stay open
+   relation/8669894 بیستون 11 rings stay open
+   relation/8669988 انصارالحسین 11 rings stay open
+   relation/8670047 پردیسان 11 rings stay open
+   relation/8670056 شهرک الوند 11 rings stay open
+   relation/8670095 شهرک مدرس 11 rings stay open
+   relation/8670105 استاد سرا 11 rings stay open
+   relation/8670147 کوی دماوند 11 rings stay open
+   relation/8670162 مریانج 11 rings stay open
+   relation/8670164 شهرک مهدیه 11 rings stay open
+   relation/8670165 شهرک بهارستان 11 rings stay open
+   relation/8670171 یاغچیان 11 rings stay open
+   relation/8670199 گلشهر 11 rings stay open
+   relation/8670206 شهرک قدس 11 rings stay open
+   relation/8670230 دانشگاه آزاد اسلامی 11 rings stay open
+   relation/8670231 پرواز 11 rings stay open
+   relation/8670235 قاسم آباد 11 rings stay open
+   relation/8670249 مرزداران 11 rings stay open
+   relation/8670264 معلم 11 rings stay open
+   relation/8670265 شهرک فرهنگیان 11 rings stay open
+   relation/8670268 شهرک ولیعصر- دیزج 11 rings stay open
+   relation/8670288 بهشت زهرا 11 rings stay open
+   relation/8670293 مسجد امام حسن 11 rings stay open
+   relation/8670318 صادقیه 11 rings stay open
+   relation/8670322 بهنق 11 rings stay open
+   relation/8670323 شیر سوم 11 rings stay open
+   relation/8670328 رشدیه 11 rings stay open
+   relation/8670341 ولی امر 11 rings stay open
+   relation/8670348 شهرک اندیشه 11 rings stay open
+   relation/8670379 شهرک بهداری 11 rings stay open
+   relation/8670389 حصار علی آباد 11 rings stay open
+   relation/8670394 شهرک قدس 11 rings stay open
+   relation/8670395 آرامستان باغ بهشت 11 rings stay open
+   relation/8670410 سامان میدانی 11 rings stay open
+   relation/8670421 شهرک بهاران 11 rings stay open
+   relation/8670423 حصار امام خمینی 11 rings stay open
+   relation/8670429 فردوسی 11 rings stay open
+   relation/8670458 پاستور 11 rings stay open
+   relation/8670459 شهرک فیروزه 11 rings stay open
+   relation/8670461 شهرک امام رضا 11 rings stay open
+   relation/8670462 مزدقینه 11 rings stay open
+   relation/8670475 درخت سبز 11 rings stay open
+   relation/8670494 اسلام شهر- شاه پسند 11 rings stay open
+   relation/8670497 مولوی 11 rings stay open
+   relation/8670498 شهرک فرهنگیان 11 rings stay open
+   relation/8670501 علی آباد میر 11 rings stay open
+   relation/8670510 شیر دوم 11 rings stay open
+   relation/8670511 شهرک بهشتی 11 rings stay open
+   relation/8670523 جمعه مسجد 11 rings stay open
+   relation/8670524 پیرزرگر 11 rings stay open
+   relation/8670525 پیر عبدالملک 11 rings stay open
+   relation/8670526 پیر شمس الدین 11 rings stay open
+   relation/8670527 سید آباد 11 rings stay open
+   relation/8670528 توحید 11 rings stay open
+   relation/8670541 شکلی 11 rings stay open
+   relation/8670573 شیخ تپه 11 rings stay open
+   relation/8670598 شهرک بهداری 11 rings stay open
+   relation/8670607 چاهستانی ها 11 rings stay open
+   relation/8670610 شهرک جهازیها 11 rings stay open
+   relation/8670633 دریاکنار 11 rings stay open
+   relation/8670687 نخل پیرمرد 11 rings stay open
+   relation/8670760 شهرک وحدت 11 rings stay open
+   relation/8671703 شهرک حکمت 11 rings stay open
+   relation/8671721 کوی مخابرات 11 rings stay open
+   relation/8671830 صاحب الامر 11 rings stay open
+   relation/8671854 ملل متحد_بالا حمام 11 rings stay open
+   relation/8672072 شیر اول 11 rings stay open
+   relation/8672077 ویلا شهر 11 rings stay open
+   relation/8672079 بنیاد 11 rings stay open
+   relation/8672106 چرم سازی- منوچهری 11 rings stay open
+   relation/8672111 شهرک پرواز 11 rings stay open
+   relation/8672117 دانشگاه بوعلی سینا 11 rings stay open
+   relation/8672122 شهرک آبیدر 11 rings stay open
+   relation/8672124 شهرک وائین 11 rings stay open
+   relation/8672126 سربالایی کمربندی 11 rings stay open
+   relation/8672135 باجک ۲ 11 rings stay open
+   relation/8672139 شهرک شهریار 11 rings stay open
+   relation/8672143 حسین اباد 11 rings stay open
+   relation/8672144 ششصد دستگاه 11 rings stay open
+   relation/8672145 دانشگاه علوم پزشکی بوعلی سینا 11 rings stay open
+   relation/8672182 شهرک ولایت 11 rings stay open
+   relation/8672183 بزرگمهر 11 rings stay open
+   relation/8672184 شهرک شاهد 11 rings stay open
+   relation/8672189 شهرک اندیشه 11 rings stay open
+   relation/8672194 ولیعصر 11 rings stay open
+   relation/8672212 سیم بالا 11 rings stay open
+   relation/8672218 سرتک 11 rings stay open
+   relation/8672220 باجک یک 11 rings stay open
+   relation/8672225 چهار باغ 11 rings stay open
+   relation/8672226 میدان بار همدان 11 rings stay open
+   relation/8672228 جهاد 11 rings stay open
+   relation/8672238 خواجه عطا 11 rings stay open
+   relation/8672284 جانبازان 11 rings stay open
+   relation/8672285 پایگاه هوایی 11 rings stay open
+   relation/8672287 شهرک ملاصدرا 11 rings stay open
+   relation/8672299 نایبند جنوبی 11 rings stay open
+   relation/8672302 شهرک بهداری 11 rings stay open
+   relation/8672304 کوی شفا 11 rings stay open
+   relation/8672331 دانشگاه صنعتی همدان 11 rings stay open
+   relation/8672332 حصار حاج شمس علی 11 rings stay open
+   relation/8672333 صدا و سیمای مرکز خلیج فارس 11 rings stay open
+   relation/8672335 بوسار 11 rings stay open
+   relation/8672348 بیمارستان بوعلی 11 rings stay open
+   relation/8672355 امیرخیز 11 rings stay open
+   relation/8672371 الواج 11 rings stay open
+   relation/8672375 نایب احمد 11 rings stay open
+   relation/8672398 سرتپوله 11 rings stay open
+   relation/8672405 سردار ملی 11 rings stay open
+   relation/8672408 فرودگاه قدیم 11 rings stay open
+   relation/8672409 بالای نایب احمد 11 rings stay open
+   relation/8672419 شهرک اندیشه 11 rings stay open
+   relation/8672420 باشگاه چمران 11 rings stay open
+   relation/8672425 بوستان مردم 11 rings stay open
+   relation/8672435 شیخان 11 rings stay open
+   relation/8672436 شاه سید علی 11 rings stay open
+   relation/8672438 تیربازار 11 rings stay open
+   relation/8672442 فقیره 11 rings stay open
+   relation/8672444 آزادشهر 11 rings stay open
+   relation/8672446 بیمارستان بهشتی 11 rings stay open
+   relation/8672455 کوی شرکت واحد 11 rings stay open
+   relation/8672469 کوی فرهنگیان 11 rings stay open
+   relation/8672479 امیر باغی 11 rings stay open
+   relation/8672480 حسن آباد 11 rings stay open
+   relation/8672485 سنگ سفید(پل پیشاهنگی) 11 rings stay open
+   relation/8672486 مجتمع تفریحی سیاحتی عباس آباد 11 rings stay open
+   relation/8672491 تختی 11 rings stay open
+   relation/8672495 زیباشهر 11 rings stay open
+   relation/8672496 گلدشت غربی 11 rings stay open
+   relation/8672500 شاد قلی 11 rings stay open
+   relation/8672508 فیض آباد 11 rings stay open
+   relation/8672510 آزادگان 11 rings stay open
+   relation/8672512 (چمران (اعتمادیه شرقی 11 rings stay open
+   relation/8672513 شهرک ولیعصر 11 rings stay open
+   relation/8672518 عباس آباد 11 rings stay open
+   relation/8672528 گلباغ نماز 11 rings stay open
+   relation/8672539 کوچه مشکی 11 rings stay open
+   relation/8672554 آزادگان 11 rings stay open
+   relation/8672561 گنجنامه 11 rings stay open
+   relation/8672565 شهرک اوج کلی 11 rings stay open
+   relation/8672569 اعتمادیه 11 rings stay open
+   relation/8672579 دیلمان 11 rings stay open
+   relation/8672629 پردیس 11 rings stay open
+   relation/8672631 جمکران 10 rings stay open
+   relation/8672634 پیست اسکی 11 rings stay open
+   relation/8672637 رسالت جنوبی 11 rings stay open
+   relation/8672639 آبشناسان 11 rings stay open
+   relation/8672646 برج تندیس 11 rings stay open
+   relation/8672653 شهدا 11 rings stay open
+   relation/8672658 باغ موزه دفاع مقدس 11 rings stay open
+   relation/8672679 کارآموزی 11 rings stay open
+   relation/8672684 گلسار 11 rings stay open
+   relation/8672689 بیست و پنج 11 rings stay open
+   relation/8672697 نایبند شمالی 11 rings stay open
+   relation/8672701 دره مرادبیگ 11 rings stay open
+   relation/8672749 زاویه 11 rings stay open
+   relation/8672774 پاسگاه 11 rings stay open
+   relation/8672782 اوچتوکان 11 rings stay open
+   relation/8672783 آبروان 11 rings stay open
+   relation/8672784 ورزش 11 rings stay open
+   relation/8672785 بازار 11 rings stay open
+   relation/8672786 تازه میدان 11 rings stay open
+   relation/8672787 یساول 11 rings stay open
+   relation/8672788 نملر 11 rings stay open
+   relation/8672789 ژاندارمری 11 rings stay open
+   relation/8672790 نفت 11 rings stay open
+   relation/8672791 فرهنگیان 11 rings stay open
+   relation/8672807 البرز 11 rings stay open
+   relation/8672809 استادان 11 rings stay open
+   relation/8672820 خاقانی 11 rings stay open
+   relation/8672821 سعدیه بالا 11 rings stay open
+   relation/8672824 شهناز 11 rings stay open
+   relation/8672835 پشته جزایری 11 rings stay open
+   relation/8672836 پل نیازمند 11 rings stay open
+   relation/8672840 یعقوبیه 11 rings stay open
+   relation/8672842 شهرک ایثار 11 rings stay open
+   relation/8672852 استانداری 11 rings stay open
+   relation/8672924 شهرک فرهنگیان 11 rings stay open
+   relation/8672932 شهرک شهید چمران 11 rings stay open
+   relation/8672946 هفتصد واحدی 11 rings stay open
+   relation/8672979 متخصصین 11 rings stay open
+   relation/8672992 دارایی سوم 11 rings stay open
+   relation/8672994 کوی خلیج فارس 11 rings stay open
+   relation/8672998 طرزیلو 11 rings stay open
+   relation/8673011 شهرک مینودر 11 rings stay open
+   relation/8673020 محله اوزیا 11 rings stay open
+   relation/8673034 شهرک کوثر 11 rings stay open
+   relation/8673036 پستک 11 rings stay open
+   relation/8673037 سیزده هکتاری 11 rings stay open
+   relation/8673049 جهان بینی 11 rings stay open
+   relation/8673057 سید کامل 11 rings stay open
+   relation/8673061 شهرک اندیشه 11 rings stay open
+   relation/8673072 استانداری 11 rings stay open
+   relation/8673103 تپه شیخ محمد صادق 11 rings stay open
+   relation/8673146 کوی حسینی 11 rings stay open
+   relation/8673193 فرهنگیان 11 rings stay open
+   relation/8673217 میدان قائم 11 rings stay open
+   relation/8673218 نظرآباد 11 rings stay open
+   relation/8673252 خاکفرج 11 rings stay open
+   relation/8673261 گمنام غربی 11 rings stay open
+   relation/8673268 شاه آباد 11 rings stay open
+   relation/8673283 فروزان 11 rings stay open
+   relation/8673285 کوی عرفان 11 rings stay open
+   relation/8673291 شهرک فجر (سپاه) 11 rings stay open
+   relation/8673292 میثم 11 rings stay open
+   relation/8673300 خیر آباد 11 rings stay open
+   relation/8673305 برکه گرد 11 rings stay open
+   relation/8673317 اندیشه فاز ۱ 11 rings stay open
+   relation/8673420 براعتی 11 rings stay open
+   relation/8673460 دوه چی (شتربان) 11 rings stay open
+   relation/8673512 شمس تبریزی_گرو 11 rings stay open
+   relation/8673682 اسماعیل بقال 11 rings stay open
+   relation/8673779 شهید اصمعی 11 rings stay open
+   relation/8673821 میدان امام حسین بطرف گرو 11 rings stay open
+   relation/8673916 منبح 11 rings stay open
+   relation/8673950 کوی شرشرا 11 rings stay open
+   relation/8674358 شهرک ملاصدرا شمالی 11 rings stay open
+   relation/8674726 ویلاشهر 11 rings stay open
+   relation/8675620 شهرک فرهنگیان 11 rings stay open
+   relation/8675669 کوی امام حسین 11 rings stay open
+   relation/8676036 قاضی آباد 11 rings stay open
+   relation/8676101 طیب 11 rings stay open
+   relation/8676364 گلدشت شرقی 11 rings stay open
+   relation/8676532 میدان امام خمینی 11 rings stay open
+   relation/8676533 کوی فلسطین 11 rings stay open
+   relation/8676614 شریعتی 11 rings stay open
+   relation/8676622 علوی 11 rings stay open
+   relation/8676632 بازار 11 rings stay open
+   relation/8676905 شربت زاده 11 rings stay open
+   relation/8676918 شهرک المهدی 11 rings stay open
+   relation/8676928 راه آهن 11 rings stay open
+   relation/8676929 اوقاف 11 rings stay open
+   relation/8676933 مجاهد(اتحاد) 11 rings stay open
+   relation/8676934 شهرک بعثت 11 rings stay open
+   relation/8676938 بهشت بندر 11 rings stay open
+   relation/8676939 حاج زینل 11 rings stay open
+   relation/8676940 بلوار ارم- شهربازی رنگین کمان 11 rings stay open
+   relation/8676942 محله ی چهل درخت 11 rings stay open
+   relation/8676946 یخسازی 11 rings stay open
+   relation/8676947 باغستان 11 rings stay open
+   relation/8676951 گلشهر جنوبی 11 rings stay open
+   relation/8676958 دوراه همدان 11 rings stay open
+   relation/8676971 بوستان ارم- تالار قرآن 11 rings stay open
+   relation/8676974 داماهی 11 rings stay open
+   relation/8676976 عباس آباد 11 rings stay open
+   relation/8676977 کوی فرهنگیان 11 rings stay open
+   relation/8676978 بلوار گلها 11 rings stay open
+   relation/8676979 کوچه فرهنگ 11 rings stay open
+   relation/8676981 شهرک غرب 11 rings stay open
+   relation/8677010 شهرک گلدشت 11 rings stay open
+   relation/8677011 سیاه اسطلخ 11 rings stay open
+   relation/8677019 الشهدا 11 rings stay open
+   relation/8677021 فرجه 11 rings stay open
+   relation/8677022 شهرک مولوی 11 rings stay open
+   relation/8677024 گلشهر شمالی 11 rings stay open
+   relation/8677038 پل خواجو 11 rings stay open
+   relation/8677045 شهرک مولوی 11 rings stay open
+   relation/8677048 الهیه فاز یک 11 rings stay open
+   relation/8677056 تهران قدیم 11 rings stay open
+   relation/8677057 راه ری 11 rings stay open
+   relation/8677059 خرمدشت 11 rings stay open
+   relation/8677089 تلابند 11 rings stay open
+   relation/8677090 ولیعصر 11 rings stay open
+   relation/8677092 قشلاق 11 rings stay open
+   relation/8677093 مسکن مهر مصلی 11 rings stay open
+   relation/8677094 کمالشهر 11 rings stay open
+   relation/8677095 شهرک زیباشهر 11 rings stay open
+   relation/8677096 ابو طالب 11 rings stay open
+   relation/8677097 پیر مادر 11 rings stay open
+   relation/8677098 ابراهیم آباد 11 rings stay open
+   relation/8677099 سلطان آباد 11 rings stay open
+   relation/8677100 جعفریه 11 rings stay open
+   relation/8677101 علی آباد 11 rings stay open
+   relation/8677102 بعثت 11 rings stay open
+   relation/8677103 سبلان فاز ۲ 11 rings stay open
+   relation/8677119 مجتمع بعثت 11 rings stay open
+   relation/8677121 پشت شهر 11 rings stay open
+   relation/8677122 محله شهرک طالقانی 11 rings stay open
+   relation/8677128 کوی فرهنگ 11 rings stay open
+   relation/8677133 چشمه لو باغی 11 rings stay open
+   relation/8677134 زمانی 11 rings stay open
+   relation/8677137 حسین آباد 11 rings stay open
+   relation/8677142 حاجی آباد 11 rings stay open
+   relation/8677143 باغ دبیر 11 rings stay open
+   relation/8677146 دارو پخش 11 rings stay open
+   relation/8677147 جوادیه 11 rings stay open
+   relation/8677148 مهرشهر 11 rings stay open
+   relation/8677149 شهرک پنج آذر 11 rings stay open
+   relation/8677153 دورشهر 11 rings stay open
+   relation/8677154 طالقانی 11 rings stay open
+   relation/8677156 شهرک وحدت 11 rings stay open
+   relation/8677159 مهدیه 11 rings stay open
+   relation/8677164 چهار راه بانک 11 rings stay open
+   relation/8677166 شهید افتخاری 11 rings stay open
+   relation/8677182 کمیز 11 rings stay open
+   relation/8677183 سه راه جهانبار 11 rings stay open
+   relation/8677188 سپه 11 rings stay open
+   relation/8677190 نخل ناخدا 11 rings stay open
+   relation/8677191 شهرک فردوسی 11 rings stay open
+   relation/8677194 میدان آذربایجان_شهرک آذربایجان 11 rings stay open
+   relation/8677210 استقامت ۱ 11 rings stay open
+   relation/8677211 مصلاء 11 rings stay open
+   relation/8677242 نواب صفوی جنوبی 11 rings stay open
+   relation/8677246 رسالت شمالی 11 rings stay open
+   relation/8677247 شکریه 11 rings stay open
+   relation/8677250 استقامت ۲ 11 rings stay open
+   relation/8677252 آزادی 11 rings stay open
+   relation/8677256 شهرک دانشجو 11 rings stay open
+   relation/8677257 گلشن 11 rings stay open
+   relation/8677258 بلوار بعثت 11 rings stay open
+   relation/8677270 قریشی ها 11 rings stay open
+   relation/8677279 اکبر آباد 11 rings stay open
+   relation/8677281 شهرک امام رضا 11 rings stay open
+   relation/8677282 شهرک پرواز 11 rings stay open
+   relation/8677288 بازار 11 rings stay open
+   relation/8677290 شریعتی 11 rings stay open
+   relation/8677292 کوی انجیر اب 11 rings stay open
+   relation/8677293 سلیمان داراب 11 rings stay open
+   relation/8677294 کانی کوزله 11 rings stay open
+   relation/8677296 (هنرستان (دیباج 11 rings stay open
+   relation/8677301 وکیلی 11 rings stay open
+   relation/8677305 سبلان فاز ۱ 11 rings stay open
+   relation/8677307 راه انزاب 11 rings stay open
+   relation/8677308 قیام 11 rings stay open
+   relation/8677309 قاجاریه 11 rings stay open
+   relation/8677310 عالی قاپو 11 rings stay open
+   relation/8677311 شهرک ارشاد 11 rings stay open
+   relation/8677312 مولوی 11 rings stay open
+   relation/8677315 سعیدیه پایین 11 rings stay open
+   relation/8677316 لامپ سازی 11 rings stay open
+   relation/8677318 سنگ کنی 11 rings stay open
+   relation/8677334 کیان اباد 11 rings stay open
+   relation/8677335 شهرک دانشگاه 11 rings stay open
+   relation/8677338 پادگان 11 rings stay open
+   relation/8677339 بلوار۲۲ بهمن 11 rings stay open
+   relation/8677344 دروازه لاکان 11 rings stay open
+   relation/8677350 شمشیر آباد 11 rings stay open
+   relation/8677351 اسلام آباد 11 rings stay open
+   relation/8677352 (میدان جهاد(دانشگاه 11 rings stay open
+   relation/8677384 شهرک شهریار 11 rings stay open
+   relation/8677392 نواب صفوی 11 rings stay open
+   relation/8677397 شهرک پردیس 11 rings stay open
+   relation/8677399 مهدی آباد 11 rings stay open
+   relation/8677404 پل طالشان 11 rings stay open
+   relation/8677409 رکنی 11 rings stay open
+   relation/8677414 طلوع 11 rings stay open
+   relation/8677420 دروازه ری 11 rings stay open
+   relation/8677429 پگاه 11 rings stay open
+   relation/8677434 مسکن مهر 11 rings stay open
+   relation/8677444 چهارصد دستگاه 11 rings stay open
+   relation/8677454 گنبد سبز 11 rings stay open
+   relation/8677458 باغ ژاله 11 rings stay open
+   relation/8677464 آزادگان 11 rings stay open
+   relation/8677470 ورمقانی 11 rings stay open
+   relation/8677473 شهرک نانوایان 11 rings stay open
+   relation/8677475 خرگوش تپه 11 rings stay open
+   relation/8677478 هادی آباد 11 rings stay open
+   relation/8677481 آرام 11 rings stay open
+   relation/8677498 دگایران 11 rings stay open
+   relation/8677499 نوبهار 11 rings stay open
+   relation/8677500 قلعه نو 11 rings stay open
+   relation/8677501 شهرک جامی 11 rings stay open
+   relation/8677504 سعدی 11 rings stay open
+   relation/8677506 هنرستان 11 rings stay open
+   relation/8677514 فرهنگ 11 rings stay open
+   relation/8677518 پارک جنگلی 11 rings stay open
+   relation/8677519 کوی شهید قره باغی 11 rings stay open
+   relation/8677531 شهناز 11 rings stay open
+   relation/8677532 شهرک ساحلی 11 rings stay open
+   relation/8677538 نسیم 11 rings stay open
+   relation/8677572 بام خرم آباد 11 rings stay open
+   relation/8677574 تلاش-ورزشگاه تلاش 11 rings stay open
+   relation/8677614 شهرک عارف 11 rings stay open
+   relation/8677629 هشت شهریور 11 rings stay open
+   relation/8677637 شهرک حافظ 11 rings stay open
+   relation/8677643 سنگ شیر 11 rings stay open
+   relation/8677646 غیاث آباد 11 rings stay open
+   relation/8677650 معلم 11 rings stay open
+   relation/8677653 کوی ثمین 11 rings stay open
+   relation/8677664 شهرک اداری تندگویان 11 rings stay open
+   relation/8677674 شهرک قدس 11 rings stay open
+   relation/8677683 شهرک دادگستری 11 rings stay open
+   relation/8677702 چهل اختران 11 rings stay open
+   relation/8677703 جماران 11 rings stay open
+   relation/8677720 جامی 11 rings stay open
+   relation/8677723 شهرک خیام 11 rings stay open
+   relation/8677728 شهرک علوم پزشکی 11 rings stay open
+   relation/8677737 گلزار 11 rings stay open
+   relation/8677743 شقایق 11 rings stay open
+   relation/8677747 انبارسردار 11 rings stay open
+   relation/8677770 کوی بیانی 11 rings stay open
+   relation/8677772 شهرک پیام 11 rings stay open
+   relation/8677780 شهرک ازادگان 11 rings stay open
+   relation/8677795 آبشاهی 11 rings stay open
+   relation/8677796 زند آباد 11 rings stay open
+   relation/8677806 توشیبا 11 rings stay open
+   relation/8677810 کیانشهر 11 rings stay open
+   relation/8677814 قوم تپه (ناصری) 11 rings stay open
+   relation/8677841 کوی نصر 11 rings stay open
+   relation/8677848 بلوار فردوسی شمالی 11 rings stay open
+   relation/8677849 بلوار فردوسی جنوبی 11 rings stay open
+   relation/8677853 بیمارستان و تالار ارتش 11 rings stay open
+   relation/8677866 طالب آباد 11 rings stay open
+   relation/8677878 کیانپارس 11 rings stay open
+   relation/8677889 اسلام آباد 11 rings stay open
+   relation/8677897 شهرک شهرداری 11 rings stay open
+   relation/8677901 کوی ولیعصر 11 rings stay open
+   relation/8677909 حاج عنایت 11 rings stay open
+   relation/8677910 شهرک مریم 11 rings stay open
+   relation/8677916 خلیل آباد 11 rings stay open
+   relation/8677918 باهنر 11 rings stay open
+   relation/8677919 خیابان پانزده خرداد 11 rings stay open
+   relation/8677920 شهرک کارمندان 11 rings stay open
+   relation/8677922 پامنار 11 rings stay open
+   relation/8677984 کوی علوم پایه 11 rings stay open
+   relation/8677985 نیروگاه 11 rings stay open
+   relation/8677987 اول ارم 11 rings stay open
+   relation/8677988 شهرک راه آهن 11 rings stay open
+   relation/8677994 گیل 11 rings stay open
+   relation/8677998 شهرک اسحاقی 11 rings stay open
+   relation/8678002 شهرک صنعتی شکوهیه 11 rings stay open
+   relation/8678015 کوی اندیشه 11 rings stay open
+   relation/8678021 مهرگان 11 rings stay open
+   relation/8678024 آساوله 11 rings stay open
+   relation/8678027 جاده شهرک 11 rings stay open
+   relation/8678037 شهرک صنعتی محمودآباد 11 rings stay open
+   relation/8678039 بیمارستان عالی نسب 11 rings stay open
+   relation/8678040 چهار راه بابک 11 rings stay open
+   relation/8678055 شهرک مسکن مهر 11 rings stay open
+   relation/8678056 بلوار جمهوری 11 rings stay open
+   relation/8678058 رودباری 11 rings stay open
+   relation/8678065 فضلا 11 rings stay open
+   relation/8678067 نامجو 11 rings stay open
+   relation/8678068 رسالت 11 rings stay open
+   relation/8678070 هفده شهریور 11 rings stay open
+   relation/8678071 امین اسلامی 11 rings stay open
+   relation/8678073 کوی بسیج 11 rings stay open
+   relation/8678074 حسن آباد 11 rings stay open
+   relation/8678076 قائم 11 rings stay open
+   relation/8678083 الهیه جنوبی 11 rings stay open
+   relation/8678106 چمارسرا 11 rings stay open
+   relation/8678108 شهرک وحدت 11 rings stay open
+   relation/8678114 سلطانی 11 rings stay open
+   relation/8678122 محدوده بیمارستان بعثت 11 rings stay open
+   relation/8678131 شهرک طلائیه 11 rings stay open
+   relation/8678133 کارتن سازی 11 rings stay open
+   relation/8678135 مرد آباد 11 rings stay open
+   relation/8678136 محله ۴۰ متر (انقلاب) 11 rings stay open
+   relation/8678139 شهرک الهیه 11 rings stay open
+   relation/8678144 آیت الله طالقانی 11 rings stay open
+   relation/8678145 سبزه میدان 11 rings stay open
+   relation/8678146 دانشگاه 11 rings stay open
+   relation/8678154 شهرک اندیشه 11 rings stay open
+   relation/8678159 اسد آبادی 11 rings stay open
+   relation/8678162 لاکانی 11 rings stay open
+   relation/8678164 شاه ابراهیم 11 rings stay open
+   relation/8678165 کمربندی ۲۵ 11 rings stay open
+   relation/8678166 جاده مزدقینه 11 rings stay open
+   relation/8678175 شهرک گاز 11 rings stay open
+   relation/8678179 امیر آباد 11 rings stay open
+   relation/8678185 شهرآرا 11 rings stay open
+   relation/8678189 قرنطینه 11 rings stay open
+   relation/8678190 صمدزاده 11 rings stay open
+   relation/8678191 امانیه 11 rings stay open
+   relation/8678193 رسولی 11 rings stay open
+   relation/8678198 زرگزآباد 11 rings stay open
+   relation/8678202 پارک جنگلی 11 rings stay open
+   relation/8678205 میدان شاهد 11 rings stay open
+   relation/8678210 محتشم 11 rings stay open
+   relation/8678218 میدان پاسداران-بلوار شاه هحسینی 11 rings stay open
+   relation/8678219 سرریگ 11 rings stay open
+   relation/8678220 شهرک دانشگاه امام شهر 11 rings stay open
+   relation/8678222 اکرم اباد 11 rings stay open
+   relation/8678228 نامجو 11 rings stay open
+   relation/8678234 رودکی 11 rings stay open
+   relation/8678239 فاز ۱ کوی ارتش 11 rings stay open
+   relation/8678241 شهرک توحید 11 rings stay open
+   relation/8678243 فاز ۵ پاداد 11 rings stay open
+   relation/8678245 شهرک تالار 11 rings stay open
+   relation/8678251 جاده فرودگاه 11 rings stay open
+   relation/8678252 هشت متری سیلو 11 rings stay open
+   relation/8678258 منظریه 11 rings stay open
+   relation/8678261 دهکده ساحلی 11 rings stay open
+   relation/8678262 مصلی 11 rings stay open
+   relation/8678268 گلشهر۱ 11 rings stay open
+   relation/8678269 گلشهر ۲ 11 rings stay open
+   relation/8678300 شهید کازرونی 11 rings stay open
+   relation/8678303 گیلار 11 rings stay open
+   relation/8678311 پل قویون 11 rings stay open
+   relation/8678312 کوی افسران 11 rings stay open
+   relation/8678330 مصلی 11 rings stay open
+   relation/8678336 شالیور 11 rings stay open
+   relation/8678356 فرهنگ 11 rings stay open
+   relation/8678373 فاز یک پادادشهر 11 rings stay open
+   relation/8678383 بی بی حوریه 11 rings stay open
+   relation/8678385 بیست متری شهرداری 11 rings stay open
+   relation/8678386 نبوت 11 rings stay open
+   relation/8678389 الصافی 11 rings stay open
+   relation/8678394 فاز دو پادادشهر 11 rings stay open
+   relation/8678396 کوثر (ذاکری) 11 rings stay open
+   relation/8678398 کوی سجادیه 11 rings stay open
+   relation/8678410 چهارصد دستگاه 11 rings stay open
+   relation/8678478 بهشت آباد 11 rings stay open
+   relation/8678519 مطهری 11 rings stay open
+   relation/8678520 شهرداری 11 rings stay open
+   relation/8678521 چله خانه 11 rings stay open
+   relation/8678527 سلطانمنش 11 rings stay open
+   relation/8678531 کوی طلاب 11 rings stay open
+   relation/8678532 صدر-(خیاوان)-انوری 11 rings stay open
+   relation/8678538 زیتون کارگری 11 rings stay open
+   relation/8678539 طالقانی 11 rings stay open
+   relation/8678542 کوی راه کربلا 11 rings stay open
+   relation/8678544 پادادشهر 11 rings stay open
+   relation/8678569 زیباشهر 11 rings stay open
+   relation/8678572 شریعتی 11 rings stay open
+   relation/8678573 لب آب 11 rings stay open
+   relation/8678581 مطهری شمالی 11 rings stay open
+   relation/8678583 حصیرآباد 11 rings stay open
+   relation/8678585 گوی مسجد - خاقانی 11 rings stay open
+   relation/8678627 پل عراق 11 rings stay open
+   relation/8678631 آسیاباد 11 rings stay open
+   relation/8678632 آریاشهر 11 rings stay open
+   relation/8678669 منصور -مسجد حاج احمد 11 rings stay open
+   relation/8678673 روبارتان 11 rings stay open
+   relation/8678676 منصور - علیپور 11 rings stay open
+   relation/8678800 رسالت 11 rings stay open
+   relation/8678802 منصور - کوچه سیدلر 11 rings stay open
+   relation/8678810 کوی جانبازان 11 rings stay open
+   relation/8678812 نقوی-باغشمال جدید 11 rings stay open
+   relation/8678814 فلسطین 11 rings stay open
+   relation/8679340 رضانژاد جنوبی 11 rings stay open
+   relation/8679341 چمران 11 rings stay open
+   relation/8679400 کوی بشارت 11 rings stay open
+   relation/8679405 نیرو دریایی 11 rings stay open
+   relation/8679533 یوسفی 11 rings stay open
+   relation/8679582 پیرکلاچای 11 rings stay open
+   relation/8679672 شهرک صبا 11 rings stay open
+   relation/8679706 جانبازان 11 rings stay open
+   relation/8679720 کوی امام رضا 11 rings stay open
+   relation/8679731 فرزانه 11 rings stay open
+   relation/8679772 تازه آباد 11 rings stay open
+   relation/8679880 فاز ۲ کوی ارتش 11 rings stay open
+   relation/8679881 پاستوریزه 11 rings stay open
+   relation/8679958 دیانتی 11 rings stay open
+   relation/8679960 سیدین 11 rings stay open
+   relation/8679971 کوی پاسداران 11 rings stay open
+   relation/8680001 شالکوه 11 rings stay open
+   relation/8680065 پارس 11 rings stay open
+   relation/8680090 ارشاد 11 rings stay open
+   relation/8680112 حلمه سازاندا(جدیری) 11 rings stay open
+   relation/8680155 کوی کشاورز 11 rings stay open
+   relation/8680197 ولیعصر 11 rings stay open
+   relation/8680214 شهدا 11 rings stay open
+   relation/8680233 آلوچه باغ و شیرکش 11 rings stay open
+   relation/8680234 قزاق محله 11 rings stay open
+   relation/8680493 بهارستان 11 rings stay open
+   relation/8680811 اسبستان 11 rings stay open
+   relation/8680916 بلوار آزادی- کوی گلپر 11 rings stay open
+   relation/8680920 بلوار آزادی - طوبی 11 rings stay open
+   relation/8680927 اول پاستور جدید 11 rings stay open
+   relation/8681267 سروش جنگل 11 rings stay open
+   relation/8681328 سازمان نظام مهندسی 11 rings stay open
+   relation/8681329 پارک شمس تبریزی 11 rings stay open
+   relation/8681336 کوی پروین اعتصامی 11 rings stay open
+   relation/8681356 شهرداری منطقه یک 11 rings stay open
+   relation/8681365 باغ صائب تبریزی 11 rings stay open
+   relation/8681369 داش کورپوسو-مناف زاده 11 rings stay open
+   relation/8681376 نیکوکاری 11 rings stay open
+   relation/8681393 چهار راه عباسی 11 rings stay open
+   relation/8681421 بیلان کوه غربی-ممتاز 11 rings stay open
+   relation/8681432 سئلاب آغزی 11 rings stay open
+   relation/8681441 سیلاب قوشخاانه 11 rings stay open
+   relation/8681450 مولانا-کوی روشن-۷تیر 11 rings stay open
+   relation/8681475 پمپ بنزین چای کنار-خلیل پور 11 rings stay open
+   relation/8681487 حسن کوچه سی 11 rings stay open
+   relation/8681492 اول بلوار ۷تیر 11 rings stay open
+   relation/8681520 مهرگان 11 rings stay open
+   relation/8681525 آنالار آتالار باغی 11 rings stay open
+   relation/8681533 جمعیت هلال احمر-آبرسان 11 rings stay open
+   relation/8681539 گلباد 11 rings stay open
+   relation/8681740 پرسی گاز 11 rings stay open
+   relation/8681741 پونک 11 rings stay open
+   relation/8681743 آغا قبره 11 rings stay open
+   relation/8681756 دروازه مهاباد 11 rings stay open
+   relation/8681757 (ده متری سیلو (رضوان 11 rings stay open
+   relation/8681759 ملاصدرا غربی 11 rings stay open
+   relation/8681760 دیگاله 11 rings stay open
+   relation/8681772 شیخ شلتوت 11 rings stay open
+   relation/8681775 ساحلی پرواز 11 rings stay open
+   relation/8681781 منصوریه 11 rings stay open
+   relation/8681782 چهار راه امام 11 rings stay open
+   relation/8681783 شریعتی 11 rings stay open
+   relation/8681784 ملا هادی 11 rings stay open
+   relation/8681785 اسماعیل بیگ 11 rings stay open
+   relation/8681787 شاهرخ آباد 11 rings stay open
+   relation/8681789 (زمین شهری(شهرک مدنی 11 rings stay open
+   relation/8681790 خیرآباد 11 rings stay open
+   relation/8681793 بشمن 11 rings stay open
+   relation/8681795 سخیریه 11 rings stay open
+   relation/8681799 پونک یکم 11 rings stay open
+   relation/8681806 سه راه گمرک 11 rings stay open
+   relation/8681807 امام شهر 11 rings stay open
+   relation/8681808 جاده قدیم قاسم آباد 11 rings stay open
+   relation/8681822 ۱۵ خرداد 11 rings stay open
+   relation/8681826 (میدان عاشورا(ترمینال 11 rings stay open
+   relation/8681827 شرکت نفت 11 rings stay open
+   relation/8681828 شهرک جانبازان 11 rings stay open
+   relation/8681832 شهرک اندیشه 11 rings stay open
+   relation/8681833 عامری 11 rings stay open
+   relation/8681834 کیانشهر 11 rings stay open
+   relation/8681836 ترمینال 11 rings stay open
+   relation/8681838 اسکان 11 rings stay open
+   relation/8681841 سرآسیاب 10 rings stay open
+   relation/8681848 منازل سپاه 11 rings stay open
+   relation/8681849 سوسر 11 rings stay open
+   relation/8681851 جاده فرودگاه 11 rings stay open
+   relation/8681857 شهرک امیرکبیر 11 rings stay open
+   relation/8681858 نیوسایت 11 rings stay open
+   relation/8681859 آموزشگاه جنگل 11 rings stay open
+   relation/8681862 توپراق قلعه 11 rings stay open
+   relation/8681866 شهرک مهدیه 11 rings stay open
+   relation/8681868 فرودگاه 11 rings stay open
+   relation/8681877 شهرک شهید میثمی 11 rings stay open
+   relation/8681878 سرخواجه 11 rings stay open
+   relation/8681882 کوی فیضیه 11 rings stay open
+   relation/8681888 شهر قائم 11 rings stay open
+   relation/8681890 جورقان 11 rings stay open
+   relation/8681892 شهرک زیبا شهر 11 rings stay open
+   relation/8681896 دانشگاه بین المللی امام خمینی 11 rings stay open
+   relation/8681903 گرگانجدید 11 rings stay open
+   relation/8681904 سپیدکنار 11 rings stay open
+   relation/8681906 نوروزیان 11 rings stay open
+   relation/8681907 کوی صادقیه 11 rings stay open
+   relation/8681908 مینا گل 11 rings stay open
+   relation/8681910 شهرک نگین 11 rings stay open
+   relation/8681917 خلیل حسن بیگی 11 rings stay open
+   relation/8681919 ابوذر 11 rings stay open
+   relation/8681921 سیلو 11 rings stay open
+   relation/8681923 باغمیشه 11 rings stay open
+   relation/8681924 غریبان 11 rings stay open
+   relation/8681925 سعدی 11 rings stay open
+   relation/8681926 ساحل قو 11 rings stay open
+   relation/8681928 میخچه گران 11 rings stay open
+   relation/8681930 نخودچر 11 rings stay open
+   relation/8681947 (پل هوایی (شهر ماشین 11 rings stay open
+   relation/8681955 کوی باهنر 11 rings stay open
+   relation/8681957 پارک لاله 11 rings stay open
+   relation/8681959 پردیس دانشگاه یزد 11 rings stay open
+   relation/8681961 شهید عابدی 11 rings stay open
+   relation/8681962 (محدوده میدان سپاه(چراغ قرمز 11 rings stay open
+   relation/8681963 سرپیر و دباغان 11 rings stay open
+   relation/8681968 حر 11 rings stay open
+   relation/8681976 مجید آباد (سیلو) 11 rings stay open
+   relation/8681981 چوب بری و اقتصاد 11 rings stay open
+   relation/8681986 پاکت سازی 11 rings stay open
+   relation/8681989 خیابان خضریان 11 rings stay open
+   relation/8681993 علامه مجلسی 11 rings stay open
+   relation/8682001 بویه 11 rings stay open
+   relation/8682008 مارلیک 10 rings stay open
+   relation/8682012 کوی ایثار 11 rings stay open
+   relation/8682014 دانش 11 rings stay open
+   relation/8682015 حافظ 11 rings stay open
+   relation/8682021 خیابان اراک 11 rings stay open
+   relation/8682022 کوی امید 11 rings stay open
+   relation/8682027 شاه حسینی 11 rings stay open
+   relation/8682031 کوی مهرگان 11 rings stay open
+   relation/8682038 قلیانی 11 rings stay open
+   relation/8682039 کوی فرهنگیان 11 rings stay open
+   relation/8682047 دارسازی 11 rings stay open
+   relation/8682048 کوی شهروند 11 rings stay open
+   relation/8682051 کوی جوادیه 11 rings stay open
+   relation/8682052 باسکول 11 rings stay open
+   relation/8682053 کوی راه آهن 11 rings stay open
+   relation/8682060 (میدان امام حسین(سیلو 11 rings stay open
+   relation/8682062 فلسطین 11 rings stay open
+   relation/8682063 آزاد شهر 11 rings stay open
+   relation/8682073 معلم 11 rings stay open
+   relation/8682076 انبار نفت 11 rings stay open
+   relation/8682078 آزادگان 11 rings stay open
+   relation/8682085 صدوقی 11 rings stay open
+   relation/8682086 فرهنگ شهر 11 rings stay open
+   relation/8682091 ترمینال 11 rings stay open
+   relation/8682092 خیابان شهید جعفری 11 rings stay open
+   relation/8682093 امام علی 11 rings stay open
+   relation/8682109 بلوار 11 rings stay open
+   relation/8682112 بقیع 11 rings stay open
+   relation/8682115 خوش پیک 11 rings stay open
+   relation/8682123 اهرستان 11 rings stay open
+   relation/8682127 سیصد دستگاه 11 rings stay open
+   relation/8682137 زیتون 11 rings stay open
+   relation/8682139 قاسم آباد 11 rings stay open
+   relation/8682140 بنی هاشم 11 rings stay open
+   relation/8682144 تختی 11 rings stay open
+   relation/8682149 مجاهد 11 rings stay open
+   relation/8682150 خرمشهر 11 rings stay open
+   relation/8682152 چاه قبله 11 rings stay open
+   relation/8682153 فاز چهار 11 rings stay open
+   relation/8682154 فاز یک 11 rings stay open
+   relation/8682155 عدالت 11 rings stay open
+   relation/8682166 صدف 11 rings stay open
+   relation/8682173 مالا 11 rings stay open
+   relation/8682180 خامنه ای 11 rings stay open
+   relation/8682181 میدان فردوسی 11 rings stay open
+   relation/8682183 میرعماد 11 rings stay open
+   relation/8682192 کوی صنایع 11 rings stay open
+   relation/8682203 کوچه بیوک 11 rings stay open
+   relation/8682204 کوی طهماسبی 11 rings stay open
+   relation/8682206 چهارراه تختی 11 rings stay open
+   relation/8682209 مطهری 11 rings stay open
+   relation/8682217 کوی آزادگان 11 rings stay open
+   relation/8682221 شهرک محلاتی 11 rings stay open
+   relation/8682222 قاسمیه 11 rings stay open
+   relation/8682226 فاز دو 11 rings stay open
+   relation/8682227 امیر المومنین 11 rings stay open
+   relation/8682229 تپه مصلی 11 rings stay open
+   relation/8682234 شهرک پیام 11 rings stay open
+   relation/8682244 سر دوراه 11 rings stay open
+   relation/8682245 میدان مفتح 11 rings stay open
+   relation/8682246 باکر محله 11 rings stay open
+   relation/8682248 گاز 11 rings stay open
+   relation/8682249 بوعلی 11 rings stay open
+   relation/8682259 شهرک پایین کوه 11 rings stay open
+   relation/8682271 عدل 11 rings stay open
+   relation/8682272 شهرک دانشگاه 11 rings stay open
+   relation/8682275 معراج 11 rings stay open
+   relation/8682279 آذر یزدی 11 rings stay open
+   relation/8682280 کوی شهروند 11 rings stay open
+   relation/8682294 پردیس 11 rings stay open
+   relation/8682295 کوی زرافشان 11 rings stay open
+   relation/8682296 خیام شمالی 11 rings stay open
+   relation/8682302 (چاپارخانه(میدان شهدا 11 rings stay open
+   relation/8682307 فاز سه 11 rings stay open
+   relation/8682311 عیش آباد 11 rings stay open
+   relation/8682314 جوان 11 rings stay open
+   relation/8682315 جولان 11 rings stay open
+   relation/8682323 ملاقاتی 11 rings stay open
+   relation/8682325 سه راه برق 11 rings stay open
+   relation/8682330 کوی قائم 11 rings stay open
+   relation/8682332 (هگمتانه(خیابان خاکی 11 rings stay open
+   relation/8682340 خلف باغ 11 rings stay open
+   relation/8682351 کریم آباد 11 rings stay open
+   relation/8682355 باقرالعلوم 11 rings stay open
+   relation/8682356 کارگزاری 11 rings stay open
+   relation/8682359 پل نواب 11 rings stay open
+   relation/8682362 باباطاهر 11 rings stay open
+   relation/8682368 ایستگاه سرعین 11 rings stay open
+   relation/8682369 معلم 11 rings stay open
+   relation/8682370 قدس 11 rings stay open
+   relation/8682378 امامزاده عبدالله 11 rings stay open
+   relation/8682389 کوی جانبازان 11 rings stay open
+   relation/8682391 اتوتاج 11 rings stay open
+   relation/8682392 چمن چوپان ها 11 rings stay open
+   relation/8682394 رحمت آباد 11 rings stay open
+   relation/8682395 شهرک رضوی 11 rings stay open
+   relation/8682397 مظاهری 11 rings stay open
+   relation/8682400 پاسداران 11 rings stay open
+   relation/8682401 شهرک دانشگاه 11 rings stay open
+   relation/8682403 شهیدان اشرف 11 rings stay open
+   relation/8682407 داش کسن 11 rings stay open
+   relation/8682408 والی 11 rings stay open
+   relation/8682410 چهارراه شریعتی 11 rings stay open
+   relation/8682421 زیباشهر 11 rings stay open
+   relation/8682423 چهارراه فرهنگ 11 rings stay open
+   relation/8682424 مجسمه 11 rings stay open
+   relation/8682425 صدا و سیما 11 rings stay open
+   relation/8682426 آرامگاه بوعلی 11 rings stay open
+   relation/8682428 سامانسر 11 rings stay open
+   relation/8682431 پادگان 11 rings stay open
+   relation/8682433 بیهق شرقی 11 rings stay open
+   relation/8682443 اسلام آباد 11 rings stay open
+   relation/8682447 (گلپا (پانزده فروردین 11 rings stay open
+   relation/8682449 رحمت آباد بالا 11 rings stay open
+   relation/8682471 خیام 11 rings stay open
+   relation/8682474 باغ رضوان 11 rings stay open
+   relation/8682475 کشتارگاه 11 rings stay open
+   relation/8682507 فردوسی 11 rings stay open
+   relation/8682508 کوی سعیدیه 11 rings stay open
+   relation/8682514 فرهنگ شهر 11 rings stay open
+   relation/8682519 چهارباغ 11 rings stay open
+   relation/8682526 پارک شهر 11 rings stay open
+   relation/8682528 بادکی 11 rings stay open
+   relation/8682529 اسلام آباد 11 rings stay open
+   relation/8682530 شکارچی 11 rings stay open
+   relation/8682531 بوعلی 11 rings stay open
+   relation/8682536 استاد شهریار 11 rings stay open
+   relation/8682537 پاسداران 11 rings stay open
+   relation/8682541 سرآب کوشک 11 rings stay open
+   relation/8682549 معین زاده 11 rings stay open
+   relation/8682551 بیهق غربی 11 rings stay open
+   relation/8682553 امام زاده 11 rings stay open
+   relation/8682554 پوررشید 11 rings stay open
+   relation/8682580 نادری 11 rings stay open
+   relation/8682583 مرکز شهر 11 rings stay open
+   relation/8682586 ده حلاج 11 rings stay open
+   relation/8682587 پمپ باد 11 rings stay open
+   relation/8682588 جانبازان 11 rings stay open
+   relation/8682589 شهرک کشاورزی 11 rings stay open
+   relation/8682590 شهرک مخابرات 11 rings stay open
+   relation/8682591 شهرک اندیشه 11 rings stay open
+   relation/8682592 شهرک بعثت 11 rings stay open
+   relation/8682593 چراغ برق 11 rings stay open
+   relation/8682594 بهار آباد 11 rings stay open
+   relation/8682595 بهارستان 11 rings stay open
+   relation/8682596 صفائیه 11 rings stay open
+   relation/8682597 رحمت آباد پایین 11 rings stay open
+   relation/8682598 ۲۰۰دستگاه 11 rings stay open
+   relation/8682600 گلشهر 11 rings stay open
+   relation/8682601 نوبخت 11 rings stay open
+   relation/8682618 اطبا 11 rings stay open
+   relation/8682622 ۲۰۰۰واحدی 11 rings stay open
+   relation/8682627 زرنده 11 rings stay open
+   relation/8682628 فیض آباد 11 rings stay open
+   relation/8682637 انتقال خون 11 rings stay open
+   relation/8682639 پونک 11 rings stay open
+   relation/8682646 نجف اباد 11 rings stay open
+   relation/8682648 گلها 11 rings stay open
+   relation/8682654 جزیره 11 rings stay open
+   relation/8682655 سبزه مشهد 11 rings stay open
+   relation/8682661 رسالت 11 rings stay open
+   relation/8682663 حکم آباد 11 rings stay open
+   relation/8682671 دخانیات 11 rings stay open
+   relation/8682672 سایت کارگاهی 11 rings stay open
+   relation/8682690 پلیس راه قدیم 11 rings stay open
+   relation/8682702 گمرک 11 rings stay open
+   relation/8682722 شهرک 11 rings stay open
+   relation/8682725 ۲۵۴دستگاه 11 rings stay open
+   relation/8682728 مجتمع آکواریوم 11 rings stay open
+   relation/8682729 مطهری جنوبی 11 rings stay open
+   relation/8682730 توحید 11 rings stay open
+   relation/8682735 شهرک منظریه 11 rings stay open
+   relation/8682738 ۲۲بهمن 11 rings stay open
+   relation/8682742 ولیعصر 11 rings stay open
+   relation/8682746 فلک الدین 11 rings stay open
+   relation/8682751 دربنو 11 rings stay open
+   relation/8682754 متروپل 11 rings stay open
+   relation/8682755 آذربایجان 11 rings stay open
+   relation/8682756 گلستان 11 rings stay open
+   relation/8682759 قاسم نقی 11 rings stay open
+   relation/8682767 مدرس 11 rings stay open
+   relation/8682770 مستغلات 11 rings stay open
+   relation/8682784 شیلات 11 rings stay open
+   relation/8682786 نعلبندان 11 rings stay open
+   relation/8682789 چشم انداز 11 rings stay open
+   relation/8682795 رنج آباد 11 rings stay open
+   relation/8682796 دهنو خالصه 11 rings stay open
+   relation/8682797 کلاغان 11 rings stay open
+   relation/8682799 ناباروری 11 rings stay open
+   relation/8682801 شهرک فرهنگیان 11 rings stay open
+   relation/8682802 باراجین 11 rings stay open
+   relation/8682805 سعدی 11 rings stay open
+   relation/8682812 چناران 11 rings stay open
+   relation/8682817 فولاد شهر 11 rings stay open
+   relation/8682858 شهرک لاله 11 rings stay open
+   relation/8682859 منازل شیلات 11 rings stay open
+   relation/8682879 کوی طبیعت 11 rings stay open
+   relation/8682880 ناصرخسرو 11 rings stay open
+   relation/8682881 بدیعی 11 rings stay open
+   relation/8682884 همافر 11 rings stay open
+   relation/8682885 مصلی 11 rings stay open
+   relation/8682886 اندیشه فاز ۲ 11 rings stay open
+   relation/8682887 شهرک بهارستان 11 rings stay open
+   relation/8682888 فراز 11 rings stay open
+   relation/8682891 کوی کربن 11 rings stay open
+   relation/8682893 فدک 11 rings stay open
+   relation/8682896 میدان آزادی 11 rings stay open
+   relation/8682898 آزادگان ۲ 11 rings stay open
+   relation/8682899 عسگرخان 11 rings stay open
+   relation/8682900 شهرک شهریار 11 rings stay open
+   relation/8682918 شهرک توحید - زرناس 11 rings stay open
+   relation/8682919 جهاد 11 rings stay open
+   relation/8682921 رسالت 11 rings stay open
+   relation/8682922 دروازه مشگین 11 rings stay open
+   relation/8682923 وحدت 11 rings stay open
+   relation/8682924 خاتم النبیین 11 rings stay open
+   relation/8682927 حاجی اباد 11 rings stay open
+   relation/8682932 شهرک اندیشه 11 rings stay open
+   relation/8682934 قلم گوده 11 rings stay open
+   relation/8682935 میرکریم 11 rings stay open
+   relation/8682937 چهارراه شهرداری 11 rings stay open
+   relation/8682939 مجتمع گلستان 11 rings stay open
+   relation/8682949 خیام جنوبی 11 rings stay open
+   relation/8682958 شهرک بهارستان 11 rings stay open
+   relation/8682960 بنیاد شهید 11 rings stay open
+   relation/8682974 لشکر آباد 11 rings stay open
+   relation/8682975 کوی طالقانی 11 rings stay open
+   relation/8682976 دانشگاه چمران 11 rings stay open
+   relation/8682980 کوی بهارستان 11 rings stay open
+   relation/8682984 شهرک اتحاد 11 rings stay open
+   relation/8682986 امام 11 rings stay open
+   relation/8682988 میدان عباسعلی 11 rings stay open
+   relation/8682994 خالو باغ 11 rings stay open
+   relation/8682995 شریعتی 11 rings stay open
+   relation/8683034 شهرک ولیعصر 11 rings stay open
+   relation/8683059 انقلاب 11 rings stay open
+   relation/8683060 سلامگاه 11 rings stay open
+   relation/8683068 پنجراه 11 rings stay open
+   relation/8683076 شیر خوارگاه 11 rings stay open
+   relation/8683095 میدون بار 11 rings stay open
+   relation/8683096 شهر صنعتی البرز 11 rings stay open
+   relation/8683098 کمپلو شمالی 11 rings stay open
+   relation/8683102 شهرک انصاریه 11 rings stay open
+   relation/8683123 پردسر 11 rings stay open
+   relation/8683152 شمیلی ها 11 rings stay open
+   relation/8683153 شهرک امام 11 rings stay open
+   relation/8683168 خط کاشمر 11 rings stay open
+   relation/8683185 ایرانمهر پایین 11 rings stay open
+   relation/8683186 چاله باغ 11 rings stay open
+   relation/8683187 شهرک وحیدیه 11 rings stay open
+   relation/8683190 کیو 11 rings stay open
+   relation/8683195 کاشانی 11 rings stay open
+   relation/8683196 امینی 11 rings stay open
+   relation/8683197 مهرگان 11 rings stay open
+   relation/8683200 شهرک ۲۲ بهمن نیروی دریایی‎ 11 rings stay open
+   relation/8683222 اداره راه و شهرسازی 11 rings stay open
+   relation/8683223 ستاد فرماندهی هرمزگان 11 rings stay open
+   relation/8683225 چهار و نیم هکتاری نیروی دریایی 11 rings stay open
+   relation/8683244 شهرک کوثر 11 rings stay open
+   relation/8683253 خیام شمالی 11 rings stay open
+   relation/8683277 کیاموسوی 11 rings stay open
+   relation/8683278 الغدیر 11 rings stay open
+   relation/8683279 دانش 11 rings stay open
+   relation/8683280 کوی اوزینه 11 rings stay open
+   relation/8683291 کوی زعفرانیه 11 rings stay open
+   relation/8683688 مسکن مهر درخت سبز 11 rings stay open
+   relation/8683912 اداره برق منطقه ای 11 rings stay open
+   relation/8683913 سمدو 11 rings stay open
+   relation/8683929 فلکه خیام 11 rings stay open
+   relation/8683946 کوی جهادگران 11 rings stay open
+   relation/8683961 گلشهر شمالی 11 rings stay open
+   relation/8683971 جهاد 11 rings stay open
+   relation/8683995 شاهزاده قاسم 11 rings stay open
+   relation/8684007 کوی تختی 11 rings stay open
+   relation/8684008 باکری 11 rings stay open
+   relation/8684023 مهرویلا شمالی 11 rings stay open
+   relation/8684042 مافی 11 rings stay open
+   relation/8684043 باغ پلنگ 11 rings stay open
+   relation/8684045 کوی علیمحمدی 11 rings stay open
+   relation/8684079 دیزج سیاوش 11 rings stay open
+   relation/8684086 شهرک ولی عصر 11 rings stay open
+   relation/8684127 آهندوست 11 rings stay open
+   relation/8684139 ۵آذر 11 rings stay open
+   relation/8684140 شهرک مهر مدیران 11 rings stay open
+   relation/8684159 کوی آزادی 11 rings stay open
+   relation/8684175 دانشکده 11 rings stay open
+   relation/8684232 مهرویلا جنوبی 11 rings stay open
+   relation/8684239 ورزش 11 rings stay open
+   relation/8684269 قلعه خندان 11 rings stay open
+   relation/8684295 گلشهر 11 rings stay open
+   relation/8684296 نیما 11 rings stay open
+   relation/8684297 دولت آباد 11 rings stay open
+   relation/8684298 شهرک مدیران 11 rings stay open
+   relation/8684299 مخابرات 11 rings stay open
+   relation/8684316 کوی بهزیستی 11 rings stay open
+   relation/8684317 حسنی 11 rings stay open
+   relation/8684328 شهرک دهخدا 11 rings stay open
+   relation/8684334 عمار 11 rings stay open
+   relation/8684510 استرآبادی 11 rings stay open
+   relation/8684859 قیام 11 rings stay open
+   relation/8684876 امام رضا 11 rings stay open
+   relation/8684959 شهرک تعاون 11 rings stay open
+   relation/8684960 گرگانپارس 11 rings stay open
+   relation/8684963 چهارصد دستگاه 11 rings stay open
+   relation/8684999 ( بلوار ناوی ( امام خمینی 11 rings stay open
+   relation/8685074 شهرک جمهوری 11 rings stay open
+   relation/8685082 شالیکوبی 11 rings stay open
+   relation/8685083 ایرانمهر بالا 11 rings stay open
+   relation/8685084 (سیزده خانه(بوعلی بالا 11 rings stay open
+   relation/8685109 کوی رضوان 11 rings stay open
+   relation/8685149 کوی عرفان 11 rings stay open
+   relation/8685150 دره گرم 11 rings stay open
+   relation/8685151 (میرزاده عشقی(پیچ زندان 11 rings stay open
+   relation/8685156 شهرک انفلاب 11 rings stay open
+   relation/8685206 (پاستور(میرزاده عشقی 11 rings stay open
+   relation/8685243 کوی کارمندان جنوبی 11 rings stay open
+   relation/8685283 خواجه رشید 11 rings stay open
+   relation/8685320 شهرک گلستان 11 rings stay open
+   relation/8685321 محدوده خیابان شریعتی 11 rings stay open
+   relation/8685339 محله حمام قلعه 11 rings stay open
+   relation/8685356 دهقان ویلا 11 rings stay open
+   relation/8685359 محدوده خیابان باباطاهر 11 rings stay open
+   relation/8685369 محدوده خیابان اکباتان 11 rings stay open
+   relation/8685428 محدوده خیابان شهدا 11 rings stay open
+   relation/8685463 محدوده خیابان تختی 11 rings stay open
+   relation/8685606 (بلوار هگمتانه(خیابان خاکی 11 rings stay open
+   relation/8685787 حیدرآباد 11 rings stay open
+   relation/8685790 (میدان امام حسن (جاده ملایر 11 rings stay open
+   relation/8686116 کوی بوستان 11 rings stay open
+   relation/8686117 کوی کارمندان شمالی 11 rings stay open
+   relation/8686207 (بلوار آیت الله نجفی (جاده قدیم بهار 11 rings stay open
+   relation/8686315 جاده حیدره 11 rings stay open
+   relation/8686429 رجایی 11 rings stay open
+   relation/8686430 حیدره 11 rings stay open
+   relation/8686435 کوی آبشار 11 rings stay open
+   relation/8686476 کولاب 11 rings stay open
+   relation/8686636 محدوده بلوار ارم 11 rings stay open
+   relation/8686690 (راه آهن(رباط شورین 11 rings stay open
+   relation/8687289 بلوار پژوهنده 11 rings stay open
+   relation/8687338 کوی شریعتی 11 rings stay open
+   relation/8687347 کوی شاداب 11 rings stay open
+   relation/8687401 شهرک شهید بهشتی 11 rings stay open
+   relation/8687526 فرهنگ 11 rings stay open
+   relation/8687527 صائب تبریزی 11 rings stay open
+   relation/8687532 کوی دانشسرا 11 rings stay open
+   relation/8687533 شهرک پامچال 11 rings stay open
+   relation/8687534 اعتمادیه 11 rings stay open
+   relation/8687535 مهر آوران 11 rings stay open
+   relation/8687536 کوی بعثت 11 rings stay open
+   relation/8687537 سالاریه 11 rings stay open
+   relation/8687538 مدرس 11 rings stay open
+   relation/8687539 شهرک جانبازان 11 rings stay open
+   relation/8687545 شیشه گران 11 rings stay open
+   relation/8687559 ریاضی یزدی 11 rings stay open
+   relation/8687560 ابن سینا 11 rings stay open
+   relation/8687561 دره چایی 11 rings stay open
+   relation/8687562 قلعه حسن 11 rings stay open
+   relation/8687565 (بیسیم (جمهوری 11 rings stay open
+   relation/8687569 پیامبر اعظم 11 rings stay open
+   relation/8687570 نیروی دریایی 11 rings stay open
+   relation/8687571 محله زاوقان 11 rings stay open
+   relation/8687579 شهرک اکباتان 11 rings stay open
+   relation/8687580 کمپلو جنوبی 11 rings stay open
+   relation/8687581 سپیدار 11 rings stay open
+   relation/8687582 گیت بوستان 11 rings stay open
+   relation/8687583 میدان تازیان 11 rings stay open
+   relation/8687584 ژاندارمری 11 rings stay open
+   relation/8687585 ایثار 11 rings stay open
+   relation/8687587 لاکان شهر 11 rings stay open
+   relation/8687588 شهرک احمد خمینی 11 rings stay open
+   relation/8687591 شهرک رضوانیه 11 rings stay open
+   relation/8687593 برق 11 rings stay open
+   relation/8687594 پاسارگاد 11 rings stay open
+   relation/8687598 شهرک الهیه 11 rings stay open
+   relation/8687599 طراوت 11 rings stay open
+   relation/8687605 ناسیونال 11 rings stay open
+   relation/8687608 کوی علوی 11 rings stay open
+   relation/8687613 گلستان 11 rings stay open
+   relation/8687615 نیرو دریایی سپاه 11 rings stay open
+   relation/8687616 هواشناسی 11 rings stay open
+   relation/8687617 کوی ترابری 11 rings stay open
+   relation/8687621 اسکله باهنر 11 rings stay open
+   relation/8687624 کوی واحدی 11 rings stay open
+   relation/8687625 relation/8687625 11 rings stay open
+   relation/8687627 جواد الائمه 11 rings stay open
+   relation/8687628 ارشاد 11 rings stay open
+   relation/8687632 شهرک برق 11 rings stay open
+   relation/8687633 جاده سنگر 11 rings stay open
+   relation/8687634 ترواسته 11 rings stay open
+   relation/8687637 استادیوم 11 rings stay open
+   relation/8687644 بیست متری شهدا 11 rings stay open
+   relation/8687645 کوچه مشکی 11 rings stay open
+   relation/8687723 شهرک امیر المومنین 11 rings stay open
+   relation/8687762 میان پشته 11 rings stay open
+   relation/8687926 نه پله 11 rings stay open
+   relation/8687928 ارتش 11 rings stay open
+   relation/8687933 شهرک رزمندگان 11 rings stay open
+   relation/8687936 محله خیر آباد 11 rings stay open
+   relation/8687937 چهارراه کانال 11 rings stay open
+   relation/8687942 دانشگاه 11 rings stay open
+   relation/8687945 پیل علی باغ 11 rings stay open
+   relation/8687946 پشت ورزشگاه 11 rings stay open
+   relation/8687947 مرز شهرک بیدار چشمه 11 rings stay open
+   relation/8687954 سایت اداری استانداری 11 rings stay open
+   relation/8687955 چهاربخش 11 rings stay open
+   relation/8687958 گول اوستی 11 rings stay open
+   relation/8687959 حافظ ۱ 11 rings stay open
+   relation/8687961 دخمه 11 rings stay open
+   relation/8687964 شهرداری 11 rings stay open
+   relation/8687965 شهرک قدس 11 rings stay open
+   relation/8687966 محله جهادیه 11 rings stay open
+   relation/8687971 کسری 11 rings stay open
+   relation/8687975 کوی گیتی 11 rings stay open
+   relation/8687976 میدان 11 rings stay open
+   relation/8687977 سه راه خاور 11 rings stay open
+   relation/8687979 رزمندگان 11 rings stay open
+   relation/8687981 پسیخان 11 rings stay open
+   relation/8687985 شقایق 11 rings stay open
+   relation/8687995 عدالت 11 rings stay open
+   relation/8687996 شنبه بازار 11 rings stay open
+   relation/8687997 دانشگاه علوم پزشکی 11 rings stay open
+   relation/8687999 خیابان ۲۴ متری 11 rings stay open
+   relation/8688012 هنرستان 11 rings stay open
+   relation/8688013 شهرک امام رضا (ع) 11 rings stay open
+   relation/8688039 پاسگاه لاکان 11 rings stay open
+   relation/8688040 کوی پلیس 11 rings stay open
+   relation/8688042 سی متری 11 rings stay open
+   relation/8688043 شهرک صنعتی سمنان 11 rings stay open
+   relation/8688058 شهرک فرهنگیان 11 rings stay open
+   relation/8688060 خیابان ۳۰ متری 11 rings stay open
+   relation/8688069 شهرک صنعتی شرق سمنان 11 rings stay open
+   relation/8688070 مقدم 11 rings stay open
+   relation/8688072 گاومیش آباد - کوت عبداله 11 rings stay open
+   relation/8688073 سپه 11 rings stay open
+   relation/8688083 شور شورا 11 rings stay open
+   relation/8688085 کویخ 11 rings stay open
+   relation/8688092 گلسرخ 11 rings stay open
+   relation/8688111 مرکز-بازار 11 rings stay open
+   relation/8688112 میوه تره بار قدیم 11 rings stay open
+   relation/8688116 کوت عبداله 11 rings stay open
+   relation/8688117 شهرک صنعتی روستای اعلا 11 rings stay open
+   relation/8688128 مسجد اعظم 11 rings stay open
+   relation/8688131 کوت سید صالح 11 rings stay open
+   relation/8688143 کوی رمضان 11 rings stay open
+   relation/8688145 شهرک روزیه 11 rings stay open
+   relation/8688147 کوهستانی 11 rings stay open
+   relation/8688158 عطایی 11 rings stay open
+   relation/8688159 هادی آباد - کوت عبداله 11 rings stay open
+   relation/8688160 سرخی 11 rings stay open
+   relation/8688166 سعدی شمالی 11 rings stay open
+   relation/8688172 شهرک بعثت 11 rings stay open
+   relation/8688173 خرمشاه 11 rings stay open
+   relation/8688178 ملا فرج الله 11 rings stay open
+   relation/8688179 منابع طبیعی 11 rings stay open
+   relation/8688188 شهرک شهید شوکت پور 11 rings stay open
+   relation/8688189 شاکوچه 11 rings stay open
+   relation/8688190 حنا 11 rings stay open
+   relation/8688209 آپادانا 11 rings stay open
+   relation/8688210 کوت نواصر 11 rings stay open
+   relation/8688211 آزمایشگاه مرکزی 11 rings stay open
+   relation/8688213 صفا 11 rings stay open
+   relation/8688218 شهرک خاتم الانبیاء 11 rings stay open
+   relation/8688219 سه راه فرودگاه 11 rings stay open
+   relation/8688220 منبع اب 11 rings stay open
+   relation/8688226 بهارستان 11 rings stay open
+   relation/8688277 محله سید جواد 11 rings stay open
+   relation/8688278 محله کوی اوقاف 11 rings stay open
+   relation/8688282 شهرک صنعتی سپید رود 11 rings stay open
+   relation/8688283 شهید بهشتی 11 rings stay open
+   relation/8688291 منازل سازمانی فرودگاه 11 rings stay open
+   relation/8688293 شهرک یاس 11 rings stay open
+   relation/8688294 موج شکن 11 rings stay open
+   relation/8688295 قره حسنلو 11 rings stay open
+   relation/8688296 هفت آسیاب 11 rings stay open
+   relation/8688297 دروازه شاپور 11 rings stay open
+   relation/8688300 ناحیه 11 rings stay open
+   relation/8688304 شریعتی یک - کوت عبداله 11 rings stay open
+   relation/8688306 یزد باف 11 rings stay open
+   relation/8688307 ایرانشهر 11 rings stay open
+   relation/8688308 کوی سالار 11 rings stay open
+   relation/8688309 کوی شهدا 11 rings stay open
+   relation/8688312 دوشابچی خانه 11 rings stay open
+   relation/8688314 شهرک یاس شمالی 11 rings stay open
+   relation/8688315 کوی لاله 11 rings stay open
+   relation/8688319 ناصر خسرو 11 rings stay open
+   relation/8688322 سوانح سوختگی 11 rings stay open
+   relation/8688323 چم قرق 11 rings stay open
+   relation/8688330 کوچه شهرام 11 rings stay open
+   relation/8688332 سعدی جنوبی 11 rings stay open
+   relation/8688333 چهار منار 11 rings stay open
+   relation/8688336 کوی آغاجاری 11 rings stay open
+   relation/8688338 کوی انتظامی 11 rings stay open
+   relation/8688350 شهرک فاطمیه 11 rings stay open
+   relation/8688351 چراغ برق 11 rings stay open
+   relation/8688354 کوی سپاه 11 rings stay open
+   relation/8688356 چهارراه آتش نشانی 11 rings stay open
+   relation/8688357 بعثت 11 rings stay open
+   relation/8688358 کوی منتظری 11 rings stay open
+   relation/8688364 کسنویه 11 rings stay open
+   relation/8688366 آخر خط 11 rings stay open
+   relation/8688367 مکتب امام 11 rings stay open
+   relation/8688368 سعدی وسط 11 rings stay open
+   relation/8688375 شهرک رابند 11 rings stay open
+   relation/8688376 لطفی 11 rings stay open
+   relation/8688377 مصلی 11 rings stay open
+   relation/8688379 حیدری 11 rings stay open
+   relation/8688382 گیو 11 rings stay open
+   relation/8688391 کوی منابع طبیعی 11 rings stay open
+   relation/8688392 کنعان 11 rings stay open
+   relation/8688396 امام زاده 11 rings stay open
+   relation/8688400 باغ شیخ 11 rings stay open
+   relation/8688406 کوی قائم 11 rings stay open
+   relation/8688407 میرقطب 11 rings stay open
+   relation/8688413 نصرآباد 11 rings stay open
+   relation/8688414 سلسبیل 11 rings stay open
+   relation/8688416 گلچینان 11 rings stay open
+   relation/8688419 شهرک المهدی 11 rings stay open
+   relation/8688420 سالن سرپوشیده 11 rings stay open
+   relation/8688424 شهیدآوینی 11 rings stay open
+   relation/8688433 شهرک دهکده پارسیان 11 rings stay open
+   relation/8688437 فلاحی 11 rings stay open
+   relation/8688443 باغ زمانی 11 rings stay open
+   relation/8688444 حسینیه 11 rings stay open
+   relation/8688445 زنجیر 11 rings stay open
+   relation/8688450 فرهنگ 11 rings stay open
+   relation/8688452 صابرحنان 11 rings stay open
+   relation/8688460 محله پاپالو 11 rings stay open
+   relation/8688461 شیخ داد 11 rings stay open
+   relation/8688466 حسین آباد 11 rings stay open
+   relation/8688467 علی آباد 11 rings stay open
+   relation/8688469 باغ گندم 11 rings stay open
+   relation/8688472 تاناکورا 11 rings stay open
+   relation/8688473 سلمان فارسی 11 rings stay open
+   relation/8688478 شهرک شهدا 11 rings stay open
+   relation/8688481 لب خندق 11 rings stay open
+   relation/8688484 ساوالان 11 rings stay open
+   relation/8688485 کوی امام زاده علی اکبر 11 rings stay open
+   relation/8688487 دروازه شاهی 11 rings stay open
+   relation/8688495 لرد کیوان 11 rings stay open
+   relation/8688497 گمرک 11 rings stay open
+   relation/8688498 فیاض 11 rings stay open
+   relation/8688505 شهرک گلها 11 rings stay open
+   relation/8688511 شاه ابولقاسم 11 rings stay open
+   relation/8688512 کوی اتحاد 11 rings stay open
+   relation/8688513 ایستگاه تیمور 11 rings stay open
+   relation/8688514 منازل کارون 11 rings stay open
+   relation/8688586 امام ۲ 11 rings stay open
+   relation/8688592 جهانگانی 11 rings stay open
+   relation/8688593 حاجی پیرلو 11 rings stay open
+   relation/8688594 چهار پادشاه 11 rings stay open
+   relation/8688595 کوی جانبازان 11 rings stay open
+   relation/8688596 نوروزی 11 rings stay open
+   relation/8688598 کوی ملی حفاری 11 rings stay open
+   relation/8688599 مسجد جامع 11 rings stay open
+   relation/8688600 کاشانی 11 rings stay open
+   relation/8688602 شهرک انقلاب 11 rings stay open
+   relation/8688603 کوی فاطمیه 11 rings stay open
+   relation/8688604 کوی قائم 11 rings stay open
+   relation/8688610 (فرودگاه (مفتح 11 rings stay open
+   relation/8688612 مدیریت 11 rings stay open
+   relation/8688613 کوشک نو 11 rings stay open
+   relation/8688614 پاسداران 11 rings stay open
+   relation/8688618 صحیه 11 rings stay open
+   relation/8688619 نجارخانه 11 rings stay open
+   relation/8688620 یحیی آباد 11 rings stay open
+   relation/8688621 کوی نفت 11 rings stay open
+   relation/8688623 فهادان 11 rings stay open
+   relation/8688624 اوقافی 11 rings stay open
+   relation/8688625 نوغان 11 rings stay open
+   relation/8688627 چهار راه سیروس 11 rings stay open
+   relation/8688629 بازار نو 11 rings stay open
+   relation/8688631 اسلام آباد شرقی 11 rings stay open
+   relation/8688642 اراضی ارتش 11 rings stay open
+   relation/8688643 نیمه شعبان 11 rings stay open
+   relation/8688658 عباس آباد 11 rings stay open
+   relation/8688665 شهرک دردشت 11 rings stay open
+   relation/8688668 رجایی شهر (گوهردشت) 11 rings stay open
+   relation/8688813 انصارالحسین 11 rings stay open
+   relation/8688814 وزیر آباد 11 rings stay open
+   relation/8688822 شهرک زیارت 11 rings stay open
+   relation/8688823 پردیس 11 rings stay open
+   relation/8688831 شهرک نفت 11 rings stay open
+   relation/8688833 شهرک گلمان 10 rings stay open
+   relation/8688839 کوی بهار 11 rings stay open
+   relation/8688844 باغات عباس آباد 11 rings stay open
+   relation/8688847 شهرک رجائی 11 rings stay open
+   relation/8688872 خضر 11 rings stay open
+   relation/8688873 نادری 11 rings stay open
+   relation/8688877 آسیای میانه 11 rings stay open
+   relation/8688953 کوی نیرو 11 rings stay open
+   relation/8688957 منطقه دربند 11 rings stay open
+   relation/8688970 بنیاد 11 rings stay open
+   relation/8688975 دروازه ارک 11 rings stay open
+   relation/8688978 گیلوران 11 rings stay open
+   relation/8688979 کارآموزی 11 rings stay open
+   relation/8688987 جنت آباد 11 rings stay open
+   relation/8688989 فخب 11 rings stay open
+   relation/8688990 جنگیه 11 rings stay open
+   relation/8688993 صوفی آباد 11 rings stay open
+   relation/8688997 سر جمع 11 rings stay open
+   relation/8689030 باغات دربند 11 rings stay open
+   relation/8689033 ابودبس 11 rings stay open
+   relation/8689066 کوی شاهد 11 rings stay open
+   relation/8689067 کوی پیروزی 11 rings stay open
+   relation/8689072 آخر آسفالت 11 rings stay open
+   relation/8689073 مسکن مهر 11 rings stay open
+   relation/8689075 امیرکبیر 11 rings stay open
+   relation/8689078 شهرک ولیعصر 11 rings stay open
+   relation/8689080 شهرک رازی 11 rings stay open
+   relation/8689083 پیربازار 11 rings stay open
+   relation/8689086 کاشف السلطنه 11 rings stay open
+   relation/8689088 سیدآسیه 11 rings stay open
+   relation/8689093 شهرک شهرداری 11 rings stay open
+   relation/8689095 زیتون کارمندی 11 rings stay open
+   relation/8689096 پرستار 11 rings stay open
+   relation/8689103 ام الطمیر 11 rings stay open
+   relation/8689114 امجدیه 11 rings stay open
+   relation/8689116 شهرک کلاهدوز 11 rings stay open
+   relation/8689117 شهرک ظفر 11 rings stay open
+   relation/8689121 اسلام آباد غربی 11 rings stay open
+   relation/8689124 تیپ لشگر۱۸۴ نیروی زمینی ارتش 11 rings stay open
+   relation/8689125 بهزاد شهر 11 rings stay open
+   relation/8689135 پردیس دو 11 rings stay open
+   relation/8689136 کوی ملی راه 11 rings stay open
+   relation/8689137 کوی طالقانی 11 rings stay open
+   relation/8689138 کنارگذر 11 rings stay open
+   relation/8689140 سه راه امجدیه 11 rings stay open
+   relation/8689146 شهرک انقلاب 11 rings stay open
+   relation/8689148 حزین 11 rings stay open
+   relation/8689186 کلویر یک 11 rings stay open
+   relation/8689207 شهرک طالب آباد 11 rings stay open
+   relation/8689208 کشتارگاه 11 rings stay open
+   relation/8689209 عظیمیه 11 rings stay open
+   relation/8689214 زمین ورزشی 11 rings stay open
+   relation/8689221 کلیور 11 rings stay open
+   relation/8689232 کوه بیجار 11 rings stay open
+   relation/8689234 بدر آباد سفلی 11 rings stay open
+   relation/8689240 پوشش 11 rings stay open
+   relation/8689243 حسن رود 11 rings stay open
+   relation/8689244 کوی جواهری 11 rings stay open
+   relation/8689251 شهرک جهان نما 11 rings stay open
+   relation/8689253 کوروش 11 rings stay open
+   relation/8689255 سلیم آباد - سه راه خرمشهر 11 rings stay open
+   relation/8689260 خیابان زندوکیلی 11 rings stay open
+   relation/8689261 کلاک بالا 11 rings stay open
+   relation/8689438 ایستگاه ساختمان 11 rings stay open
+   relation/8689445 سیاحی - سه راه خرمشهر 11 rings stay open
+   relation/8689467 پاستوریزه 11 rings stay open
+   relation/8689472 کلاک نو 11 rings stay open
+   relation/8689473 شهرک توسعه نیشکر 11 rings stay open
+   relation/8689475 کوی استادان 11 rings stay open
+   relation/8689477 زرگان 11 rings stay open
+   relation/8689479 بدر آباد علیا 11 rings stay open
+   relation/8689493 دانشگاه آزاد اسلامی 11 rings stay open
+   relation/8689497 خلج آباد 11 rings stay open
+   relation/8689503 کفترود 11 rings stay open
+   relation/8689504 کوی مندلی - سه راه خرمشهر 11 rings stay open
+   relation/8689512 شهرک شهید عباس پور 11 rings stay open
+   relation/8689514 یوسف آباد 11 rings stay open
+   relation/8689516 عین دو 11 rings stay open
+   relation/8689532 کوی عابدی 11 rings stay open
+   relation/8689533 کوی مهندسان 11 rings stay open
+   relation/8689536 شیبان 11 rings stay open
+   relation/8689537 زوویه ۲ 11 rings stay open
+   relation/8689539 شهرک طالقانی 11 rings stay open
+   relation/8689582 شبیشه 11 rings stay open
+   relation/8689583 سید خلف 11 rings stay open
+   relation/8689594 خیطالرواس 11 rings stay open
+   relation/8689622 کوی فرهنگیان 11 rings stay open
+   relation/8689623 ملاثانی 11 rings stay open
+   relation/8690138 فدک 11 rings stay open
+   relation/8690223 پیشاهنگی 11 rings stay open
+   relation/8690563 اکبر آباد 11 rings stay open
+   relation/8690575 اختر آباد (اخگر آباد)ء 11 rings stay open
+   relation/8690592 رحیم اباد 11 rings stay open
+   relation/8690791 سردار جنگل 11 rings stay open
+   relation/8691491 زنگی 11 rings stay open
+   relation/8691510 حسین آباد 11 rings stay open
+   relation/8691516 احد آباد 11 rings stay open
+   relation/8691534 رجب آباد 11 rings stay open
+   relation/8691562 شعبان آباد 11 rings stay open
+   relation/8691587 ملک آباد 11 rings stay open
+   relation/8691608 اسد آباد 11 rings stay open
+   relation/8691673 کرج نو 11 rings stay open
+   relation/8691681 آق تپه 11 rings stay open
+   relation/8691775 کاشف 11 rings stay open
+   relation/8691802 شهرک جانبازان 11 rings stay open
+   relation/8691803 کوی مهر 11 rings stay open
+   relation/8691808 کوی زنبق 11 rings stay open
+   relation/8691811 شهرک سلمان فارسی 11 rings stay open
+   relation/8691849 کیانمهر 11 rings stay open
+   relation/8691867 سوستان 11 rings stay open
+   relation/8691885 شیطان کوه 11 rings stay open
+   relation/8691905 شیخ زاهد 11 rings stay open
+   relation/8692417 گلستان 11 rings stay open
+   relation/8693349 شهرک دهکده 11 rings stay open
+   relation/8694293 گلشهر ویلا 11 rings stay open
+   relation/8694534 کوی خزر 11 rings stay open
+   relation/8694577 کوی آزادگان 11 rings stay open
+   relation/8694597 فاز ۱ مهرشهر 11 rings stay open
+   relation/8694601 تلوری 11 rings stay open
+   relation/8694608 فاز ۲ مهرشهر 11 rings stay open
+   relation/8694613 امیرشهید 11 rings stay open
+   relation/8694614 فاز ۳ مهرشهر 11 rings stay open
+   relation/8694662 سهیل بیگی 11 rings stay open
+   relation/8694671 استخر لاهیجان 11 rings stay open
+   relation/8694676 اسلام‌آباد 11 rings stay open
+   relation/8694682 مصباح 11 rings stay open
+   relation/8694683 دارایی 11 rings stay open
+   relation/8694723 اصفهانی ها 11 rings stay open
+   relation/8694748 قلمستان 11 rings stay open
+   relation/8694753 انقلاب 11 rings stay open
+   relation/8694808 جیر سر 11 rings stay open
+   relation/8694821 شهرک فهمیده 11 rings stay open
+   relation/8694845 شهدا 11 rings stay open
+   relation/8694949 شهید کریمی 11 rings stay open
+   relation/8694965 شهرک نهال و بذر 11 rings stay open
+   relation/8695008 غریب آباد 11 rings stay open
+   relation/8695009 خمیر کلایه 11 rings stay open
+   relation/8695010 مجتمع مسکونی عقاب نهاجا 11 rings stay open
+   relation/8695015 طالقانی 11 rings stay open
+   relation/8695020 حصارک بالا 11 rings stay open
+   relation/8695022 شهرک پیام 11 rings stay open
+   relation/8695036 اردو بازار 11 rings stay open
+   relation/8695192 کاشف غربی 11 rings stay open
+   relation/8695193 کاروانسرابر 11 rings stay open
+   relation/8695200 جهانشهر 11 rings stay open
+   relation/8695303 فاز ۴ مهرشهر 11 rings stay open
+   relation/8695304 آیت الله کاشانی 11 rings stay open
+   relation/8695307 کوی مدرس 11 rings stay open
+   relation/8695314 جمهوری 11 rings stay open
+   relation/8695331 محدوده پارک بانوان 11 rings stay open
+   relation/8695332 لاشیدان 11 rings stay open
+   relation/8695420 بازکیا گوراب 11 rings stay open
+   relation/8695505 لاشیدان حکومتی 11 rings stay open
+   relation/8695519 توستان 11 rings stay open
+   relation/8695569 حصارک پایین 11 rings stay open
+   relation/8695576 محدوده شهرک صنعتی 11 rings stay open
+   relation/8695592 لاشیدان مطلق 11 rings stay open
+   relation/8695619 سیاهکوچه 11 rings stay open
+   relation/8696247 گلسار 11 rings stay open
+   relation/8696250 ائمه 11 rings stay open
+   relation/8696253 گلمغان 11 rings stay open
+   relation/8696257 شهرک آزادی 11 rings stay open
+   relation/8696260 رضوان 11 rings stay open
+   relation/8696263 شهرک کارشناسان 11 rings stay open
+   relation/8696266 نادری 11 rings stay open
+   relation/8696269 کوثر 11 rings stay open
+   relation/8696724 شادهسر 11 rings stay open
+   relation/8696743 بیجار بنه 11 rings stay open
+   relation/8696786 نخجیر کلایه 11 rings stay open
+   relation/8696787 شیخانبر 11 rings stay open
+   relation/8696910 دیزبن 11 rings stay open
+   relation/8697306 شهرک فرهنگیان 11 rings stay open
+   relation/8697676 بوجایه 11 rings stay open
+   relation/8697721 کوی زمانی 11 rings stay open
+   relation/8697745 کوهبنه 11 rings stay open
+   relation/8700245 کارمندان 11 rings stay open
+   relation/8719553 دهشتر 11 rings stay open
+   relation/8726550 (جعفرآباد (طبرسی 11 rings stay open
+   relation/8727523 حاجی آباد 11 rings stay open
+   relation/8727978 شهرک البرز ۳ 11 rings stay open
+   relation/8727979 شهرک البرز ۲ 11 rings stay open
+   relation/8727985 شهرک کوثر 11 rings stay open
+   relation/8739266 چغامیرزا 11 rings stay open
+   relation/8768586 خزانه 11 rings stay open
+   relation/8768617 عید گاه 11 rings stay open
+   relation/8768618 دلیجه 11 rings stay open
+   relation/8768619 شهرک ارازقلی شیرمحمدلی 11 rings stay open
+   relation/8768670 بیست دستگاه 11 rings stay open
+   relation/8768672 استاندارد 11 rings stay open
+   relation/8768673 زمین شهری 11 rings stay open
+   relation/8768686 دژ 11 rings stay open
+   relation/8768704 الیاس آباد 11 rings stay open
+   relation/8768940 آق تکه خان آق لر 11 rings stay open
+   relation/8769052 شهرک شهرداری 11 rings stay open
+   relation/8769415 شهرک فرهنگیان 11 rings stay open
+   relation/8769416 شهرک مخابرات 11 rings stay open
+   relation/8769498 کل آباد 11 rings stay open
+   relation/8769505 ایثار معلم 11 rings stay open
+   relation/8769516 حکیم آباد 11 rings stay open
+   relation/8769517 محمد آباد 11 rings stay open
+   relation/8769543 طعنه 11 rings stay open
+   relation/8769545 محمد آلق 11 rings stay open
+   relation/8769580 کرکز 11 rings stay open
+   relation/8780662 عباسیه 11 rings stay open
+   relation/8785879 قلندذر آباد پایین 11 rings stay open
+   relation/8785942 راهنمایی 11 rings stay open
+   relation/8785943 سجاد شهر 11 rings stay open
+   relation/8785944 احمد آباد 11 rings stay open
+   relation/8785945 بهشت 11 rings stay open
+   relation/8785946 فلسطین 11 rings stay open
+   relation/8785947 آبکوه 11 rings stay open
+   relation/8785948 ارشاد 11 rings stay open
+   relation/8785949 گوهرشاد 11 rings stay open
+   relation/8785950 کلاهدوز 11 rings stay open
+   relation/8785951 سناباد 11 rings stay open
+   relation/8785952 سعد آباد 11 rings stay open
+   relation/8788794 وحدت 11 rings stay open
+   relation/8788795 فدک 11 rings stay open
+   relation/8788796 امیر 11 rings stay open
+   relation/8788797 بهاران 11 rings stay open
+   relation/8788798 جانباز 11 rings stay open
+   relation/8788799 شهید فرامرز عباسی 11 rings stay open
+   relation/8788800 هدایت 11 rings stay open
+   relation/8788801 قائم 11 rings stay open
+   relation/8788802 ایثارگران 11 rings stay open
+   relation/8788803 شفا 11 rings stay open
+   relation/8788804 عامل 11 rings stay open
+   relation/8788805 شهید مطهری 11 rings stay open
+   relation/8788806 عبادی 11 rings stay open
+   relation/8788807 هنرور 11 rings stay open
+   relation/8788808 سمزقند 11 rings stay open
+   relation/8792420 شهید بصیر 11 rings stay open
+   relation/8792421 شهرک مطهری 11 rings stay open
+   relation/8792422 مشهدقلی 11 rings stay open
+   relation/8792423 توس 11 rings stay open
+   relation/8792424 مهدی آباد 11 rings stay open
+   relation/8792426 حضرت حجت 11 rings stay open
+   relation/8792427 نوید 11 rings stay open
+   relation/8796694 گاز 11 rings stay open
+   relation/8796695 رسالت 11 rings stay open
+   relation/8796696 طبرسی شمالی 11 rings stay open
+   relation/8796697 بلال 11 rings stay open
+   relation/8796698 فاطمیه 11 rings stay open
+   relation/8796699 راه آهن 11 rings stay open
+   relation/8796700 شهید هاشمی نژاد 11 rings stay open
+   relation/8796701 کوی دروی 11 rings stay open
+   relation/8796702 سیس آباد 11 rings stay open
+   relation/8796703 خواجه ربیع 11 rings stay open
+   relation/8796704 بهمن 11 rings stay open
+   relation/8796705 شهید احمدی روشن 11 rings stay open
+   relation/8796706 شهید علی محمدی 11 rings stay open
+   relation/8796707 شهرک مهرگان 11 rings stay open
+   relation/8796708 شهید شهریاری 11 rings stay open
+   relation/8810327 ناحیه ۴ منطقه ۳ 10 rings stay open
+   relation/8810328 ناحیه ۱ منطقه ۳ 10 rings stay open
+   relation/8810329 ناحیه ۲ منطقه ۳ 10 rings stay open
+   relation/8810330 ناحیه ۳ منطقه ۳ 10 rings stay open
+   relation/8810554 ایثار 11 rings stay open
+   relation/8810555 گلشور 11 rings stay open
+   relation/8810556 طلاب 11 rings stay open
+   relation/8810557 ابوذر 11 rings stay open
+   relation/8810558 وحید 11 rings stay open
+   relation/8810559 تلگرد 11 rings stay open
+   relation/8810560 پنجتن 11 rings stay open
+   relation/8810561 رده 11 rings stay open
+   relation/8810562 پنجتن آل عبا 11 rings stay open
+   relation/8810563 شهید قربانی 11 rings stay open
+   relation/8815013 حسین آباد 11 rings stay open
+   relation/8815014 رضاییه 11 rings stay open
+   relation/8815015 سجادیه 11 rings stay open
+   relation/8815016 شهید آوینی 11 rings stay open
+   relation/8815017 ثامن 11 rings stay open
+   relation/8815018 نیزه 11 rings stay open
+   relation/8815019 امیر المومنین 11 rings stay open
+   relation/8815020 مهدی آباد 11 rings stay open
+   relation/8815021 شهرک مهر آباد 11 rings stay open
+   relation/8815662 شهرک شهید باهنر 11 rings stay open
+   relation/8815663 چهنو 11 rings stay open
+   relation/8815664 شیرودی 11 rings stay open
+   relation/8815665 کارمندان اول 11 rings stay open
+   relation/8815666 کارمندان دوم 11 rings stay open
+   relation/8815667 محمد آباد 11 rings stay open
+   relation/8815668 مصطفی خمینی 11 rings stay open
+   relation/8815669 شهرک شیرین 11 rings stay open
+   relation/8815670 کشاورز 11 rings stay open
+   relation/8815671 شهید معقول 11 rings stay open
+   relation/8815672 امیر آباد 11 rings stay open
+   relation/8815673 پورسینا 11 rings stay open
+   relation/8815674 موعود 11 rings stay open
+   relation/8815675 اروند 11 rings stay open
+   relation/8815676 انصار 11 rings stay open
+   relation/8819504 شهرک رزمندگان 11 rings stay open
+   relation/8819605 شهرک امام خمینی 11 rings stay open
+   relation/8824629 عسگریه 11 rings stay open
+   relation/8824630 انقلاب 11 rings stay open
+   relation/8824631 طرق 11 rings stay open
+   relation/8824632 ایوان 11 rings stay open
+   relation/8824633 رباط 11 rings stay open
+   relation/8824634 شهرک ابوذر 11 rings stay open
+   relation/8824635 شهرک بهارستان 11 rings stay open
+   relation/8824636 کوی سیدی 11 rings stay open
+   relation/8824637 کوی ولیعصر 11 rings stay open
+   relation/8824638 کوی المهدی 11 rings stay open
+   relation/8824639 ایمان 11 rings stay open
+   relation/8824640 کوی پلیس 11 rings stay open
+   relation/8824641 پروین اعتصامی 11 rings stay open
+   relation/8824642 مقدم 11 rings stay open
+   relation/8824643 کارگران 11 rings stay open
+   relation/8824644 هفده شهریور 11 rings stay open
+   relation/8824645 کوشش 11 rings stay open
+   relation/8824646 عنصری 11 rings stay open
+   relation/8824866 شهید بهشتی 11 rings stay open
+   relation/8824867 امام خمینی 11 rings stay open
+   relation/8824868 خرمشهر 11 rings stay open
+   relation/8824869 امام رضا (ع) 11 rings stay open
+   relation/8824870 کوهسنگی 11 rings stay open
+   relation/8824871 ده دی 11 rings stay open
+   relation/8824872 جنت 11 rings stay open
+   relation/8824873 سلام 11 rings stay open
+   relation/8824874 دانش 11 rings stay open
+   relation/8824875 آیت الله خامنه ای 11 rings stay open
+   relation/8824876 سراب 11 rings stay open
+   relation/8825564 شهرک قدس 11 rings stay open
+   relation/8833659 اقبال 11 rings stay open
+   relation/8833660 شهرآرا 11 rings stay open
+   relation/8833661 آب و برق 11 rings stay open
+   relation/8833662 حافظ 11 rings stay open
+   relation/8833663 هنرستان 11 rings stay open
+   relation/8833664 نیروی هوایی 11 rings stay open
+   relation/8833665 چهارچشمه 11 rings stay open
+   relation/8833666 سرافرازان 11 rings stay open
+   relation/8833667 کوثر 11 rings stay open
+   relation/8833668 نوفل لوشاتو 11 rings stay open
+   relation/8833669 رضاشهر 11 rings stay open
+   relation/8833670 بهارستان 11 rings stay open
+   relation/8833768 نرگس 11 rings stay open
+   relation/8833769 فرهنگیان 11 rings stay open
+   relation/8833770 شهرک لشکر 11 rings stay open
+   relation/8833771 امامیه 11 rings stay open
+   relation/8833772 شاهد 11 rings stay open
+   relation/8833773 استاد یوسفی 11 rings stay open
+   relation/8833774 ولیعصر 11 rings stay open
+   relation/8833775 حجاب 11 rings stay open
+   relation/8833776 شهرک رازی 11 rings stay open
+   relation/8833777 خاتم الانبیا 11 rings stay open
+   relation/8833778 ایثارگران 11 rings stay open
+   relation/8833779 شهرک امام هادی 11 rings stay open
+   relation/8833839 فارغ التحصیلان 11 rings stay open
+   relation/8833840 شریف 11 rings stay open
+   relation/8833841 تربیت 11 rings stay open
+   relation/8833842 دانشجو 11 rings stay open
+   relation/8833843 فرهنگ 11 rings stay open
+   relation/8833844 سید رضی 11 rings stay open
+   relation/8833845 شهید رضوی 11 rings stay open
+   relation/8833846 زیبا شهر 11 rings stay open
+   relation/8833847 آزادشهر 11 rings stay open
+   relation/8833947 اکبرآباد 11 rings stay open
+   relation/8833948 امیریه 11 rings stay open
+   relation/8833949 الهیه 11 rings stay open
+   relation/8833950 جاهد شهر 11 rings stay open
+   relation/8834223 پایین خیابان 11 rings stay open
+   relation/8834224 عیدگاه 11 rings stay open
+   relation/8834225 بالا خیابان 11 rings stay open
+   relation/8834226 دریادل 11 rings stay open
+   relation/8834227 نوغان 11 rings stay open
+   relation/8835518 فخرآباد 11 rings stay open
+   relation/8842275 علی آباد سعدگان 11 rings stay open
+   relation/8842276 باغ شریفی 11 rings stay open
+   relation/8842277 زاد 11 rings stay open
+   relation/8842278 مهر آباد 11 rings stay open
+   relation/8842279 قم نو 11 rings stay open
+   relation/8842280 میدان نو 11 rings stay open
+   relation/8842282 باغ شازده 11 rings stay open
+   relation/8842283 حاج خلیل 11 rings stay open
+   relation/8842284 زاد 11 rings stay open
+   relation/8842285 وادی السلام 11 rings stay open
+   relation/8842286 فرهنگیان و شهربانی 11 rings stay open
+   relation/8842287 اراضی بهداری 11 rings stay open
+   relation/8842288 امام زاده ابراهیم 11 rings stay open
+   relation/8842289 پشت انبار نفت 11 rings stay open
+   relation/8842290 آقا بقال شیخ مهدی نایب حسین 11 rings stay open
+   relation/8842291 لسانی 11 rings stay open
+   relation/8842292 حنیف نژاد 11 rings stay open
+   relation/8842293 ژاندارمها 11 rings stay open
+   relation/8842294 اسمعیل آباد 11 rings stay open
+   relation/8842295 دروازه چوبی 11 rings stay open
+   relation/8842296 تولید دارو و یخچال 11 rings stay open
+   relation/8842297 طلاب غیر ایرانی 11 rings stay open
+   relation/8842298 نخودی 11 rings stay open
+   relation/8842299 علی آباد 11 rings stay open
+   relation/8842301 محمد آباد 11 rings stay open
+   relation/8842302 سید معصوم 11 rings stay open
+   relation/8842303 قلعه کامکار 11 rings stay open
+   relation/8842304 شهید صیاد شیرازی 11 rings stay open
+   relation/8842305 شهرک امام حسین 11 rings stay open
+   relation/8842306 شهرک فاطمیه 11 rings stay open
+   relation/8842307 شهرک امام حسن 11 rings stay open
+   relation/8842308 شهرک مهدیه 11 rings stay open
+   relation/8842309 شهرک توانیر 11 rings stay open
+   relation/8842607 کوی بهارستان 11 rings stay open
+   relation/8842703 شهرک رادیو 11 rings stay open
+   relation/8842734 کارخانه خرما 11 rings stay open
+   relation/8842751 هنرستان 11 rings stay open
+   relation/8842764 آرشام 11 rings stay open
+   relation/8842777 امیر کبیر 11 rings stay open
+   relation/8842790 عربخانه 11 rings stay open
+   relation/8842834 باغدشت 11 rings stay open
+   relation/8842872 نهصد متری 11 rings stay open
+   relation/8842880 مهداب 11 rings stay open
+   relation/8842975 قصر حمید 11 rings stay open
+   relation/8842980 باغخان 11 rings stay open
+   relation/8842982 آزادی 11 rings stay open
+   relation/8842991 لرستانی ها 11 rings stay open
+   relation/8843232 عباسعلی 11 rings stay open
+   relation/8843248 کوزران 11 rings stay open
+   relation/8843259 دلگشا 11 rings stay open
+   relation/8843262 دشتوئیه 11 rings stay open
+   relation/8843273 تربیت بدنی 11 rings stay open
+   relation/8843275 بازار 11 rings stay open
+   relation/8843310 عیش آباد 11 rings stay open
+   relation/8843315 سنگستان 11 rings stay open
+   relation/8843326 سید طاهرالدین 11 rings stay open
+   relation/8843338 سیاه خانه 11 rings stay open
+   relation/8843343 حافظ آباد 11 rings stay open
+   relation/8855333 قلعه عموحسین 11 rings stay open
+   relation/8855334 شاه احمد قاسم 11 rings stay open
+   relation/8855335 شهید رجایی 11 rings stay open
+   relation/8855336 باغ اشرافی 11 rings stay open
+   relation/8855337 دروازه قلعه 11 rings stay open
+   relation/8855338 جوی شور 11 rings stay open
+   relation/8855339 صدوق 11 rings stay open
+   relation/8855340 صفائیه 11 rings stay open
+   relation/8855341 یخچال قاضی 11 rings stay open
+   relation/8855342 ارم 11 rings stay open
+   relation/8855343 عشقعلی 11 rings stay open
+   relation/8855344 تکیه آقا سید حسنی 11 rings stay open
+   relation/8855345 الوندیه و گذر صادق 11 rings stay open
+   relation/8855346 لبچال 11 rings stay open
+   relation/8855347 گذر قلعه 11 rings stay open
+   relation/8855348 خندق 11 rings stay open
+   relation/8855349 حمام تالار 11 rings stay open
+   relation/8855350 چهار مردان 11 rings stay open
+   relation/8855351 سنگ بند 11 rings stay open
+   relation/8855352 سیدان 11 rings stay open
+   relation/8855353 سرحوض 11 rings stay open
+   relation/8855354 دروازه کاشان 11 rings stay open
+   relation/8855355 سربخش 11 rings stay open
+   relation/8855356 در بهشت 11 rings stay open
+   relation/8855357 عربستان 11 rings stay open
+   relation/8855358 رضویه 11 rings stay open
+   relation/8855359 آلوچو 11 rings stay open
+   relation/8855360 باغ پنبه 11 rings stay open
+   relation/8855361 رضویه 11 rings stay open
+   relation/8855362 نکویی 11 rings stay open
+   relation/8855363 منبع آب 11 rings stay open
+   relation/8855365 شهرک سازمان آب 11 rings stay open
+   relation/8855366 براسون 11 rings stay open
+   relation/8855367 مهدیه 11 rings stay open
+   relation/8855368 باغ کرباسی 11 rings stay open
+   relation/8855369 مجیدیه 11 rings stay open
+   relation/8855370 کاسه گران 11 rings stay open
+   relation/8855371 شهرک طالقانی 11 rings stay open
+   relation/8855372 relation/8855372 11 rings stay open
+   relation/8855373 نوقطار 11 rings stay open
+   relation/8855374 عمار یاسر 11 rings stay open
+   relation/8855375 چهار امامزاده 11 rings stay open
+   relation/8855376 باجک سه 11 rings stay open
+   relation/8858607 صفاشهر 11 rings stay open
+   relation/8858608 انسجام 11 rings stay open
+   relation/8858609 یزدانشهر 11 rings stay open
+   relation/8858610 میرزائیه 11 rings stay open
+   relation/8858611 قلعه یزدیها 11 rings stay open
+   relation/8858612 زنبیل آباد 11 rings stay open
+   relation/8858613 سالاریه 11 rings stay open
+   relation/8858615 زینبیه 11 rings stay open
+   relation/8858618 صادقی 11 rings stay open
+   relation/8858622 بلوار امین و ساحلی 11 rings stay open
+   relation/8858625 بکایی 11 rings stay open
+   relation/8863117 ناحیه۱ منطقه ۱ 10 rings stay open
+   relation/8863118 ناحیه۲ منطقه ۱ 10 rings stay open
+   relation/8873125 ناحیه ۳ منطقه ۷ 10 rings stay open
+   relation/8873126 ناحیه ۲ منطقه ۷ 10 rings stay open
+   relation/8873127 ناحیه ۱ منطقه ۷ 10 rings stay open
+   relation/8873128 ناحیه ۲ منطقه ۸ 10 rings stay open
+   relation/8873129 ناحیه ۱ منطقه ۸ 10 rings stay open
+   relation/8873130 ناحیه ۳ منطقه ۲ 10 rings stay open
+   relation/8873131 ناحیه ۲ منطقه ۲ 10 rings stay open
+   relation/8873132 ناحیه ۴ منطقه ۲ 10 rings stay open
+   relation/8873133 ناحیه ۱ منطقه ۲ 10 rings stay open
+   relation/8873134 ناحیه ۳ منطقه ۴ 10 rings stay open
+   relation/8873135 ناحیه ۲ منطقه ۴ 10 rings stay open
+   relation/8873136 ناحیه ۱ منطقه ۴ 10 rings stay open
+   relation/8903948 معلم 11 rings stay open
+   relation/8903967 سید الشهداء 11 rings stay open
+   relation/8903990 صوفی آباد 11 rings stay open
+   relation/8904135 تیپ یکم پیاده سید الشهداء 11 rings stay open
+   relation/8904136 شهربازی 11 rings stay open
+   relation/8904139 نیروگاه برق 11 rings stay open
+   relation/8910703 شیخ بهایی 11 rings stay open
+   relation/8928898 افلاطونیان 11 rings stay open
+   relation/8929605 جلالی 11 rings stay open
+   relation/8929606 مخ بلند 11 rings stay open
+   relation/8929607 دواس 11 rings stay open
+   relation/8929608 بهمنی 11 rings stay open
+   relation/8929609 خواجه‌ها 11 rings stay open
+   relation/8929610 دانشگاه 11 rings stay open
+   relation/8929611 ریشهر 11 rings stay open
+   relation/8929612 آب شیرین کن 11 rings stay open
+   relation/8929613 شغاب 11 rings stay open
+   relation/8940876 امام زاده عبدالمهیمن 11 rings stay open
+   relation/8940877 سبزآباد 11 rings stay open
+   relation/8940878 سرتل 11 rings stay open
+   relation/8959323 تنگک اول 11 rings stay open
+   relation/8959324 تنگک دوم 11 rings stay open
+   relation/8959325 تنگک سوم 11 rings stay open
+   relation/8974266 پایگاه هوایی 11 rings stay open
+   relation/8974267 مسکن‌مهر 11 rings stay open
+   relation/8974268 باغ زهرا 11 rings stay open
+   relation/8974273 بی‌سیم 11 rings stay open
+   relation/8974279 نیایش 11 rings stay open
+   relation/8974343 سنتو 11 rings stay open
+   relation/8974344 کوی فرهنگیان 11 rings stay open
+   relation/8974360 آرامستان بم 11 rings stay open
+   relation/8974361 ارگ بم 11 rings stay open
+   relation/8987231 دو راهی ایسینی 11 rings stay open
+   relation/8987232 شهرک مهر 11 rings stay open
+   relation/8989659 دانشگاه بم 11 rings stay open
+   relation/8989660 شهرک صنعتی 11 rings stay open
+   relation/9033360 شهرک زیتون 11 rings stay open
+   relation/9036626 پایگاه دریایی 11 rings stay open
+   relation/9036627 ساحلی 11 rings stay open
+   relation/9036628 پودر 11 rings stay open
+   relation/9036629 صلح‌آباد 11 rings stay open
+   relation/9036630 هزار دستگاه 11 rings stay open
+   relation/9036631 شهرک فضیلت 11 rings stay open
+   relation/9036632 شکری 11 rings stay open
+   relation/9036633 عاشوری 11 rings stay open
+   relation/9036634 سنگی 11 rings stay open
+   relation/9036635 هلالی 11 rings stay open
+   relation/9039096 قریشی 11 rings stay open
+   relation/9039097 خیام شرقی 11 rings stay open
+   relation/9039098 نسترن شرقی 11 rings stay open
+   relation/9039099 خیام غربی 11 rings stay open
+   relation/9039100 نسترن غربی 11 rings stay open
+   relation/9039101 شانزده متری 11 rings stay open
+   relation/9039102 سرحدی 11 rings stay open
+   relation/9039103 مرکز فردیس 11 rings stay open
+   relation/9039129 شهرک سپاه 11 rings stay open
+   relation/9039130 فرامرزیه 11 rings stay open
+   relation/9039131 شهرک ناز 11 rings stay open
+   relation/9039143 شهرک طالقانی 11 rings stay open
+   relation/9042642 وکیل آباد 11 rings stay open
+   relation/9042643 فردوسی 11 rings stay open
+   relation/9042644 چهاربرج 11 rings stay open
+   relation/9042645 کلاته برفی 11 rings stay open
+   relation/9042646 ناحیه ۲ منطقه ۱۲ 10 rings stay open
+   relation/9042648 ناحیه ۲ منطقه ۹ 10 rings stay open
+   relation/9042649 ناحیه ۱ منطقه ۹ 10 rings stay open
+   relation/9042650 ناحیه ۳ منطقه ۶ 10 rings stay open
+   relation/9042651 ناحیه ۲ منطقه ۶ 10 rings stay open
+   relation/9042652 ناحیه ۱ منطقه ۶ 10 rings stay open
+   relation/9042653 ناحیه ۲ منطقه ۵ 10 rings stay open
+   relation/9042654 ناحیه ۱ منطقه ۵ 10 rings stay open
+   relation/9042656 ناحیه ۲ منطقه ۱۰ 10 rings stay open
+   relation/9042657 ناحیه ۱ منطقه ۱۰ 10 rings stay open
+   relation/9042658 ناحیه ۲ منطقه ۱۱ 10 rings stay open
+   relation/9042659 ناحیه ۱ منطقه ۱۱ 10 rings stay open
+   relation/9042660 ناحیه ۱ منطقه ۱۰ 10 rings stay open
+   relation/9042661 ناحیه ۳ منطقه ۱۲ 10 rings stay open
+   relation/9068585 آبادگران 11 rings stay open
+   relation/9068586 ترمینال مسافربری امام رضا 11 rings stay open
+   relation/9068587 حرم مطهر رضوی 11 rings stay open
+   relation/9081356 جفره ماهینی 11 rings stay open
+   relation/9081362 فرهنگیان 11 rings stay open
+   relation/9093101 چقاگلان 11 rings stay open
+   relation/9093102 حافظیه 11 rings stay open
+   relation/9117266 کوی بندر 11 rings stay open
+   relation/9167400 شهرک شهرداری 11 rings stay open
+   relation/9167401 تهرانسر شرقی 11 rings stay open
+   relation/9167402 شهرک دریا 11 rings stay open
+   relation/9167403 تهرانسر غربی 11 rings stay open
+   relation/9167404 تهرانسر مرکزی 11 rings stay open
+   relation/9167405 باشگاه نفت 11 rings stay open
+   relation/9167406 تهرانسر شمالی 11 rings stay open
+   relation/9167407 شهرک پاسداران 11 rings stay open
+   relation/9167408 سازمان برنامه شمالی 11 rings stay open
+   relation/9167409 جنت‌ آباد جنوبی 11 rings stay open
+   relation/9167410 شهران جنوبی 11 rings stay open
+   relation/9167411 جنت‌ آباد شمالی 11 rings stay open
+   relation/9167412 فتح - صنعتی 11 rings stay open
+   relation/9167413 کوی بیمه 11 rings stay open
+   relation/9167415 دریا 11 rings stay open
+   relation/9167418 شمس آباد 11 rings stay open
+   relation/9167426 مسگرآباد 11 rings stay open
+   relation/9167427 افسریه جنوبی 11 rings stay open
+   relation/9167429 قصر فیروزه ۲ 11 rings stay open
+   relation/9167430 قصر فیروزه ۱ 11 rings stay open
+   relation/9167437 نارمک جنوبی 11 rings stay open
+   relation/9167438 تهرانپارس غربی 11 rings stay open
+   relation/9167439 تهرانپارس شرقی 11 rings stay open
+   relation/9172763 ایران ترانسفو 11 rings stay open
+   relation/9172764 شهرک مهدیه سایان 11 rings stay open
+   relation/9172765 کوی وحدت 11 rings stay open
+   relation/9172766 جهاد 11 rings stay open
+   relation/9172767 شهر ارا 11 rings stay open
+   relation/9172769 راه آهن 11 rings stay open
+   relation/9237009 جواد الائمه 11 rings stay open
+   relation/9242754 الهیه فاز سه 11 rings stay open
+   relation/9242755 الهیه فاز دو 11 rings stay open
+   relation/9382759 شهرک فجر 11 rings stay open
+   relation/9382760 شهرک شهید بهشتی 11 rings stay open
+   relation/9382761 شهرک انتظام 11 rings stay open
+   relation/9382762 شهرک پردیس 11 rings stay open
+   relation/9389136 شهرک ولیعصر 11 rings stay open
+   relation/9389137 میلان 11 rings stay open
+   relation/9393133 پردیس 11 rings stay open
+   relation/9393134 صدرا 11 rings stay open
+   relation/9393869 محمودآباد سفلی 11 rings stay open
+   relation/9396451 نوکان 11 rings stay open
+   relation/9396452 دانش 11 rings stay open
+   relation/9396507 هوانیروز 11 rings stay open
+   relation/9400779 بویراحمد 11 rings stay open
+   relation/9401219 پاسداران 11 rings stay open
+   relation/9401365 سالم آباد 11 rings stay open
+   relation/9401367 چشمه نباتی 11 rings stay open
+   relation/9401373 معصوم آباد 11 rings stay open
+   relation/9403201 گلستان 11 rings stay open
+   relation/9403278 زیرتل 11 rings stay open
+   relation/9403328 امامت 11 rings stay open
+   relation/9403775 ارم 11 rings stay open
+   relation/9403776 شهدا 11 rings stay open
+   relation/9403777 بازار 11 rings stay open
+   relation/9403778 شاهد 11 rings stay open
+   relation/9403779 معلم 11 rings stay open
+   relation/9403780 کوی دانشگاه 11 rings stay open
+   relation/9404070 شهرک امام حسین 11 rings stay open
+   relation/9404071 کوی کارمندان تلزالی 11 rings stay open
+   relation/9406204 بنسنجان 11 rings stay open
+   relation/9406893 شهرک جهاد 11 rings stay open
+   relation/9406894 دولت آباد 11 rings stay open
+   relation/9406895 کوی بنیاد شهید 11 rings stay open
+   relation/9407297 شهرک جوشکاران 11 rings stay open
+   relation/9407298 شرف آباد سفلی 11 rings stay open
+   relation/9407299 شرف آباد علیا 11 rings stay open
+   relation/9407300 شهرک میلاد 11 rings stay open
+   relation/9407301 شرف آباد وسطی 11 rings stay open
+   relation/9407302 شهرک امام علی 11 rings stay open
+   relation/9409376 شهرک صنعنی بلکو 11 rings stay open
+   relation/9465800 فردوس 11 rings stay open
+   relation/9465972 آخماقیه 11 rings stay open
+   relation/9465973 رواسان 11 rings stay open
+   relation/9483676 فسقندیس 11 rings stay open
+   relation/9497206 محله قانون 11 rings stay open
+   relation/9497207 محله سهل‌آباد 11 rings stay open
+   relation/9497208 محله فرهنگ 11 rings stay open
+   relation/9497209 محله استادیوم 11 rings stay open
+   relation/9497210 محله سعدی 11 rings stay open
+   relation/9497211 محله امیرآباد 11 rings stay open
+   relation/9497212 محله کاووسی 11 rings stay open
+   relation/9497213 محله ابوذر شمالی 11 rings stay open
+   relation/9497214 محله مسجد رسول 11 rings stay open
+   relation/9497215 محله تامین اجتماعی 11 rings stay open
+   relation/9497216 محله دولت‌‌آباد 11 rings stay open
+   relation/9497217 محله صدوقی 11 rings stay open
+   relation/9497218 محله مسجد جامع 11 rings stay open
+   relation/9497219 محله طالقانی غربی 11 rings stay open
+   relation/9497220 محله مدرس 11 rings stay open
+   relation/9497221 محله مختارآباد 11 rings stay open
+   relation/9497222 محله پشت سایپا 11 rings stay open
+   relation/9497223 محله علی‌آباد 11 rings stay open
+   relation/9497224 محله ۲۲ بهمن جنوبی 11 rings stay open
+   relation/9497225 محله ۲۲ بهمن شمالی 11 rings stay open
+   relation/9497226 محله ولایت 11 rings stay open
+   relation/9497227 محله طالقانی شرقی 11 rings stay open
+   relation/9497228 محله شصت‌متری شمالی 11 rings stay open
+   relation/9497229 محله بهارستان 11 rings stay open
+   relation/9497230 فاز اول شهرک فرهنگیان 11 rings stay open
+   relation/9497231 فاز دوم شهرک فرهنگیان 11 rings stay open
+   relation/9497232 محله ثبت احوال 11 rings stay open
+   relation/9500020 محله شصت‌متری جنوبی 11 rings stay open
+   relation/9513750 شهرک هوانیروز 11 rings stay open
+   relation/9517295 شهرک شهید ورمقانی 11 rings stay open
+   relation/9705868 سلسبیل 11 rings stay open
+   relation/9986480 محله گندم 11 rings stay open
+   relation/10053376 قصرالدشت 11 rings stay open
+   relation/10053377 چوگیا 11 rings stay open
+   relation/10053383 مهدی آباد 11 rings stay open
+   relation/10053394 قدوسی غربی 11 rings stay open
+   relation/10053402 پاسداران 11 rings stay open
+   relation/10053433 ۰۳۱ 11 rings stay open
+   relation/10053436 ۰۵۵ 11 rings stay open
+   relation/10053441 قصرالدشت 11 rings stay open
+   relation/10053588 سینما سعدی 11 rings stay open
+   relation/10053647 اردیبهشت غربی 11 rings stay open
+   relation/10053671 ارم 11 rings stay open
+   relation/10053673 چنچنه 11 rings stay open
+   relation/10053690 relation/10053690 11 rings stay open
+   relation/10053700 جمهوری 11 rings stay open
+   relation/10053705 باغ تخت 11 rings stay open
+   relation/10053717 فردوسی 11 rings stay open
+   relation/10053769 زند 11 rings stay open
+   relation/10054047 تحویلی - فخر آباد 11 rings stay open
+   relation/10054049 گلکوب 11 rings stay open
+   relation/10054050 شاه داعی الله - دباغ خانه 11 rings stay open
+   relation/10054051 شیشه گری 11 rings stay open
+   relation/10054055 شهرک بهار 11 rings stay open
+   relation/10054057 رازی 11 rings stay open
+   relation/10054058 کوزه گری 11 rings stay open
+   relation/10054061 قلعه شاهزاده بیگم 11 rings stay open
+   relation/10054069 relation/10054069 11 rings stay open
+   relation/10054070 شیخ علی چوپان 11 rings stay open
+   relation/10054074 دهپیاله 11 rings stay open
+   relation/10054076 بنک داران 11 rings stay open
+   relation/10054086 هرمزگان 11 rings stay open
+   relation/10054088 فضل آباد 11 rings stay open
+   relation/10054090 دشت چنار - محراب 11 rings stay open
+   relation/10054099 منطقه هوایی شهید دوران 11 rings stay open
+   relation/10054123 فرودگاه شیراز 11 rings stay open
+   relation/10054138 ۰۰۸ 11 rings stay open
+   relation/10054139 ۰۲۰ 11 rings stay open
+   relation/10054142 ربانی 11 rings stay open
+   relation/10054143 ۰۲۱ 11 rings stay open
+   relation/10054144 گلستان - هفت تنان 11 rings stay open
+   relation/10054150 کاوه 11 rings stay open
+   relation/10054151 ۰۲۲ 11 rings stay open
+   relation/10054152 relation/10054152 11 rings stay open
+   relation/10054154 نیستان - سعدی 11 rings stay open
+   relation/10054155 سعدیه جنوبی 11 rings stay open
+   relation/10054163 شهرک سعدی 11 rings stay open
+   relation/10054173 شهرک امام حسین (ع) 11 rings stay open
+   relation/10054174 شهدای شهرک سعدی 11 rings stay open
+   relation/10054179 رکن آباد 11 rings stay open
+   relation/10054182 زیبا شهر 11 rings stay open
+   relation/10054233 آبزنگی 11 rings stay open
+   relation/10054437 اصلاح نژاد 11 rings stay open
+   relation/10054443 آبیاری 11 rings stay open
+   relation/10054474 زرهی - امیرکبیر 11 rings stay open
+   relation/10054486 درکی 11 rings stay open
+   relation/10054495 بیست متری امام خمینی 11 rings stay open
+   relation/10054496 فرگاز 11 rings stay open
+   relation/10054497 فرگاز 11 rings stay open
+   relation/10054506 سفیر جنوبی 11 rings stay open
+   relation/10054508 فرهنگیان 11 rings stay open
+   relation/10054531 قالیشویی 11 rings stay open
+   relation/10054533 relation/10054533 11 rings stay open
+   relation/10054541 پاییز 11 rings stay open
+   relation/10054542 پاسارگاد 11 rings stay open
+   relation/10054565 جنت - ترمینال باربری 11 rings stay open
+   relation/10054590 کلاهدوز 11 rings stay open
+   relation/10054596 شهرک ایثار 11 rings stay open
+   relation/10054604 مبعث 11 rings stay open
+   relation/10054624 همت جنوبی 11 rings stay open
+   relation/10054631 شهرک گلشن 11 rings stay open
+   relation/10054635 شهرک مخابرات 11 rings stay open
+   relation/10054651 جماران - مهدیه 11 rings stay open
+   relation/10054658 relation/10054658 11 rings stay open
+   relation/10054694 سپاه شمالی 11 rings stay open
+   relation/10054703 احمدی جنوبی - ارتش 11 rings stay open
+   relation/10054727 سپاه جنوبی 11 rings stay open
+   relation/10054742 قبله 11 rings stay open
+   relation/10054750 عادل آباد 11 rings stay open
+   relation/10054755 شهرک مطهری 11 rings stay open
+   relation/10054758 محله بلوار عرفان 11 rings stay open
+   relation/10054760 شهرک گلها 11 rings stay open
+   relation/10054767 کوشک میدان 11 rings stay open
+   relation/10054790 دارالرحمه 11 rings stay open
+   relation/10054791 مسلم - بنی هاشمی 11 rings stay open
+   relation/10054792 نواب صفوی 11 rings stay open
+   relation/10054797 بهارستان - هجرت 11 rings stay open
+   relation/10054812 سرای مشیر 11 rings stay open
+   relation/10054817 آستانه 11 rings stay open
+   relation/10054825 سر دزک 11 rings stay open
+   relation/10054826 سیاه سنگ 11 rings stay open
+   relation/10054858 ایمان جنوبی 11 rings stay open
+   relation/10054860 شهید رجایی 11 rings stay open
+   relation/10054868 منبع آب 11 rings stay open
+   relation/10054869 ۰۹۸ 11 rings stay open
+   relation/10054877 پشت مله 11 rings stay open
+   relation/10054894 دینکان 11 rings stay open
+   relation/10054977 جوادیه 11 rings stay open
+   relation/10054981 معالی آباد 11 rings stay open
+   relation/10054991 دوستان 11 rings stay open
+   relation/10054992 بهاران 11 rings stay open
+   relation/10054993 فرهنگ شهر 11 rings stay open
+   relation/10054994 کوی وحدت 11 rings stay open
+   relation/10054995 گلدشت معالی آباد 11 rings stay open
+   relation/10054996 تاچارا 11 rings stay open
+   relation/10054998 relation/10054998 11 rings stay open
+   relation/10054999 relation/10054999 11 rings stay open
+   relation/10055097 دوران 11 rings stay open
+   relation/10055103 بیست متری فاضل 11 rings stay open
+   relation/10055107 شریف آباد 11 rings stay open
+   relation/10055109 شهرک امام حسین 11 rings stay open
+   relation/10055112 قصر ابونصر 11 rings stay open
+   relation/10055113 دستخضر - نصرآباد 11 rings stay open
+   relation/10055116 آرد خوشه 11 rings stay open
+   relation/10055121 مینو - کشوری 11 rings stay open
+   relation/10055129 سهل آباد 11 rings stay open
+   relation/10055130 گل سرخ 11 rings stay open
+   relation/10055132 وزیرآباد 11 rings stay open
+   relation/10055133 ترکان 11 rings stay open
+   relation/10055135 کوشکک 11 rings stay open
+   relation/10055136 شرقان(شهرک مهرگان) 11 rings stay open
+   relation/10055138 شهروزشهر 11 rings stay open
+   relation/10055147 relation/10055147 11 rings stay open
+   relation/10055148 relation/10055148 11 rings stay open
+   relation/10055178 سجادیه - محمدیه 11 rings stay open
+   relation/10055179 شهرک والفجر 11 rings stay open
+   relation/10055181 احمد آباد 11 rings stay open
+   relation/10055185 پشم شیشه 11 rings stay open
+   relation/10055188 شهرک فرهنگیان 11 rings stay open
+   relation/10055189 شهرک رضوان 11 rings stay open
+   relation/10055192 شیخ روزبهان 11 rings stay open
+   relation/10055194 بهارستان 11 rings stay open
+   relation/10055195 میانرود 11 rings stay open
+   relation/10055200 شهرک مدرس 11 rings stay open
+   relation/10055203 relation/10055203 11 rings stay open
+   relation/10055204 شهرک مهدی آباد 11 rings stay open
+   relation/10055208 relation/10055208 11 rings stay open
+   relation/10055209 relation/10055209 11 rings stay open
+   relation/10055210 سلطان آباد 11 rings stay open
+   relation/10055221 relation/10055221 11 rings stay open
+   relation/10055226 محلاتی 11 rings stay open
+   relation/10055236 شهرک بهشتی 11 rings stay open
+   relation/10055239 شهرک انجیره 11 rings stay open
+   relation/10055267 شهرک استقلال - بزین 11 rings stay open
+   relation/10055272 غدیر جنوبی 11 rings stay open
+   relation/10055274 غدیر شمالی 11 rings stay open
+   relation/10055280 شهرک گلستان 11 rings stay open
+   relation/10055286 گلستان شمالی 11 rings stay open
+   relation/10055287 شهرک قصر قمشه 11 rings stay open
+   relation/10055290 دوکوهک 11 rings stay open
+   relation/10055291 گویم 11 rings stay open
+   relation/10055311 relation/10055311 11 rings stay open
+   relation/10055312 حسینی الهاشمی 11 rings stay open
+   relation/10055313 دراک 11 rings stay open
+   relation/10055334 آزادگان 11 rings stay open
+   relation/10055351 کوی طلاب 11 rings stay open
+   relation/10055356 کیان شهر 11 rings stay open
+   relation/10055357 ریاستی 11 rings stay open
+   relation/10055361 سرداران 11 rings stay open
+   relation/10055365 شهرک پرواز 11 rings stay open
+   relation/10055370 relation/10055370 11 rings stay open
+   relation/10055372 سردخانه - فال اسیری 11 rings stay open
+   relation/10055387 شهرک سیبویه - پودنک 11 rings stay open
+   relation/10055395 شهرک نیروی انتظامی 11 rings stay open
+   relation/10055396 نصر 11 rings stay open
+   relation/10055406 relation/10055406 11 rings stay open
+   relation/10182213 منظریه 11 rings stay open
+   relation/10235671 آیت الله کاشانی 11 rings stay open
+   relation/10374412 فرودگاه 10 rings stay open
+   relation/10374413 ناحیه ویژه رضوی 10 rings stay open
+   relation/10374714 عباس آباد 11 rings stay open
+   relation/10374715 سیلو 11 rings stay open
+   relation/10374716 خیرآباد 11 rings stay open
+   relation/10374717 زکریا 11 rings stay open
+   relation/10374718 دانشگاه 11 rings stay open
+   relation/10374719 کوهستان پارک 11 rings stay open
+   relation/10397212 فیض آباد 11 rings stay open
+   relation/10663709 شهرک طالقانی 10 rings stay open
+   relation/10741846 پانصد دستگاه ارتش 11 rings stay open
+   relation/10742782 شهرک صنعتی شماره ۱ کرمان 11 rings stay open
+   relation/10751922 شهرک سرجنگلداری 11 rings stay open
+   relation/10776078 جلالیه 11 rings stay open
+   relation/10776079 چهارباغ 11 rings stay open
+   relation/10776080 جوادیه 11 rings stay open
+   relation/10776081 کوی راد 11 rings stay open
+   relation/11009418 قائم 11 rings stay open
+   relation/11009419 یوسفیه 11 rings stay open
+   relation/11009420 میعاد 11 rings stay open
+   relation/11009421 صیاد شیرازی 11 rings stay open
+   relation/11009422 حجت 11 rings stay open
+   relation/11009423 نکاح 11 rings stay open
+   relation/11009424 یاس 11 rings stay open
+   relation/11009425 ملک آباد 11 rings stay open
+   relation/11009426 زمانه 11 rings stay open
+   relation/11009427 فردوسی 11 rings stay open
+   relation/11009428 فتح المبین 11 rings stay open
+   relation/11009429 خاتم الانبیا 11 rings stay open
+   relation/11009430 گلبرگ شمالی 11 rings stay open
+   relation/11009431 موسوی قوچانی 11 rings stay open
+   relation/11009432 آپارتمان های مرتفع 11 rings stay open
+   relation/11009433 گلبرگ 11 rings stay open
+   relation/11009434 صادقیه 11 rings stay open
+   relation/11009435 زمرد 11 rings stay open
+   relation/11015582 مهران 11 rings stay open
+   relation/11021391 شهرک شهدا - فتحیه 11 rings stay open
+   relation/11021392 سلحشور 11 rings stay open
+   relation/11021393 شهرک صدا و سیما 11 rings stay open
+   relation/11021484 شهرک مفتح 11 rings stay open
+   relation/11021485 کوی زهرا 11 rings stay open
+   relation/11021861 کانادا 11 rings stay open
+   relation/11021862 جهانگردی - پیرنیا 11 rings stay open
+   relation/11021863 فلاحت - کوی دانشگاهیان 11 rings stay open
+   relation/11021864 کلبه 11 rings stay open
+   relation/11022763 ابیوردی 11 rings stay open
+   relation/11022764 تپه تلویزیون 11 rings stay open
+   relation/11022765 دروازه اصفهان 11 rings stay open
+   relation/11022766 راهنمایی 11 rings stay open
+   relation/11022767 باغ تخت 11 rings stay open
+   relation/11022768 گود خزینه 11 rings stay open
+   relation/11022901 شیمی گیاه 11 rings stay open
+   relation/11022902 شهرک حافظ 11 rings stay open
+   relation/11022903 شهرک بهشتی 11 rings stay open
+   relation/11024632 دکتر حسابی - حسین آباد 11 rings stay open
+   relation/11024633 شهرک آرین 11 rings stay open
+   relation/11024634 صنایع الکترونیک 11 rings stay open
+   relation/11024635 شهرک باهنر 11 rings stay open
+   relation/11024636 شهرک عرفان 11 rings stay open
+   relation/11024637 شهرک برف فروشان 11 rings stay open
+   relation/11038730 شاهچراغ - آستانه 11 rings stay open
+   relation/11038731 دزک 11 rings stay open
+   relation/11038732 گود عربان - درب شیخ 11 rings stay open
+   relation/11038733 شهرداری 11 rings stay open
+   relation/11038734 بیست متری سینما سعدی 11 rings stay open
+   relation/11038735 نشاط 11 rings stay open
+   relation/11038737 نادر 11 rings stay open
+   relation/11038738 اصلاح نژاد 11 rings stay open
+   relation/11038739 قدمگاه 11 rings stay open
+   relation/11042052 هوابرد 11 rings stay open
+   relation/11042053 قصر دشت 11 rings stay open
+   relation/11042054 ولیعصر 11 rings stay open
+   relation/11042055 زرگری 11 rings stay open
+   relation/11042056 عفیف آباد 11 rings stay open
+   relation/11042057 خلد برین 11 rings stay open
+   relation/11042058 رحمت آباد 11 rings stay open
+   relation/11042059 ملاصدرا 11 rings stay open
+   relation/11042060 مصدق 11 rings stay open
+   relation/11042061 دروازه قصاب خانه 11 rings stay open
+   relation/11042062 فضیلت 11 rings stay open
+   relation/11042063 شاهیجان 11 rings stay open
+   relation/11042064 کاوه 11 rings stay open
+   relation/11042110 شهرک برق 11 rings stay open
+   relation/11042111 شهرک دارایی 11 rings stay open
+   relation/11042112 حجت آباد 11 rings stay open
+   relation/11042113 سراج 11 rings stay open
+   relation/11042114 سفیر شمالی 11 rings stay open
+   relation/11042115 ریشمک 11 rings stay open
+   relation/11042116 قالیشویی 11 rings stay open
+   relation/11043979 حافظیه 11 rings stay open
+   relation/11043980 اطلسی 11 rings stay open
+   relation/11043981 دروازه قرآن 11 rings stay open
+   relation/11094044 سیدان 10 rings stay open
+   relation/11094045 ادریس آباد 10 rings stay open
+   relation/11094046 صادق آباد 10 rings stay open
+   relation/11094047 جنت آباد 10 rings stay open
+   relation/11094048 همت آباد 10 rings stay open
+   relation/11094049 درغوک 10 rings stay open
+   relation/11094050 عنایت آباد 10 rings stay open
+   relation/11094063 جوشقان 10 rings stay open
+   relation/11094068 فیض آباد 10 rings stay open
+   relation/11094069 عباس آباد 10 rings stay open
+   relation/11094070 مرادآباد 10 rings stay open
+   relation/11105209 کریم آباد 10 rings stay open
+   relation/11105943 مفت آباد 10 rings stay open
+   relation/11105945 اکبرآباد 10 rings stay open
+   relation/11105946 مسکن مهر آباده 10 rings stay open
+   relation/11108864 محمودآباد 10 rings stay open
+   relation/11248722 نه دره 11 rings stay open
+   relation/11248723 ادیب نیشابوری 11 rings stay open
+   relation/11248724 حسابی جنوبی 11 rings stay open
+   relation/11257436 شهرک دادگستری 11 rings stay open
+   relation/11322973 باغستان 10 rings stay open
+   relation/11322978 فسارود 10 rings stay open
+   relation/11323728 ارجمان 10 rings stay open
+   relation/11327400 شهرک امام حسین 10 rings stay open
+   relation/11327403 شهرک قدس ۱ 11 rings stay open
+   relation/11327404 شهرک بهارستان (قدس ۲) 11 rings stay open
+   relation/11327405 شهرک عرفان (قدس ۳) 11 rings stay open
+   relation/11327406 شهرک امام خمینی (قدس ۴) 11 rings stay open
+   relation/11327407 شهرک قدس 10 rings stay open
+   relation/11327408 شهرک امام رضا 10 rings stay open
+   relation/11327488 شهرک امام جعفر صادق 10 rings stay open
+   relation/11327490 شهرک ولیعصر 10 rings stay open
+   relation/11328840 باغنو 10 rings stay open
+   relation/11329220 محمدتقی 10 rings stay open
+   relation/11329276 مرادخانی 10 rings stay open
+   relation/11329277 حسین قاسمی 10 rings stay open
+   relation/11329290 آقاکه 10 rings stay open
+   relation/11329309 چراغی ها 10 rings stay open
+   relation/11329340 حاج نبی 10 rings stay open
+   relation/11331255 رودخانه 10 rings stay open
+   relation/11332143 الیاسان 10 rings stay open
+   relation/11332144 تل سه شنبه 10 rings stay open
+   relation/11332266 بخشداری 10 rings stay open
+   relation/11333302 عصار 10 rings stay open
+   relation/11333963 دودانگه 10 rings stay open
+   relation/11333964 چشمه محمد رسول الله 10 rings stay open
+   relation/11333965 تل حاج نوروزی 10 rings stay open
+   relation/11333966 رود 10 rings stay open
+   relation/11334207 حسین آباد 10 rings stay open
+   relation/11336379 شهرک گلسرا 10 rings stay open
+   relation/11337094 شهرک بعثت 10 rings stay open
+   relation/11339795 محله هفته 11 rings stay open
+   relation/11339796 محله بازنه 11 rings stay open
+   relation/11506246 بلوک ۷ کوثر 11 rings stay open
+   relation/11526759 سایت خوروش 11 rings stay open
+   relation/11714348 شهرک برق 11 rings stay open
+   relation/11714349 کوی امیر 11 rings stay open
+   relation/11714350 کوی آباده 11 rings stay open
+   relation/11714351 کوی سعید آباد 11 rings stay open
+   relation/11714352 کوی ده یادگار 11 rings stay open
+   relation/11714353 کوی مروارید 11 rings stay open
+   relation/11714354 گل گهر 11 rings stay open
+   relation/11714355 کوی گهر زمین 11 rings stay open
+   relation/11714356 کوی نظام پزشکی 11 rings stay open
+   relation/11714357 کوی پزشکان 11 rings stay open
+   relation/11714358 کوی فرهنگیان 11 rings stay open
+   relation/11714359 کوی حافظ 11 rings stay open
+   relation/11714360 کوی رزمندگان 11 rings stay open
+   relation/11714361 بعثت 11 rings stay open
+   relation/11714362 کوی مشتاق 11 rings stay open
+   relation/11714363 کوی بهار 11 rings stay open
+   relation/11714364 کوی نصر 11 rings stay open
+   relation/11714365 کوی امام رضا 11 rings stay open
+   relation/11714366 کوی حکمت 11 rings stay open
+   relation/11714367 کوی شریعتی 11 rings stay open
+   relation/11714368 کوی هلال احمر 11 rings stay open
+   relation/11714369 کوی صداوسیما 11 rings stay open
+   relation/11714370 کوی نیکان 11 rings stay open
+   relation/11714371 کوی باغ بمید 11 rings stay open
+   relation/11714372 کوی المهدی 11 rings stay open
+   relation/11714373 کوی لاله 11 rings stay open
+   relation/11714374 شهرک سمنگان 11 rings stay open
+   relation/11714375 کوی استاد شهریار 11 rings stay open
+   relation/11717461 ناحیه ۴ 10 rings stay open
+   relation/11788303 سرو آزاد 11 rings stay open
+   relation/11789878 شهرک صنایع 11 rings stay open
+   relation/11789879 شن کش 11 rings stay open
+   relation/11789880 آیت الله غفاری 11 rings stay open
+   relation/11789881 پارک شهر 11 rings stay open
+   relation/11789882 انوری 11 rings stay open
+   relation/11789883 جهرم 11 rings stay open
+   relation/11789884 شهرک امیرکبیر 11 rings stay open
+   relation/11789885 الغدیر 11 rings stay open
+   relation/11789886 شهرک هجرت 11 rings stay open
+   relation/11789887 شهرک حمید 11 rings stay open
+   relation/11789888 ۲۰ متری میقان 11 rings stay open
+   relation/11789889 داوران 11 rings stay open
+   relation/11789890 کشتارگاه 11 rings stay open
+   relation/11789891 جهانگیری 11 rings stay open
+   relation/11789892 سه راه ابوذر 11 rings stay open
+   relation/11789893 رنگرزها 11 rings stay open
+   relation/11789894 لعلی 11 rings stay open
+   relation/11789895 پردیس ۱ 11 rings stay open
+   relation/11789896 ۳۰ متری میقان 11 rings stay open
+   relation/11789897 ۱۲ متری سعادت 11 rings stay open
+   relation/11789898 بهشت زهرا 11 rings stay open
+   relation/11789899 سنجان 11 rings stay open
+   relation/11789900 شهرک اندیشه 11 rings stay open
+   relation/11789901 شهدای صفری 11 rings stay open
+   relation/11789902 کرهرود 11 rings stay open
+   relation/11789903 شهرک ابوالفضل 11 rings stay open
+   relation/11789904 رودکی 11 rings stay open
+   relation/11789905 شهرک سجادیه 11 rings stay open
+   relation/11789906 فتح شیاکوه 11 rings stay open
+   relation/11789907 شهرک علی ابن ابی طالب(ع) 11 rings stay open
+   relation/11789908 اوحدی 11 rings stay open
+   relation/11789909 عباس آباد 11 rings stay open
+   relation/11789910 کوی رضوی 11 rings stay open
+   relation/11789911 کوی رضوی - گردو 11 rings stay open
+   relation/11789912 راه اهن 11 rings stay open
+   relation/11789913 شهرک ولیعصر 11 rings stay open
+   relation/11789914 کوی علوی 11 rings stay open
+   relation/11789915 خرم 11 rings stay open
+   relation/11789916 ملک 11 rings stay open
+   relation/11789917 دارایی 11 rings stay open
+   relation/11789918 سبحانی 11 rings stay open
+   relation/11789919 امیریه 11 rings stay open
+   relation/11789920 بهاران 11 rings stay open
+   relation/11789921 شهرک مصطفی خمینی 11 rings stay open
+   relation/11789924 شهرک بهشتی فاز ۲ 11 rings stay open
+   relation/11789925 شهر صنعتی 11 rings stay open
+   relation/11789927 مشاور 11 rings stay open
+   relation/11789928 امین 11 rings stay open
+   relation/11789929 قنات ناصری 11 rings stay open
+   relation/11800354 بافت تاریخی 11 rings stay open
+   relation/12432352 مرز محله 11 rings stay open
+   relation/12647005 عبدل آباد شرقی 10 rings stay open
+   relation/12647006 شهرک فجر 10 rings stay open
+   relation/12657436 کوی ولی عصر 11 rings stay open
+   relation/12691844 برازنده 11 rings stay open
+   relation/12691845 شیخ اشراق 11 rings stay open
+   relation/12691846 عمان سامانی 11 rings stay open
+   relation/12691847 سودان 11 rings stay open
+   relation/12691848 دوطفلان 11 rings stay open
+   relation/12691849 شاه پسند 11 rings stay open
+   relation/12691850 باتون 11 rings stay open
+   relation/12691851 الهیه 11 rings stay open
+   relation/12691852 سروستان 11 rings stay open
+   relation/12691853 خواجه عمید 11 rings stay open
+   relation/12691854 ملاصدرا 11 rings stay open
+   relation/12691855 پروین 11 rings stay open
+   relation/12691856 دشتستان 11 rings stay open
+   relation/12691857 عسگریه 11 rings stay open
+   relation/12691858 هفتون 11 rings stay open
+   relation/12691859 گرکان 11 rings stay open
+   relation/12691860 فجر 11 rings stay open
+   relation/12691861 عطار نیشابوری 11 rings stay open
+   relation/12691862 مصلی 11 rings stay open
+   relation/12691863 شیخ طوسی 11 rings stay open
+   relation/12691864 لاله 11 rings stay open
+   relation/12691865 گیان 11 rings stay open
+   relation/12691866 دهنو 11 rings stay open
+   relation/12800205 مغیری 11 rings stay open
+   relation/12800248 نود و پنج دستگاه 11 rings stay open
+   relation/12800250 کریم آباد 11 rings stay open
+   relation/12800876 سپاهان شهر 11 rings stay open
+   relation/12955903 ناحیه ۱ 10 rings stay open
+   relation/12967312 شهرک گلها 11 rings stay open
+   relation/12967516 مهدی آباد 10 rings stay open
+   relation/12967517 چهارباغ 10 rings stay open
+   relation/12967518 ملک آباد 10 rings stay open
+   relation/12977792 شفیع آباد 10 rings stay open
+   relation/12977793 قصبه 10 rings stay open
+   relation/12977794 جوقین 10 rings stay open
+   relation/12977796 اسماعیل آباد 10 rings stay open
+   relation/12977797 قصطانک 10 rings stay open
+   relation/12977800 ناحیه ۱ نصیرآباد 10 rings stay open
+   relation/12977801 ناحیه ۲ سعیدآباد 10 rings stay open
+   relation/12977802 ناحیه ۳ باباسلمان 10 rings stay open
+   relation/12978213 محمودآباد 10 rings stay open
+   relation/12980718 شهرک خیرآباد 10 rings stay open
+   relation/12981899 شهرک امید 10 rings stay open
+   relation/13027431 شهرک ولیعصر 11 rings stay open
+   relation/13406343 رحیم آباد 11 rings stay open
+   relation/13406344 شهرک کاوه 11 rings stay open
+   relation/13406345 باغ فدک 11 rings stay open
+   relation/13406346 شهرک میلاد 11 rings stay open
+   relation/13406470 مهدی آباد 11 rings stay open
+   relation/13406471 ملک شهر 11 rings stay open
+   relation/13406472 شهرک نگین 11 rings stay open
+   relation/13406473 امیرعرب 11 rings stay open
+   relation/13406474 ناصرخسرو 11 rings stay open
+   relation/13406525 شهرک کوثر 11 rings stay open
+   relation/13406526 عاشق آباد 11 rings stay open
+   relation/13406527 شهرک صنعتی امیرکبیر 11 rings stay open
+   relation/13406556 بهارستان 11 rings stay open
+   relation/13406557 طامه 11 rings stay open
+   relation/13417087 فرهنگیان فاز 2 11 rings stay open
+   relation/13421274 مسکن 11 rings stay open
+   relation/13436009 چنارسوخته 11 rings stay open
+   relation/13487042 مسجد سید 11 rings stay open
+   relation/13487043 جوزدان الیادران 11 rings stay open
+   relation/13487044 صائب 11 rings stay open
+   relation/13487045 عباس آباد 11 rings stay open
+   relation/13601462 پارک صنعتی فاز ۱ 11 rings stay open
+   relation/13601463 پارک صنعتی فاز ۲ 11 rings stay open
+   relation/13895268 ناحیه ۵ 10 rings stay open
+   relation/14031311 سعادتي 11 rings stay open
+   relation/14124957 ادب 11 rings stay open
+   relation/14125031 تپه کرباسی 11 rings stay open
+   relation/14129927 ینگی امام 10 rings stay open
+   relation/14241169 فاز ۳ گوهردشت 11 rings stay open
+   relation/14379447 ویلاشهر 11 rings stay open
+   relation/14409497 کله مسیح 11 rings stay open
+   relation/14410389 لاله زار 11 rings stay open
+   relation/14431891 ناحیه ۱ 10 rings stay open
+   relation/14431892 ناحیه ۷ 10 rings stay open
+   relation/14442545 برغان 11 rings stay open
+   relation/14445059 قلعه قاسم 11 rings stay open
+   relation/14456988 کارون 11 rings stay open
+   relation/14479482 سبلان فاز ۳ 11 rings stay open
+   relation/14509155 شهرک مهدیه 11 rings stay open
+   relation/14511333 اکبرآباد 11 rings stay open
+   relation/14524547 فتح آباد 11 rings stay open
+   relation/14593419 کوی امام محمد باقر(شرق سپاه) 11 rings stay open
+   relation/14719459 شهرک واوان 11 rings stay open
+   relation/14723384 میدان تیر 11 rings stay open
+   relation/14726653 کوی شایسته 11 rings stay open
+   relation/14726660 کوی آزادی 11 rings stay open
+   relation/14745192 موزیرج شمالی 11 rings stay open
+   relation/14745193 آستانه سر 11 rings stay open
+   relation/14745234 پل گردن 11 rings stay open
+   relation/14924007 شهرک ۵ آذر 11 rings stay open
+   relation/14973496 کوی شهدا 11 rings stay open
+   relation/14973654 استادان 11 rings stay open
+   relation/14998545 خورشیدکلا 11 rings stay open
+   relation/15018180 پانزده خرداد 11 rings stay open
+   relation/15018189 بانک ملی 11 rings stay open
+   relation/15018211 هاشمی نژاد 11 rings stay open
+   relation/15018215 ولیعصر 11 rings stay open
+   relation/15018216 توحید 11 rings stay open
+   relation/15018238 بازیار 11 rings stay open
+   relation/15018270 غفاری 11 rings stay open
+   relation/15018276 فکوری 11 rings stay open
+   relation/15018308 خط زنجان 11 rings stay open
+   relation/15018845 معلم 11 rings stay open
+   relation/15018891 شهربازی (لاله) 11 rings stay open
+   relation/15018892 بیمارستان 11 rings stay open
+   relation/15049171 فیروزآباد 11 rings stay open
+   relation/15049193 امیرآباد 11 rings stay open
+   relation/15094451 شهرک امام خمینی 11 rings stay open
+   relation/15100913 نفتون 11 rings stay open
+   relation/15310506 شهرک شاهد 11 rings stay open
+   relation/15344083 شهرک الهیه 11 rings stay open
+   relation/15347688 شهرک جوادیه 11 rings stay open
+   relation/15522020 محله میرعمر 11 rings stay open
+   relation/15522021 محله کوه شهیدان 11 rings stay open
+   relation/15522022 شهرک امام حسن 10 rings stay open
+   relation/15522023 محله مسجد خواجه 11 rings stay open
+   relation/15522024 شهرک امام ابوحنیفه 11 rings stay open
+   relation/15522025 محله کلا 11 rings stay open
+   relation/15531432 محله چوکسوچی 11 rings stay open
+   relation/15531433 شهرک امام حسین 11 rings stay open
+   relation/15531703 بخشان 11 rings stay open
+   relation/15531704 شهرک لبسنگی 11 rings stay open
+   relation/15531705 کهنه کلا 11 rings stay open
+   relation/15531706 جوبلوچان 11 rings stay open
+   relation/15531707 مسکن مهر 11 rings stay open
+   relation/15531708 شهرک شهید رجایی 11 rings stay open
+   relation/15531709 شهرک سبحان 11 rings stay open
+   relation/15537976 شهرک سالور 11 rings stay open
+   relation/15550022 ناحیه ۱ 10 rings stay open
+   relation/15574285 چالیمار 11 rings stay open
+   relation/15574290 زمین شهری 11 rings stay open
+   relation/15589095 ناحیه ۴ 10 rings stay open
+   relation/15681932 شهرک امیرکبیر 11 rings stay open
+   relation/15707902 گلشهر فاز ۱ 11 rings stay open
+   relation/15736473 قراملک 11 rings stay open
+   relation/15740141 خانقاه 11 rings stay open
+   relation/15916786 کوی امیر 11 rings stay open
+   relation/15920721 کوهک 11 rings stay open
+   relation/15921318 کوی بهارستان 11 rings stay open
+   relation/15922354 مراد آباد 11 rings stay open
+   relation/15923964 شهرک صنعتی نهاوند 11 rings stay open
+   relation/15924196 شهرک شهیدان شیردَم 11 rings stay open
+   relation/15924287 مسکن مهر قیام گرگر 11 rings stay open
+   relation/15924384 شهرک اندیشه 11 rings stay open
+   relation/15924666 اکرمیه 11 rings stay open
+   relation/15955646 محله گونِی 11 rings stay open
+   relation/15968294 شهرک سازمانی ظفر 11 rings stay open
+   relation/15973536 نصیر آباد 11 rings stay open
+   relation/15973627 همت آباد 11 rings stay open
+   relation/15974592 شهرک ولیعصر 11 rings stay open
+   relation/15974668 شهرک ولیعصر 11 rings stay open
+   relation/15974854 فاز نه شمالی 11 rings stay open
+   relation/15976215 شهرک امید (شهرک بنیاد برکت) 11 rings stay open
+   relation/15987241 آرامستان بهشت معصومه 11 rings stay open
+   relation/16012896 مجتمع مسکونی گلشهر پونک 11 rings stay open
+   relation/16012982 شهرک پردیس 11 rings stay open
+   relation/16013351 شهرجديد 11 rings stay open
+   relation/16013352 شهرقدیم 11 rings stay open
+   relation/16019837 مهدی آباد فیروزه 11 rings stay open
+   relation/16023647 شهرک ولیعصر 11 rings stay open
+   relation/16023898 کریم آباد 11 rings stay open
+   relation/16026869 شهرک گلها 11 rings stay open
+   relation/16047874 شهرک فیکا 11 rings stay open
+   relation/16052008 باغ نو 11 rings stay open
+   relation/16067676 شهرک صنعتی ۲۲ بهمن 11 rings stay open
+   relation/16068378 شهرک رازی 11 rings stay open
+   relation/16078143 صاحبقرانیه 11 rings stay open
+   relation/16115665 چشمه روضان 11 rings stay open
+   relation/16115666 شهرک ژاندارمری 11 rings stay open
+   relation/16120900 هشت بنگله 11 rings stay open
+   relation/16121895 کانتکس 11 rings stay open
+   relation/16139669 دهنو خلج 11 rings stay open
+   relation/16139880 شهرک آناهیتا 11 rings stay open
+   relation/16144103 شهرک فرزانگان 11 rings stay open
+   relation/16170655 محله زیرجو 11 rings stay open
+   relation/16170999 محله صابونی 11 rings stay open
+   relation/16174488 خواجه آباد 10 rings stay open
+   relation/16179172 شهرک گلسار 11 rings stay open
+   relation/16179221 شهرک گلشهر 11 rings stay open
+   relation/16192398 فاز ۱ شهرک ایرانمنش 11 rings stay open
+   relation/16192399 فاز ۲ شهرک ایرانمنش 11 rings stay open
+   relation/16192815 کوی اندیشه 11 rings stay open
+   relation/16196032 شهرک ولیعصر 10 rings stay open
+   relation/16197019 شهرک طالقانی 11 rings stay open
+   relation/16197059 قائمیه 11 rings stay open
+   relation/16201865 گلکنی 11 rings stay open
+   relation/16201872 شهرک صدف 11 rings stay open
+   relation/16203347 کوی سازمانی ارتش 11 rings stay open
+   relation/16234661 شهرک آقایی 11 rings stay open
+   relation/16248087 بسیجیان فاز یک 11 rings stay open
+   relation/16270121 طاد 11 rings stay open
+   relation/16270502 کمپ کرسنت 11 rings stay open
+   relation/16285511 شهرک فرهنگیان 11 rings stay open
+   relation/16309022 گورت 11 rings stay open
+   relation/16309186 دیزل آباد 11 rings stay open
+   relation/16309220 شوکت آباد 11 rings stay open
+   relation/16317250 ده محسن 11 rings stay open
+   relation/16344821 کوی قره ورن 11 rings stay open
+   relation/16352065 ناحیه ۷ 10 rings stay open
+   relation/16367374 منازل مسکونی صنایع دفاع 11 rings stay open
+   relation/16399418 شهرک منازل چوبی 11 rings stay open
+   relation/16399443 شهرک زاینده رود 11 rings stay open
+   relation/16404749 شهرک دادگستری 11 rings stay open
+   relation/16404877 شهرک صادقیه 11 rings stay open
+   relation/16405529 اسلامیه 11 rings stay open
+   relation/16405530 مسکن مهر دولت آباد 11 rings stay open
+   relation/16405531 دولت آباد 11 rings stay open
+   relation/16458666 شهرک صنعتی نانوسرام 11 rings stay open
+   relation/16458703 شهرک صدرا 11 rings stay open
+   relation/16499668 نصرت آباد 10 rings stay open
+   relation/16559458 خضر 11 rings stay open
+   relation/16624664 شهرک افضلی ‌پور 11 rings stay open
+   relation/16629929 شاطرآباد 11 rings stay open
+   relation/16630367 شادآباد 11 rings stay open
+   relation/16645482 شهرک دوکوهه 11 rings stay open
+   relation/16645497 شهرک گلیان 11 rings stay open
+   relation/16662491 ایران آباد 11 rings stay open
+   relation/16662899 روح آباد 10 rings stay open
+   relation/16684899 سرارود 11 rings stay open
+   relation/16695019 شهرک صادقیه 11 rings stay open
+   relation/16713338 بیدآباد 11 rings stay open
+   relation/16713339 درب کوشک 11 rings stay open
+   relation/16713340 خرم 11 rings stay open
+   relation/16713341 علی قلی آقا 11 rings stay open
+   relation/16713342 جامی 11 rings stay open
+   relation/16717096 سرچشمه 11 rings stay open
+   relation/16717105 سرتاوه 11 rings stay open
+   relation/16717132 احمد آباد 11 rings stay open
+   relation/16717140 جویباره 11 rings stay open
+   relation/16717165 خلجا 11 rings stay open
+   relation/16717210 مفتح 11 rings stay open
+   relation/16717221 شهشهان 11 rings stay open
+   relation/16717230 چشمه باقرخان 11 rings stay open
+   relation/16717270 شاهزید 11 rings stay open
+   relation/16717271 سنبلستان 11 rings stay open
+   relation/16717294 شاهزاده ابراهیم 11 rings stay open
+   relation/16717301 مشکین 11 rings stay open
+   relation/16717304 همدانیان 11 rings stay open
+   relation/16717321 لنبان 11 rings stay open
+   relation/16717322 رکن الدوله غربی 11 rings stay open
+   relation/16717334 فرهنگیان 11 rings stay open
+   relation/16717394 باغ غدیر - خلیل آباد 11 rings stay open
+   relation/16717395 رکن الدوله شرقی 11 rings stay open
+   relation/16717418 مهرآباد 11 rings stay open
+   relation/16717484 شهرک فاضل - بهاران 11 rings stay open
+   relation/16717498 نقش جهان 11 rings stay open
+   relation/16717525 ولدان 11 rings stay open
+   relation/16717529 کلمان 11 rings stay open
+   relation/16717579 امامزاده اسماعیل 11 rings stay open
+   relation/16717587 گلزار 11 rings stay open
+   relation/16717593 قلعه طبره 11 rings stay open
+   relation/16717660 ملک 11 rings stay open
+   relation/16717692 برزان 11 rings stay open
+   relation/16717711 چرخاب 11 rings stay open
+   relation/16717716 کردآباد 11 rings stay open
+   relation/16717754 آفاران 11 rings stay open
+   relation/16717777 خواجو 11 rings stay open
+   relation/16717794 جاوان 11 rings stay open
+   relation/16717799 باغ کاران 11 rings stay open
+   relation/16717892 بابوکان 11 rings stay open
+   relation/16717977 دهنو 11 rings stay open
+   relation/16717978 رسالت 11 rings stay open
+   relation/16717982 شهرستان 11 rings stay open
+   relation/16718032 کلمه خوران 11 rings stay open
+   relation/16718143 زوان 11 rings stay open
+   relation/16718201 بختیاردشت 11 rings stay open
+   relation/16718224 پینارت 11 rings stay open
+   relation/16718841 باغ زرشک 11 rings stay open
+   relation/16718872 جلفا 11 rings stay open
+   relation/16718873 سیچان 11 rings stay open
+   relation/16719024 باغ دریاچه 11 rings stay open
+   relation/16719049 حسین آباد 11 rings stay open
+   relation/16719050 وحید 11 rings stay open
+   relation/16720409 بهار آزادی 11 rings stay open
+   relation/16720410 فرح آباد 11 rings stay open
+   relation/16720442 کوی سپاهان 11 rings stay open
+   relation/16720443 کوی امام جعفر صادق 11 rings stay open
+   relation/16751664 شهرک قائمیه 11 rings stay open
+   relation/16754962 صفائیه 11 rings stay open
+   relation/16755004 اکباتان 11 rings stay open
+   relation/16755021 صادقیه 11 rings stay open
+   relation/16759464 شهرک زاگرس 11 rings stay open
+   relation/16759608 آدرگان 11 rings stay open
+   relation/16779892 کوی آرال 11 rings stay open
+   relation/16789769 شهرک وحدت 11 rings stay open
+   relation/16813390 الهیه 11 rings stay open
+   relation/16813430 فاطمیه 11 rings stay open
+   relation/16813439 حافظیه 11 rings stay open
+   relation/16813533 معلم 11 rings stay open
+   relation/16813534 صادقیه 11 rings stay open
+   relation/16827666 مشهدی کلا 11 rings stay open
+   relation/16828009 بهارستان 11 rings stay open
+   relation/16836058 شهرک آهن شهر 11 rings stay open
+   relation/16838192 زمزم 11 rings stay open
+   relation/16841577 شهرک صیاد شیرازی 11 rings stay open
+   relation/16867659 کوی نیکان 11 rings stay open
+   relation/16916054 ده چنار 10 rings stay open
+   relation/16919023 شهرک ولیعصر 11 rings stay open
+   relation/16927027 شهرک راه آهن 11 rings stay open
+   relation/16948724 زنگنه 11 rings stay open
+   relation/16999940 کوی الهیه 11 rings stay open
+   relation/17021316 ناحیه ۶ 10 rings stay open
+   relation/17027432 قلعه نو 11 rings stay open
+   relation/17034450 شهرک امام علی 11 rings stay open
+   relation/17034832 شهرک ولیعصر 11 rings stay open
+   relation/17039864 بنگشت 11 rings stay open
+   relation/17040247 شهرک شهید بهشتی 11 rings stay open
+   relation/17058672 رزمندگان 11 rings stay open
+   relation/17086879 شهرک حاجیان 11 rings stay open
+   relation/17126477 ناحیه ۵ 10 rings stay open
+   relation/17147384 شهرک انصار 11 rings stay open
+   relation/17162806 بوارده شمالی 11 rings stay open
+   relation/17164955 شهرک ولیعصر 11 rings stay open
+   relation/17193717 شهرک یاس (تامین اجتماعی) 11 rings stay open
+   relation/17205654 چوبیندر 11 rings stay open
+   relation/17228073 باب الدشت 11 rings stay open
+   relation/17228090 پوریای ولی 11 rings stay open
+   relation/17228106 مولوی 11 rings stay open
+   relation/17228109 شاهد 11 rings stay open
+   relation/17228130 فروردین 11 rings stay open
+   relation/17231189 باغ نگار - آیینه خانه 11 rings stay open
+   relation/17231261 کوجان 11 rings stay open
+   relation/17231262 خانه اصفهان 11 rings stay open
+   relation/17231263 بهرام آباد 11 rings stay open
+   relation/17231264 مارچین 11 rings stay open
+   relation/17231277 سعادت آباد 11 rings stay open
+   relation/17231278 مسجد مصلی 11 rings stay open
+   relation/17231279 تخت فولاد 11 rings stay open
+   relation/17231280 آبشار 11 rings stay open
+   relation/17231281 فیض 11 rings stay open
+   relation/17231282 منتظرالمهدی 11 rings stay open
+   relation/17231348 کوی امام 11 rings stay open
+   relation/17231350 ارزنان - زینبیه 11 rings stay open
+   relation/17231352 محمودآباد 11 rings stay open
+   relation/17231353 شهرک شهید منتظری 11 rings stay open
+   relation/17231354 امین آباد 11 rings stay open
+   relation/17231357 محدوده ی نظامی - سپاه - هوانیروز 11 rings stay open
+   relation/17231409 محدوده ی نظامی- هوانیروز 11 rings stay open
+   relation/17231411 کوی شهید کشوری 11 rings stay open
+   relation/17231414 شهرک امام حسین - دارک 11 rings stay open
+   relation/17231439 دنارت 11 rings stay open
+   relation/17231443 ردان 11 rings stay open
+   relation/17231444 شهرک امام خمینی 11 rings stay open
+   relation/17231445 گل محمدی - جلالیه 11 rings stay open
+   relation/17231448 فیزادان 11 rings stay open
+   relation/17231464 کوی نرگس 11 rings stay open
+   relation/17231469 جوهران 11 rings stay open
+   relation/17231491 فردوان 11 rings stay open
+   relation/17231492 کساره 11 rings stay open
+   relation/17231493 شهریار 11 rings stay open
+   relation/17231494 رزمندگان 11 rings stay open
+   relation/17231495 پرتمان 11 rings stay open
+   relation/17231516 جلوان 11 rings stay open
+   relation/17231517 میرعماد 11 rings stay open
+   relation/17231538 اطشاران 11 rings stay open
+   relation/17231552 حصه جنوبی 11 rings stay open
+   relation/17231558 آهنگران 11 rings stay open
+   relation/17231559 تیران 11 rings stay open
+   relation/17231560 دستگرده 11 rings stay open
+   relation/17231561 شمس آباد 11 rings stay open
+   relation/17231580 حصه شمالی 11 rings stay open
+   relation/17231633 بوزان 11 rings stay open
+   relation/17231676 ابر 11 rings stay open
+   relation/17231807 ستار 11 rings stay open
+   relation/17231825 کنگاز 11 rings stay open
+   relation/17231837 ارداجی 11 rings stay open
+   relation/17231847 گلستان - سودان 11 rings stay open
+   relation/17231857 شهید رجایی 11 rings stay open
+   relation/17231883 سلطان آباد 11 rings stay open
+   relation/17231884 بابوکان جنوبی 11 rings stay open
+   relation/17231888 درب سیبه علیا 11 rings stay open
+   relation/17231952 آزادان 11 rings stay open
+   relation/17231954 محله سفلی 11 rings stay open
+   relation/17231959 جنیران - لادان 11 rings stay open
+   relation/17231965 گورتان 11 rings stay open
+   relation/17231966 کوهانستان 11 rings stay open
+   relation/17231988 نصرآباد 11 rings stay open
+   relation/17231999 بهارانچی 11 rings stay open
+   relation/17232000 زهران 11 rings stay open
+   relation/17232006 جاوان پایین - مهدیه 11 rings stay open
+   relation/17232007 ناژوان 11 rings stay open
+   relation/17232010 کارلادان -کلیچه 11 rings stay open
+   relation/17232049 جروکان 11 rings stay open
+   relation/17232167 شفق 11 rings stay open
+   relation/17232168 کوی گلزار 11 rings stay open
+   relation/17232169 کوی امیریه 11 rings stay open
+   relation/17232170 کشاورزی 11 rings stay open
+   relation/17232171 محدودهی پارک ناژ وان منطقه 13 11 rings stay open
+   relation/17232172 باغ فردوس 11 rings stay open
+   relation/17232173 باغ زیار 11 rings stay open
+   relation/17232497 ارغوانیه 11 rings stay open
+   relation/17233945 لیمجیر 11 rings stay open
+   relation/17233960 ماشاده 11 rings stay open
+   relation/17233979 محله اسلامی 11 rings stay open
+   relation/17233996 طاحونه 11 rings stay open
+   relation/17234013 زاجان 11 rings stay open
+   relation/17237250 خیادان 11 rings stay open
+   relation/17237290 اندوان 11 rings stay open
+   relation/17237327 راران 11 rings stay open
+   relation/17237444 خاتون آباد 11 rings stay open
+   relation/17241171 محدوده ناژوان منطقه ۹ 11 rings stay open
+   relation/17241183 جی شیر 11 rings stay open
+   relation/17241228 هیستان 11 rings stay open
+   relation/17241262 سنجوان مره 11 rings stay open
+   relation/17241284 قلعه برتیانچی 11 rings stay open
+   relation/17241295 پزوه 11 rings stay open
+   relation/17241485 تسکابن 11 rings stay open
+   relation/17271086 محدوده نظامی 11 rings stay open
+   relation/17271341 شهرک گلدشت محمدی 11 rings stay open
+   relation/17296449 بهجت آباد 11 rings stay open
+   relation/17325031 شهرک آرامش(آلاکایی) 11 rings stay open
+   relation/17337283 کوی نفت 11 rings stay open
+   relation/17358236 شهرک ولایت 11 rings stay open
+   relation/17359443 مظفریه 11 rings stay open
+   relation/17359452 شهرک امام حسین 11 rings stay open
+   relation/17436417 کوی نصر مهرآباد 11 rings stay open
+   relation/17448470 مسکن مهر امام رضا 10 rings stay open
+   relation/17448570 شهرک زنجیران 11 rings stay open
+   relation/17464529 شهرک صنعتی سربندر 11 rings stay open
+   relation/17481170 شهرک کوثر 11 rings stay open
+   relation/17483765 محسن خان 11 rings stay open
+   relation/17501905 مهرشهر 11 rings stay open
+   relation/17505969 شهرک منصور آباد 10 rings stay open
+   relation/17526930 شهرک مسکونی پایگاه هوایی شهید فکوری 11 rings stay open
+   relation/17530454 الهیه 11 rings stay open
+   relation/17540529 شهرک صنعتی کارا 11 rings stay open
+   relation/17580852 relation/17580852 11 rings stay open
+   relation/17580853 relation/17580853 11 rings stay open
+   relation/17580854 ناحیه ۴ 10 rings stay open
+   relation/17580855 relation/17580855 11 rings stay open
+   relation/17580856 relation/17580856 11 rings stay open
+   relation/17580857 ناحیه ۵ 10 rings stay open
+   relation/17580858 relation/17580858 11 rings stay open
+   relation/17580859 relation/17580859 11 rings stay open
+   relation/17580860 relation/17580860 11 rings stay open
+   relation/17580861 ناحیه ۱ 10 rings stay open
+   relation/17580862 relation/17580862 11 rings stay open
+   relation/17580863 relation/17580863 11 rings stay open
+   relation/17580864 ناحیه ۲ 10 rings stay open
+   relation/17580865 relation/17580865 11 rings stay open
+   relation/17580866 relation/17580866 11 rings stay open
+   relation/17580867 ناحیه ۳ 10 rings stay open
+   relation/17596088 شهرک طالقانی 11 rings stay open
+   relation/17596184 گل زرد 11 rings stay open
+   relation/17607175 سرده 11 rings stay open
+   relation/17635489 تعاونی بازنشستگان نفت و گاز 11 rings stay open
+   relation/17638276 خارکلا 11 rings stay open
+   relation/17646929 سجادیه 11 rings stay open
+   relation/17648979 شهرک میرداماد 11 rings stay open
+   relation/17649323 شهرک گلستان 11 rings stay open
+   relation/17666512 کوی رسالت 11 rings stay open
+   relation/17693168 کوی دانیال شوش 11 rings stay open
+   relation/17693378 باغ چشمه علی 11 rings stay open
+   relation/17698866 خادم آباد 10 rings stay open
+   relation/17812578 شهرک مسکونی توسعه نیشکر و صنایع جانبی 11 rings stay open
+   relation/17818465 فاز دو ناجی آباد 11 rings stay open
+   relation/17975884 ارمغان 11 rings stay open
+   relation/18008547 کوی مهدیس 11 rings stay open
+   relation/18043677 دانشگاه آزاد 11 rings stay open
+   relation/18043678 میدان تره بار 11 rings stay open
+   relation/18124333 شهرک گاوداران 11 rings stay open
+   relation/18133928 شهرک کوهسار 11 rings stay open
+   relation/18320106 فاز یازده 11 rings stay open
+   relation/18323549 شهرک صفری 11 rings stay open
+   relation/18323556 شهرک مهدیزاده 11 rings stay open
+   relation/18333764 هواشناسی 11 rings stay open
+   relation/18337685 کوی ابوذر 11 rings stay open
+   relation/18391626 شهرک امام علی 11 rings stay open
+   relation/18441325 شهرک طوبی 11 rings stay open
+   relation/18451343 یزدانشهر 11 rings stay open
+   relation/18454230 بان برز 11 rings stay open
+   relation/18461995 شهرک بعثت 11 rings stay open
+   relation/18610628 صاحب الزمان 11 rings stay open
+   relation/18624906 سرباغ شاهرمز 10 rings stay open
+   relation/18673630 شهرک الهیه 11 rings stay open
+   relation/18700027 زرندنو 10 rings stay open
+   relation/18701368 مسکن مهر 10 rings stay open
+   relation/18713892 روستای طالقانی 10 rings stay open
+   relation/18718077 شهرک مهدی آباد 10 rings stay open
+   relation/18718111 شهرک فرهنگیان 10 rings stay open
+   relation/18718144 شهرک ولیعصر 10 rings stay open
+   relation/18718158 توانیر 10 rings stay open
+   relation/18718205 اکبرآباد 10 rings stay open
+   relation/18718218 شهرک سیدالشهدا 10 rings stay open
+   relation/18718244 نعیم آباد 10 rings stay open
+   relation/18718279 ده شیخ 10 rings stay open
+   relation/18718281 عزیزآباد 10 rings stay open
+   relation/18718282 تقی آباد 10 rings stay open
+   relation/18726494 شهرک سبحان 11 rings stay open
+   relation/18739423 واسط 10 rings stay open
+   relation/18739424 ده ایرج 10 rings stay open
+   relation/18748400 شهرک بهشتی 11 rings stay open
+   relation/18748896 شهرک زیتون 10 rings stay open
+   relation/18748974 شهرک امام 10 rings stay open
+   relation/18755403 شهرک شهید الماسی 11 rings stay open
+   relation/18901553 جلالیه 11 rings stay open
+   relation/18951950 شهرک مهندسی زراعی 11 rings stay open
+   relation/18990294 کوی سهند 11 rings stay open
+   relation/19040285 دولت آباد 10 rings stay open
+   relation/19059693 شهرک گلستان 11 rings stay open
+   relation/19096873 کوی پزشکان 11 rings stay open
+   relation/19126536 ۹۴ دستگاه 11 rings stay open
+   relation/19126972 آزادگان 11 rings stay open
+   relation/19140626 روستای باب تنگل 10 rings stay open
+   relation/19140627 روستای بهشتی 10 rings stay open
+   relation/19140629 حسین آباد آخوند 10 rings stay open
+   relation/19183835 شهرک ولایت 10 rings stay open
+   relation/19231273 چاه کوچک 11 rings stay open
+   relation/19233111 قائم چیتگر 11 rings stay open
+   relation/19233197 شهرک قائم 11 rings stay open
+   relation/19245193 ابراهیم آباد 10 rings stay open
+   relation/19245194 محمدآباد 10 rings stay open
+   relation/19245195 شهرک رزمندگان 10 rings stay open
+   relation/19245217 فیروزآباد 10 rings stay open
+   relation/19245218 شهرک امام سجاد 10 rings stay open
+   relation/19248624 قبرستان زرند 10 rings stay open
+   relation/19291574 شهرک راه آهن 10 rings stay open
+   relation/19291581 شهرک امام علی 10 rings stay open
+   relation/19300755 عباس آباد 10 rings stay open
+   relation/19300756 همت آباد 10 rings stay open
+   relation/19300795 ایستگاه راه آهن 10 rings stay open
+   relation/19301646 خیرآباد 10 rings stay open
+   relation/19301647 کریم آباد 10 rings stay open
+   relation/19301648 اسماعیل آباد 10 rings stay open
+   relation/19301835 فتح آباد 10 rings stay open
+   relation/19301836 عبداله آباد 10 rings stay open
+   relation/19301837 بهاآباد 10 rings stay open
+   relation/19301838 مطهرآباد 10 rings stay open
+   relation/19301839 شهرک گتکوئیه 10 rings stay open
+   relation/19301840 اکبرآباد پادامنه 10 rings stay open
+   relation/19301841 گزوئیه 10 rings stay open
+   relation/19301842 ده احمد 10 rings stay open
+   relation/19301928 احمدآباد یلمقانی 10 rings stay open
+   relation/19305608 شهرک داهوئیه 10 rings stay open
+   relation/19306332 شهرک آزادی 11 rings stay open
+   relation/19307766 بهارستان 10 rings stay open
+   relation/19307767 علی آباد 10 rings stay open
+   relation/19307805 فتح آباد شور 10 rings stay open
+   relation/19308455 روستای گتکوئیه 10 rings stay open
+   relation/19308459 داهوئیه 10 rings stay open
+   relation/19309882 کوی مهرآباد 11 rings stay open
+   relation/19315014 کوی صدرا 11 rings stay open
+   relation/19317835 غسالخانه زرند 10 rings stay open
+   relation/19337145 شهرک قائم 11 rings stay open
+   relation/19346557 شهرک آزادگان 11 rings stay open
+   relation/19398786 شهرک جانبازان 11 rings stay open
+   relation/19398787 شهرک بعثت فاز ۱ 11 rings stay open
+   relation/19420377 کوی نصر 11 rings stay open
+   relation/19430669 ناحیه ۵ 10 rings stay open
+   relation/19565080 خدا آفرین 10 rings stay open
+   relation/20189528 نوده 11 rings stay open
+   relation/20189544 کوی فراز 11 rings stay open
+   relation/20189736 شهرک آسمان 11 rings stay open
+   relation/20190141 مطهری 11 rings stay open
+   relation/20190142 شهرک سپهر 11 rings stay open
+   relation/20190143 شهرک علی ابن ابیطالب (کوثر) 11 rings stay open
+   relation/20190144 شهرک کیوانیه (معراج) 11 rings stay open
+   relation/20190152 بهار 11 rings stay open
+   relation/20190192 مرداویج 11 rings stay open
+   relation/20190193 هزارجریب 11 rings stay open
+   relation/20190200 حصارک بالا 11 rings stay open
+   relation/20190254 شهرک ۳۵۰ متری 11 rings stay open
+   relation/20190268 دانشگاه شیراز 11 rings stay open
+   relation/20190319 دانشگاه هنر تهران (پردیس کرج) 11 rings stay open
+   relation/20190328 دانشگاه علوم پزشکی البرز 11 rings stay open
+   relation/20190387 صدا و سیمای استان البرز 11 rings stay open
+   relation/20190388 دانشگاه آزاد اسلامی واحد کرج 11 rings stay open
+   relation/20190391 دانشگاه پیام نور کرج 11 rings stay open
+   relation/20190393 شهرک گل نرگس 11 rings stay open
+   relation/20190398 مرکز تحقیقات منطقه البرز 11 rings stay open
+   relation/20190417 گلشهر 11 rings stay open
+   relation/20190424 شهرک پردیسان گلشهر کرج 11 rings stay open
+   relation/20190430 شهرک دریا 11 rings stay open
+   relation/20190494 کوی فرهنگیان 11 rings stay open
+   relation/20190495 relation/20190495 11 rings stay open
+   relation/20190546 relation/20190546 11 rings stay open
+   relation/20190565 کوی دانش 11 rings stay open
+   relation/20190677 بهارستان 11 rings stay open
+   relation/20192487 اختر آباد 11 rings stay open
+   relation/20192540 شهرک نور 11 rings stay open
+   relation/20192541 شهرک بهاران 11 rings stay open
+   relation/20192564 دانشگاه خوارزمی 11 rings stay open
+   relation/20192575 شهرک سهرابیه 11 rings stay open
+   relation/20192592 سرابی 11 rings stay open
+   relation/20192593 relation/20192593 11 rings stay open
+   relation/20192594 relation/20192594 11 rings stay open
+   relation/20192632 آسیاب برجی 11 rings stay open
+   relation/20192684 شهر صنعتی 11 rings stay open
+   relation/20192685 نوروزآباد 11 rings stay open
+   relation/20192692 مخابرات 11 rings stay open
+   relation/20192693 شهرک استانداری 11 rings stay open
+   relation/20192694 شهرک جماران 11 rings stay open
+   relation/20192697 شیخ آباد 11 rings stay open
+   relation/20192698 شهرک استاندارد 11 rings stay open
+   relation/20192701 مجمع صنفی صنعتی کرج 11 rings stay open
+   relation/20192714 اکبر آباد 11 rings stay open
+   relation/20192733 شهرک بنفشه 11 rings stay open
+   relation/20192749 سرحد آباد 11 rings stay open
+   relation/20192760 حصار 11 rings stay open
+   relation/20192826 استاد شهریار 11 rings stay open
+   relation/20192894 تخته سرا 11 rings stay open
+   relation/20192895 احمدگوراب 11 rings stay open
+   relation/20192934 حمیدیان 11 rings stay open
+   relation/20193155 شهرک شهدا 11 rings stay open
+   relation/20193156 ناصر دیوان 11 rings stay open
+   relation/20193193 شهرک صادقیه 11 rings stay open
+   relation/20193238 دانشگاه قم 11 rings stay open
+   relation/20193239 شیخ آباد 11 rings stay open
+   relation/20193262 الغدیر 11 rings stay open
+   relation/20193453 سید صحرا 11 rings stay open
+   relation/20193470 محمدآباد 11 rings stay open
+   relation/20193518 محمدی (پنبه کاران) 11 rings stay open
+   relation/20193519 تل 11 rings stay open
+   relation/20193520 شش بادگیری 11 rings stay open
+   relation/20193521 خواجه خضر 11 rings stay open
+   relation/20193531 نظر کرده 11 rings stay open
+   relation/20193533 دانشگاه ارومیه 11 rings stay open
+   relation/20193545 گازرگاه 11 rings stay open
+   relation/20193552 سعدی 11 rings stay open
+   relation/20193554 سرسنگ 11 rings stay open
+   relation/20193556 استادان 11 rings stay open
+   relation/20193557 گنبد سبز 11 rings stay open
+   relation/20193558 یعقوبی 11 rings stay open
+   relation/20193560 توحید 11 rings stay open
+   relation/20193572 شهید مدرس 11 rings stay open
+   relation/20193573 زیبا 11 rings stay open
+   relation/20193574 امام حسینی 11 rings stay open
+   relation/20193587 نیایش 11 rings stay open
+   relation/20193588 مریم آباد 11 rings stay open
+   relation/20193753 بلوار ساحلی 11 rings stay open
+   relation/20193773 شهرک نصر 11 rings stay open
+   relation/20193847 دانشگاه سنندج 11 rings stay open
+   relation/20193874 نیروی انتظامی 11 rings stay open
+   relation/20193911 سپور آباد 11 rings stay open
+   relation/20193922 پارک دیدگاه 11 rings stay open
+   relation/20193944 مسکن مهر بهاران 11 rings stay open
+   relation/20193959 نساجی 11 rings stay open
+   relation/20193986 مرکز آموزش کشاورزی 11 rings stay open
+   relation/20194011 پارک جنگلی توس نوذر 11 rings stay open
+   relation/20194083 شهرک صنعتی تعمیرکاران 11 rings stay open
+   relation/20194094 قبرستان تایله 11 rings stay open
+   relation/20194119 پردیس دانشگاهی فرهنگیان 11 rings stay open
+   relation/20194127 شهرک الهیه 11 rings stay open
+   relation/20194149 شهرک سپاه محله گردی گرول 11 rings stay open
+   relation/20194150 relation/20194150 11 rings stay open
+   relation/20194264 دانشگاه 11 rings stay open
+   relation/20194327 کوی سازمانی شهید صفوی ارتش 11 rings stay open
+   relation/20194340 باغ نشاط 11 rings stay open
+   relation/20196479 کوی ابوالفضل 11 rings stay open
+   relation/20196705 شهرک شهید حاج میرزایی 11 rings stay open
+   relation/20196862 کوی نرگس 11 rings stay open
+   relation/20196863 شهرک امام زمان 11 rings stay open
+   relation/20196935 شهرک ولی عصر 11 rings stay open
+   relation/20197171 محله تازه شهر 11 rings stay open
+   relation/20197190 اسلامی 11 rings stay open
+   relation/20197238 پرستار 11 rings stay open
+   relation/20197276 محله فدک 11 rings stay open
+   relation/20197435 شهرک فرهنگیان 11 rings stay open
+   relation/20197468 شهرک ولیعصر (نیروی انتظامی) 11 rings stay open
+   relation/20197568 شهرک نیایش 11 rings stay open
+   relation/20197586 شهرک الهیه 11 rings stay open
+   relation/20197615 نیار 11 rings stay open
+   relation/20197619 محله شهدا 11 rings stay open
+   relation/20199643 محله احمدیه 11 rings stay open
+   relation/20199652 دانش آباد 11 rings stay open
+   relation/20199679 سینا فاز یک 11 rings stay open
+   relation/20199689 سینا فاز دو 11 rings stay open
+   relation/20199729 سینا فاز سه 11 rings stay open
+   relation/20199752 کلخوران 11 rings stay open
+   relation/20199855 محله میراشرف 11 rings stay open
+   relation/20199870 محله مسکن مهر میراشریف 11 rings stay open
+   relation/20199886 اسلام آباد 11 rings stay open
+   relation/20199903 کاظم آباد 11 rings stay open
+   relation/20199920 سلمان آباد 11 rings stay open
+   relation/20200211 امیرالمومنین 11 rings stay open
+   relation/20200294 امین آباد 11 rings stay open
+   relation/20200295 رسول آباد 11 rings stay open
+   relation/20200363 شهریار 11 rings stay open
+   relation/20200456 ملایوسف 11 rings stay open
+   relation/20201285 نیستان 11 rings stay open
+   relation/20201302 شهرک نبئی 11 rings stay open
+   relation/20201511 شکاره یک 11 rings stay open
+   relation/20216200 مسکن 11 rings stay open
+   relation/20216217 پیر و برج 11 rings stay open
+   relation/20216238 مالمیر 11 rings stay open
+   relation/20216239 قلعه کهنه 11 rings stay open
+   relation/20216240 حسینی 11 rings stay open
+   relation/20216242 حسن آباد مشیر 11 rings stay open
+   relation/20216251 شهرک مسکن مهر 11 rings stay open
+   relation/20216321 حسین آباد ریسمانی 11 rings stay open
+   relation/20216329 عسکریه 11 rings stay open
+   relation/20216351 صابر یزدی 11 rings stay open
+   relation/20216356 صدر آباد 11 rings stay open
+   relation/20216388 استاد اشرف آهنگر 11 rings stay open
+   relation/20216399 شهرک صنعتی مریم آباد 11 rings stay open
+   relation/20216420 پایانه بار یزد 11 rings stay open
+   relation/20216457 فرودگاه بین المللی شهید صدوقی یزد 11 rings stay open
+   relation/20216460 شهرک صنعتی یزد 11 rings stay open
+   relation/20216465 شهرک ابوالفضل 11 rings stay open
+   relation/20782162 شهرک جعفر طیار 10 rings stay open
+   relation/21097802 شهرک مهدیه 11 rings stay open
+   relation/21098093 شهرک خانه دریا 11 rings stay open
+   relation/21098989 جوی آباد 11 rings stay open
+   relation/21102752 ده نارمک 11 rings stay open
+   relation/21148348 ناحیه ۷ 10 rings stay open
+   relation/21148512 ناحیه ۵ 10 rings stay open
+   relation/21148513 ناحیه ۲ 10 rings stay open
+   relation/21148514 ناحیه ۱ 10 rings stay open
+   relation/21148515 ناحیه ۴ 10 rings stay open
+   relation/21148516 ناحیه ۶ 10 rings stay open
+   relation/21151195 ناحیه ۲ 10 rings stay open
+   relation/21151429 شهرک قدس 11 rings stay open
+   relation/21169706 ناحیه ۹ 10 rings stay open
+   relation/21175182 شهرک روشن شهر 11 rings stay open
+   relation/21273565 ناحیه ۱ 10 rings stay open
+   relation/21273592 حصار بوعلی 11 rings stay open
+   relation/21273593 دزاشیب 11 rings stay open
+   relation/21273713 ناحیه ۸ 10 rings stay open
+   relation/21275538 ناحیه ۲ 10 rings stay open
+   relation/21275733 ناحیه ۳ 10 rings stay open
+   relation/21276046 ناحیه ۵ 10 rings stay open
+   relation/21276344 ناحیه ۱۰ 10 rings stay open
+   relation/21276345 ناحیه ۷ 10 rings stay open
+   relation/21276346 ناحیه ۶ 10 rings stay open
+   relation/21276347 ناحیه ۹ 10 rings stay open
+   relation/21279275 ناحیه ۸ 10 rings stay open
+   relation/21280560 خشورگی 11 rings stay open
+   relation/21280561 بندملا 11 rings stay open
+   relation/21283058 ناحیه ۳ 10 rings stay open
+   relation/21283059 ناحیه ۲ 10 rings stay open
+   relation/21283127 طویجات 11 rings stay open
+   relation/21283151 ارتق مختوم 11 rings stay open
+   relation/21283270 ناحیه ۲ 10 rings stay open
+   relation/21283470 ناحیه ۴ 10 rings stay open
+   relation/21283755 ناحیه ۳ 10 rings stay open
+   relation/21285779 ناحیه ۲ 10 rings stay open
+   relation/21285780 ناحیه ۱ 10 rings stay open
+   relation/21285842 ناحیه ۴ 10 rings stay open
+   relation/21286003 ناحیه ۳ 10 rings stay open
+   relation/21286087 ناحیه ۲ 10 rings stay open
+   relation/21288479 ناحیه ۲ 10 rings stay open
+   relation/21288480 ناحیه ۳ 10 rings stay open
+   relation/21290232 ناحیه ۶ 10 rings stay open
+   relation/21290233 شاهد 11 rings stay open
+   relation/21290234 ناحیه ۳ 10 rings stay open
+   relation/21290237 ناحیه ۲ 10 rings stay open
+   relation/21290346 ناحیه ۳ 10 rings stay open
+   relation/21290347 ناحیه ۲ 10 rings stay open
+   relation/21290348 ناحیه ۱ 10 rings stay open
+   relation/21291322 ناحیه ۹ 10 rings stay open
+   relation/21291323 ناحیه ۸ 10 rings stay open
+   relation/21291872 ناحیه ۳ 10 rings stay open
+   relation/21291873 ناحیه ۲ 10 rings stay open
+   relation/21291874 ناحیه ۴ 10 rings stay open
+   relation/21291875 ناحیه ۵ 10 rings stay open
+   relation/21291876 ناحیه ۶ 10 rings stay open
+   relation/21292007 ناحیه ۳ 10 rings stay open
+   relation/21292008 ناحیه ۲ 10 rings stay open
+   relation/21292009 ناحیه ۴ 10 rings stay open
+   relation/21292010 خاورشهر 11 rings stay open
+   relation/21292011 ناحیه ۶ 10 rings stay open
+   relation/21292012 ناحیه ۵ 10 rings stay open
+   relation/21292013 ناحیه ۸ 10 rings stay open
+   relation/21292191 ناحیه ۳ 10 rings stay open
+   relation/21292192 ناحیه ۴ 10 rings stay open
+   relation/21292651 ناحیه ۷ 10 rings stay open
+   relation/21293498 ناحیه ۱ 10 rings stay open
+   relation/21293499 ناحیه ۳ 10 rings stay open
+   relation/21300339 مهرآباد شمالی 11 rings stay open
+   relation/21300340 باغ غدیر 11 rings stay open
+   relation/21403067 کوی سعدی 11 rings stay open
+   relation/21403068 کوی استادان 11 rings stay open
+   relation/21786648 کوی افسران 11 rings stay open
+   relation/21792416 شهرک گلشهر 11 rings stay open
+   relation/21813385 زیباشهر 11 rings stay open
+   relation/21953880 فاز سه 10 rings stay open
+   relation/22431047 شهرک فرهنگیان 11 rings stay open
+areas: 22 features

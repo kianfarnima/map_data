@@ -1,0 +1,15 @@
+{
+ "polygons": 1922,
+ "buildings": 1573,
+ "building_relations": 15,
+ "green_polygons": 116,
+ "road_ways": 13512,
+ "neighborhoods": 18,
+ "grid_step_m": 200.0,
+ "access_radius_m": [
+  800,
+  400
+ ],
+ "levels_known_buildings": 95,
+ "note": "پلی‌گون‌ها، ساختمان‌ها و فضای سبز از PBF استخراج شدند؛ خروجی خام قبلی فقط نقطه مرکز داشت. ساختمان‌های چندضلعی از نوع relation هم از عضوهای راه ساخته شدند."
+}

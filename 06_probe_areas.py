@@ -1,7 +1,7 @@
 import json, pickle, osmium
 from shapely import wkt
 from shapely.geometry import Point
-poly = wkt.loads(open("data/boundary_22.wkt").read())
+poly = wkt.loads(open("data/boundary.wkt").read())
 coords = pickle.load(open("data/node_coords.pkl","rb"))
 MINX,MINY,MAXX,MAXY = poly.bounds
 B=json.load(open("data/bbox.json")); M=0.03

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+
+# raw OSM download: too big for GitHub, re-download with 01_find_boundary.py / 02_download.py
+data/iran.osm.pbf

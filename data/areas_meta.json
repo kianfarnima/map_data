@@ -1,0 +1,416 @@
+[
+ {
+  "osm_id": "relation/21288723",
+  "name": "ناحیه ۳",
+  "name_en": "",
+  "level": "10",
+  "place": "quarter",
+  "ref": "",
+  "full_km2": 3.6812,
+  "district_km2": 3.6812,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.38616,
+   35.68698
+  ]
+ },
+ {
+  "osm_id": "relation/21288720",
+  "name": "ناحیه ۴",
+  "name_en": "",
+  "level": "10",
+  "place": "quarter",
+  "ref": "",
+  "full_km2": 2.82,
+  "district_km2": 2.82,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.39256,
+   35.66535
+  ]
+ },
+ {
+  "osm_id": "relation/21288721",
+  "name": "ناحیه ۲",
+  "name_en": "",
+  "level": "10",
+  "place": "quarter",
+  "ref": "",
+  "full_km2": 2.815,
+  "district_km2": 2.815,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.40122,
+   35.67795
+  ]
+ },
+ {
+  "osm_id": "relation/21288722",
+  "name": "ناحیه ۱",
+  "name_en": "",
+  "level": "10",
+  "place": "quarter",
+  "ref": "",
+  "full_km2": 2.7675,
+  "district_km2": 2.7675,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.40218,
+   35.69441
+  ]
+ },
+ {
+  "osm_id": "relation/8321743",
+  "name": "حر",
+  "name_en": "Hor",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 1.184,
+  "district_km2": 1.184,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.38811,
+   35.68714
+  ]
+ },
+ {
+  "osm_id": "relation/8321735",
+  "name": "شیخ هادی",
+  "name_en": "Sheikh Hadi",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 1.1556,
+  "district_km2": 1.1556,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.40785,
+   35.69398
+  ]
+ },
+ {
+  "osm_id": "relation/8321744",
+  "name": "منیریه",
+  "name_en": "Monirieh",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 1.0032,
+  "district_km2": 1.0032,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.4017,
+   35.68411
+  ]
+ },
+ {
+  "osm_id": "relation/8321736",
+  "name": "آذربایجان",
+  "name_en": "Azarbayjan",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.9236,
+  "district_km2": 0.9236,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.39797,
+   35.69189
+  ]
+ },
+ {
+  "osm_id": "relation/8321745",
+  "name": "امیریه",
+  "name_en": "Amirieh",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.8336,
+  "district_km2": 0.8336,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.40082,
+   35.67826
+  ]
+ },
+ {
+  "osm_id": "relation/8321647",
+  "name": "هلال احمر",
+  "name_en": "HelalAhmar",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.7856,
+  "district_km2": 0.7856,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.38949,
+   35.67069
+  ]
+ },
+ {
+  "osm_id": "relation/8321667",
+  "name": "فلسطین - انقلاب",
+  "name_en": "Felestin - Enghelab",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.6883,
+  "district_km2": 0.6883,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.3983,
+   35.69853
+  ]
+ },
+ {
+  "osm_id": "relation/8321636",
+  "name": "انبار نفت",
+  "name_en": "Anbar Naft",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.6595,
+  "district_km2": 0.6595,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.39164,
+   35.6628
+  ]
+ },
+ {
+  "osm_id": "relation/8321738",
+  "name": "مخصوص",
+  "name_en": "Makhsus",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.6084,
+  "district_km2": 0.6084,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.38963,
+   35.67818
+  ]
+ },
+ {
+  "osm_id": "relation/8321604",
+  "name": "فروزش - امیر بهادر",
+  "name_en": "Foruzesh - Amir Bahador",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.5616,
+  "district_km2": 0.5616,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.40361,
+   35.67119
+  ]
+ },
+ {
+  "osm_id": "relation/8321637",
+  "name": "عباسی",
+  "name_en": "Abbasi",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.5325,
+  "district_km2": 0.5325,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.38518,
+   35.6642
+  ]
+ },
+ {
+  "osm_id": "relation/8321649",
+  "name": "خرمشهر",
+  "name_en": "Khoram Shahr",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.4891,
+  "district_km2": 0.4891,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.38336,
+   35.67629
+  ]
+ },
+ {
+  "osm_id": "relation/8321737",
+  "name": "اسکندری",
+  "name_en": "Eskandari",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.4821,
+  "district_km2": 0.4821,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.38146,
+   35.68883
+  ]
+ },
+ {
+  "osm_id": "relation/8321603",
+  "name": "آگاهی",
+  "name_en": "Agahi",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.4693,
+  "district_km2": 0.4693,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.4012,
+   35.665
+  ]
+ },
+ {
+  "osm_id": "relation/8321662",
+  "name": "جمالزاده",
+  "name_en": "Jamalzadeh",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.4682,
+  "district_km2": 0.4682,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.38849,
+   35.69734
+  ]
+ },
+ {
+  "osm_id": "relation/8321663",
+  "name": "جمهوری",
+  "name_en": "Jomhuri",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.4493,
+  "district_km2": 0.4493,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.38199,
+   35.69729
+  ]
+ },
+ {
+  "osm_id": "relation/8321601",
+  "name": "قلمستان - براداران جوادیان",
+  "name_en": "Ghalamestan - Baradaran Javadian",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.4166,
+  "district_km2": 0.4166,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.39763,
+   35.67164
+  ]
+ },
+ {
+  "osm_id": "relation/8321602",
+  "name": "راه آهن",
+  "name_en": "Rah Ahan",
+  "level": "11",
+  "place": "neighbourhood",
+  "ref": "",
+  "full_km2": 0.3732,
+  "district_km2": 0.3732,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.40034,
+   35.66073
+  ]
+ },
+ {
+  "osm_id": "relation/6729111",
+  "name": "منطقه ۱۱ شهر تهران",
+  "name_en": "",
+  "level": "9",
+  "place": "district",
+  "ref": "",
+  "full_km2": 12.084,
+  "district_km2": 12.084,
+  "share_pct": 100.0,
+  "parts": 1,
+  "valid": true,
+  "mostly_outside": false,
+  "centroid": [
+   51.39483,
+   35.68153
+  ]
+ }
+]
