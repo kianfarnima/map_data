@@ -1,0 +1,14 @@
+routes: 787 stop nodes: 12017 ways: 20266
+ways found: 20078
+stops found: 12004
+{
+ "lines": 40,
+ "stops": 330,
+ "lines_by_mode": {
+  "مترو": 8,
+  "اتوبوس": 32
+ },
+ "stop_roles": "members of the route relation, in OSM member order",
+ "clip": "stop sequence from one stop before the district to one stop after it; line geometry is cut to 200 m around the boundary",
+ "note": "ترتیب ایستگاه‌ها همان ترتیب عضوهای رابطه مسیر در OSM است. هر خط دو جهت جدا دارد."
+}

@@ -4,3 +4,6 @@ __pycache__/
 
 # raw OSM download: too big for GitHub, re-download with 01_find_boundary.py / 02_download.py
 data/iran.osm.pbf
+data/ms/
+data/pop/
+data/gis_repo/

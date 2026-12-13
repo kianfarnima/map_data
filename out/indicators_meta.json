@@ -1,6 +1,8 @@
 {
  "polygons": 1922,
  "buildings": 1573,
+ "building_source": "Microsoft Global ML Building Footprints (CDLA Permissive 2.0)",
+ "buildings_ms": 13467,
  "building_relations": 15,
  "green_polygons": 116,
  "road_ways": 13512,
@@ -10,6 +12,19 @@
   800,
   400
  ],
+ "transit_radius_m": 200,
+ "transit_measures": [
+  "share within 200 m",
+  "mean distance to nearest stop (m)"
+ ],
+ "population_source": "داده‌نما، مرکز آمار و رصد شهری، سازمان فناوری اطلاعات و ارتباطات شهرداری تهران (data.tehran.ir)",
+ "population_matched": 16,
+ "population_unknown": [
+  "خرمشهر",
+  "آذربایجان"
+ ],
  "levels_known_buildings": 95,
- "note": "پلی‌گون‌ها، ساختمان‌ها و فضای سبز از PBF استخراج شدند؛ خروجی خام قبلی فقط نقطه مرکز داشت. ساختمان‌های چندضلعی از نوع relation هم از عضوهای راه ساخته شدند."
+ "gis_repo_columns": 45,
+ "gis_repo_source": "https://github.com/aminkalan/GIS (17_gis_repo.py)",
+ "note": "ستون‌های «مخزن GIS» از ۷۹ فایل shapefile و جدول‌های آماری مخزن aminkalan/GIS گرفته شدند و به همین جدول افزوده شدند. پلی‌گون‌ها، ساختمان‌ها و فضای سبز از PBF استخراج شدند؛ خروجی خام قبلی فقط نقطه مرکز داشت. ساختمان‌های چندضلعی از نوع relation هم از عضوهای راه ساخته شدند. پوشش ساختمان OSM در این محله‌ها کم است (۱۵۷۳ ساختمان)، پس تعداد و مساحت زیربنا از لایه Microsoft گرفته شد و تعداد OSM در ستون جدا آمده است. معابر و ساختمان‌ها از شمارش کاربری (POI) جدا شدند و دوبار شمرده نمی‌شوند. جمعیت هر محله برآورد شهرداری تهران (data.tehran.ir، نزدیک سرشماری ۱۳۹۵) است؛ ۱۶ محله ردیف دارند و برای آذربایجان و خرمشهر جمعیت خالی است، پس سرانه آن دو محاسبه نشده."
 }

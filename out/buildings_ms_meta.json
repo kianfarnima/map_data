@@ -1,0 +1,12 @@
+{
+ "source": "Microsoft Global ML Building Footprints (CDLA Permissive 2.0)",
+ "snapshot": "2026-11-12",
+ "tiles": [
+  "123003003"
+ ],
+ "features_read": 487644,
+ "buildings_in_district": 13467,
+ "footprint_m2": 5073560,
+ "district_km2": 12.033,
+ "footprint_share_pct": 42.2
+}

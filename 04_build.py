@@ -233,8 +233,28 @@ rels = load("data/raw_relations.jsonl")
 allrecs = nodes + ways + rels
 print("inside district:", len(allrecs), "nodes", len(nodes), "ways", len(ways), "rels", len(rels))
 
+# A road way is already one row in the streets sheet. Keep it out of the POI
+# table, so the same street is not counted twice (gap note 6-4).
+street_ids = set()
+for line in open("data/raw_roads.jsonl"):
+    t = json.loads(line)
+    pts = t.get("__coords") or []
+    if not pts:
+        continue
+    mid = pts[len(pts) // 2]
+    if not (MINX <= mid[0] <= MAXX and MINY <= mid[1] <= MAXY):
+        continue
+    if not poly.contains(Point(mid)):
+        inside = sum(1 for p in pts if poly.contains(Point(p)))
+        if inside == 0:
+            continue
+    street_ids.add(t["__osm"])
+print("street ways kept out of POI:", len(street_ids))
+
 rows = []
 for t in allrecs:
+    if t["__osm"] in street_ids:
+        continue
     group, sub = classify(t)
     name = gname(t)
     nb = t.get("addr:subdistrict") or t.get("addr:district") or ""
@@ -374,6 +394,7 @@ stats = {
     "area_km2": BBOXINFO.get("area_km2"),
     "neighborhoods": [{"name": n, "n": c} for n, c in nb_count.most_common()],
     "total": len(rows),
+    "streets_removed_from_pois": len(street_ids),
     "named": sum(1 for r in rows if r["name"]),
     "groups": dict(gcount.most_common()),
     "cats": [{"group": g, "cat": c, "n": n} for (g, c), n in ccount.most_common()],

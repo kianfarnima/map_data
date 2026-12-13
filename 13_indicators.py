@@ -14,6 +14,7 @@ this script reads the PBF again to keep the footprints.
 import csv
 import json
 import math
+import os
 import pickle
 from collections import Counter, defaultdict
 
@@ -268,6 +269,16 @@ print("polygons:", len(poly_feats), "buildings:", len(build_feats),
       "green:", len(green_feats), "road ways:", len(roads),
       "relation buildings:", len(REL_FEATS))
 
+# ------------------------------------------- complete building layer (Microsoft)
+# OSM has only ~1,560 footprints in this district. 14_buildings.py adds the
+# Microsoft open layer, so the count and the footprint share use complete data.
+MS_FEATS = []
+ms_path = f"out/{SLUG}_buildings_ms.geojson"
+if os.path.exists(ms_path):
+    MS_FEATS = json.load(open(ms_path))["features"]
+else:
+    print("warning: no Microsoft building layer, building rows fall back to OSM")
+
 for name, feats in ((f"out/{SLUG}_polygons.geojson", poly_feats),
                     (f"out/{SLUG}_buildings.geojson", build_feats),
                     (f"out/{SLUG}_green.geojson", green_feats)):
@@ -319,8 +330,38 @@ def _levels(p):
     return 0.0
 
 
+# ---------------------------------------------------------------- population
+# Municipality estimate per neighborhood (15_population.py).  It is the
+# denominator of the per-person rows.
+POP = {}
+_pop_path = f"out/{SLUG}_neighborhood_population.csv"
+if os.path.exists(_pop_path):
+    for r in csv.DictReader(open(_pop_path, encoding="utf-8-sig")):
+        v = (r.get("جمعیت (نفر)") or "").strip()
+        if v:
+            POP[r["محله"]] = int(v)
+POP_META = json.load(open("out/population_meta.json")) \
+    if os.path.exists("out/population_meta.json") else {}
+CENSUS_TOTAL = POP_META.get("census_total") or sum(POP.values())
+
+# GIS repository columns (17_gis_repo.py) merged into every row
+GIS = {}
+_gis_path = f"out/{SLUG}_gis_repo_neighborhood.csv"
+if os.path.exists(_gis_path):
+    for r in csv.DictReader(open(_gis_path, encoding="utf-8-sig")):
+        name = r.pop("محله")
+        vals = {}
+        for k, v in r.items():
+            if v not in ("", None):
+                try:
+                    vals[k] = int(v) if float(v) == int(float(v)) else float(v)
+                except ValueError:
+                    vals[k] = v
+        GIS[name] = vals
+
 stats = {n["name"]: {"floors": [], "footprint": 0.0, "floor_area": 0.0,
                      "buildings": 0, "levels_known": 0, "levels_n": 0,
+                     "ms_footprint": 0.0, "ms_buildings": 0,
                      "green": 0.0, "road_len": 0.0, "road_named": 0.0,
                      "pois": 0, "cats": Counter()} for n in NB}
 NB_BY_NAME = {n["name"]: n for n in NB}
@@ -345,6 +386,14 @@ for f in build_feats:
         stats[best]["buildings"] += 1
         if lv:
             stats[best]["levels_n"] += 1
+
+for f in MS_FEATS:
+    gm = proj(shape(f["geometry"]))
+    hits = nb_hits(gm)
+    for n, a in hits:
+        stats[n["name"]]["ms_footprint"] += a
+    if hits:
+        stats[max(hits, key=lambda h: h[1])[0]["name"]]["ms_buildings"] += 1
 
 
 for f in green_feats:
@@ -373,6 +422,9 @@ SETS = {
     "خرید روزانه": {"supermarket", "convenience", "greengrocer", "bakery", "butcher",
                     "marketplace", "department_store", "mall"},
 }
+# buildings and road lines are counted in their own layers, so they are not
+# services here (otherwise the same feature is counted twice)
+POI_SKIP_GROUPS = {"ساختمان و عارضه", "معابر و علائم ترافیکی"}
 for r in pois:
     try:
         lon, lat = float(r["lon"]), float(r["lat"])
@@ -380,6 +432,8 @@ for r in pois:
         continue
     p = to_m(lon, lat)
     poi_xy.append(p)
+    if (r.get("group") or "") in POI_SKIP_GROUPS:
+        continue
     cat = r.get("category_raw") or ""
     for s, cats in SETS.items():
         if cat in cats:
@@ -435,29 +489,57 @@ def access(pts, key, radius):
     return 100.0 * ok / len(pts)
 
 
+def nearest_m(pts, key):
+    """Mean distance in metres from the sample points to the nearest facility."""
+    tree = POI_TREE.get(key)
+    if not pts or tree is None or not len(tree):
+        return None
+    return sum(tree.geometries[tree.nearest(p)].distance(p) for p in pts) / len(pts)
+
+
 ACCESS_KEYS = ["فضای سبز", "سلامت", "آموزش", "حمل‌ونقل عمومی", "خرید روزانه"]
 ACCESS_RADII = [800, 400]   # 800 m is near 100% everywhere, 400 m separates neighborhoods
+# transit stops are dense, so a radius test says little; measure distance and a 200 m share
+TRANSIT_KEY = "حمل‌ونقل عمومی"
+TRANSIT_RADIUS = 200
 FA_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
+_known_levels = [x for n in NB for x in stats[n["name"]]["floors"]]
+DISTRICT_LEVELS = (sum(a * lv for a, lv in _known_levels) / sum(a for a, _ in _known_levels)
+                   if _known_levels else 1.0)
 rows = []
 
 
-def build_row(name, area_km2, s, pts, extra):
+def build_row(name, area_km2, s, pts, extra, ms=True):
     levels = sum(a * lv for a, lv in s["floors"]) / s["levels_known"] if s["levels_known"] else None
+    levels_used = levels or DISTRICT_LEVELS
+    footprint = s["ms_footprint"] if ms else s["footprint"]
     # unknown buildings get the mean of the known ones: the floor area is a rough estimate
-    floor_area = s["footprint"] * (levels or 1.0)
+    floor_area = footprint * levels_used
     ha = area_km2 * 100
+    pop = CENSUS_TOTAL if name == "کل منطقه" else POP.get(name)
+    health = sum(v for c, v in s["cats"].items() if c in SETS["سلامت"])
+    edu = sum(v for c, v in s["cats"].items() if c in SETS["آموزش"])
+    shop = sum(v for c, v in s["cats"].items() if c in SETS["خرید روزانه"])
+
+    def per_1000(n):
+        return round(n / pop * 1000, 1) if pop else ""
+
     row = {
         "محله": name,
         "مساحت (کیلومترمربع)": round(area_km2, 3),
-        "تعداد ساختمان": s["buildings"],
+        "جمعیت (نفر)": pop or "",
+        "تراکم جمعیت (نفر در کیلومترمربع)": round(pop / area_km2) if pop else "",
+        "تعداد ساختمان": s["ms_buildings"] if ms else s["buildings"],
+        "تعداد ساختمان در OSM": s["buildings"],
         "ساختمان با طبقات معلوم": s["levels_n"],
-        "مساحت زیربنا (مترمربع)": round(s["footprint"]),
-        "سهم زیربنا از محله (درصد)": round(s["footprint"] / (area_km2 * 1e6) * 100, 1),
+        "مساحت زیربنا (مترمربع)": round(footprint),
+        "سهم زیربنا از محله (درصد)": round(footprint / (area_km2 * 1e6) * 100, 1),
         "میانگین طبقات": round(levels, 2) if levels else "",
         "مجموع زیربنای طبقات (تخمینی، مترمربع)": round(floor_area),
         "تراکم ساختمانی (مترمربع در هکتار)": round(floor_area / ha) if ha else "",
         "فضای سبز (مترمربع)": round(s["green"]),
         "سهم فضای سبز (درصد)": round(s["green"] / (area_km2 * 1e6) * 100, 1),
+        "فضای سبز سرانه (مترمربع به ازای نفر)": round(s["green"] / pop, 1) if pop else "",
         "طول معابر (کیلومتر)": round(s["road_len"] / 1000, 2),
         "تراکم معابر (کیلومتر در کیلومترمربع)": round(s["road_len"] / 1000 / area_km2, 2)
         if area_km2 else "",
@@ -465,27 +547,36 @@ def build_row(name, area_km2, s, pts, extra):
         "تعداد کاربری (POI)": s["pois"],
         "تراکم کاربری (در کیلومترمربع)": round(s["pois"] / area_km2, 1) if area_km2 else "",
         "تنوع کاربری (تعداد نوع)": len([c for c in s["cats"] if c != "(بی‌نوع)"]),
+        "کاربری سلامت به ازای هزار نفر": per_1000(health),
+        "کاربری آموزش به ازای هزار نفر": per_1000(edu),
+        "خرید روزانه به ازای هزار نفر": per_1000(shop),
     }
     for r in ACCESS_RADII:
         for k in ACCESS_KEYS:
             row[f"دسترسی {str(r).translate(FA_DIGITS)} متری: {k} (درصد)"] = round(access(pts, k, r), 1)
+    row[f"دسترسی {str(TRANSIT_RADIUS).translate(FA_DIGITS)} متری: {TRANSIT_KEY} (درصد)"] = \
+        round(access(pts, TRANSIT_KEY, TRANSIT_RADIUS), 1)
+    nd = nearest_m(pts, TRANSIT_KEY)
+    row["میانگین فاصله تا نزدیک‌ترین ایستگاه حمل‌ونقل عمومی (متر)"] = round(nd) if nd is not None else ""
     row.update(extra)
     return row
 
 
 for n in NB:
     pts = grid_points(n["geom_m"])
-    rows.append(build_row(n["name"], n["area_km2"], stats[n["name"]], pts, {}))
+    rows.append(build_row(n["name"], n["area_km2"], stats[n["name"]], pts,
+                          GIS.get(n["name"], {})))
 
 dist_area = district_m.area / 1e6
 KEYS_SUM = ("footprint", "buildings", "levels_known", "levels_n", "green",
-            "road_len", "road_named", "pois")
+            "road_len", "road_named", "pois", "ms_footprint", "ms_buildings")
 tot = {k: sum(stats[n["name"]][k] for n in NB) for k in KEYS_SUM}
 tot["floors"] = [x for n in NB for x in stats[n["name"]]["floors"]]
 tot["cats"] = Counter()
 for n in NB:
     tot["cats"].update(stats[n["name"]]["cats"])
-rows.append(build_row("کل منطقه", dist_area, tot, grid_points(district_m), {}))
+rows.append(build_row("کل منطقه", dist_area, tot, grid_points(district_m),
+                      GIS.get("کل منطقه", {})))
 
 head = list(rows[0].keys())
 with open(f"out/{SLUG}_neighborhood_indicators.csv", "w", newline="", encoding="utf-8-sig") as f:
@@ -506,14 +597,24 @@ json.dump({"type": "FeatureCollection", "features": feats},
 meta = {
     "polygons": len(poly_feats),
     "buildings": len(build_feats),
+    "building_source": "Microsoft Global ML Building Footprints (CDLA Permissive 2.0)"
+                       if MS_FEATS else "OSM",
+    "buildings_ms": len(MS_FEATS),
     "building_relations": len(REL_FEATS),
     "green_polygons": len(green_feats),
     "road_ways": len(roads),
     "neighborhoods": len(NB),
     "grid_step_m": STEP,
     "access_radius_m": ACCESS_RADII,
+    "transit_radius_m": TRANSIT_RADIUS,
+    "transit_measures": [f"share within {TRANSIT_RADIUS} m", "mean distance to nearest stop (m)"],
+    "population_source": POP_META.get("source", "") if POP else "",
+    "population_matched": len(POP),
+    "population_unknown": POP_META.get("unmatched", []),
     "levels_known_buildings": sum(1 for f in build_feats if _levels(f["properties"])),
-    "note": "پلی‌گون‌ها، ساختمان‌ها و فضای سبز از PBF استخراج شدند؛ خروجی خام قبلی فقط نقطه مرکز داشت. ساختمان‌های چندضلعی از نوع relation هم از عضوهای راه ساخته شدند.",
+    "gis_repo_columns": len(GIS.get(next(iter(GIS), ""), {})) if GIS else 0,
+    "gis_repo_source": "https://github.com/aminkalan/GIS (17_gis_repo.py)",
+    "note": "ستون‌های «مخزن GIS» از ۷۹ فایل shapefile و جدول‌های آماری مخزن aminkalan/GIS گرفته شدند و به همین جدول افزوده شدند. پلی‌گون‌ها، ساختمان‌ها و فضای سبز از PBF استخراج شدند؛ خروجی خام قبلی فقط نقطه مرکز داشت. ساختمان‌های چندضلعی از نوع relation هم از عضوهای راه ساخته شدند. پوشش ساختمان OSM در این محله‌ها کم است (۱۵۷۳ ساختمان)، پس تعداد و مساحت زیربنا از لایه Microsoft گرفته شد و تعداد OSM در ستون جدا آمده است. معابر و ساختمان‌ها از شمارش کاربری (POI) جدا شدند و دوبار شمرده نمی‌شوند. جمعیت هر محله برآورد شهرداری تهران (data.tehran.ir، نزدیک سرشماری ۱۳۹۵) است؛ ۱۶ محله ردیف دارند و برای آذربایجان و خرمشهر جمعیت خالی است، پس سرانه آن دو محاسبه نشده.",
 }
 json.dump(meta, open("out/indicators_meta.json", "w"), ensure_ascii=False, indent=1)
 print(json.dumps(meta, ensure_ascii=False, indent=1))

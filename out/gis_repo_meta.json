@@ -1,0 +1,15 @@
+{
+ "source": "https://github.com/aminkalan/GIS",
+ "shapefiles": 114,
+ "duplicate_rows_removed": true,
+ "layers_used": 19,
+ "layers_with_feature": 27,
+ "layers_without_feature_in_district": 87,
+ "features_extracted": 918,
+ "census_zone_population_inside": 233849,
+ "census_zone_population_sum": 268242,
+ "zoning_area_ha": 1201.3,
+ "neighborhood_columns": 45,
+ "region_stats_rows": 78,
+ "note": "همه ۷۹ فایل shapefile مخزن بررسی شد. فقط لایه‌هایی که در منطقه ۱۱ عارضه دارند استخراج شدند؛ بقیه در جدول پوشش با صفر آمده‌اند. جمعیت نواحی سرشماری با نسبت مساحت هم‌پوشانی به محله‌ها نسبت داده شد. مساحت و طول با تصویر محلی متریک محاسبه شده است."
+}

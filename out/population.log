@@ -1,0 +1,22 @@
+matched: 16 of 18 neighborhoods; total 291528
+{
+ "source": "داده‌نما، مرکز آمار و رصد شهری، سازمان فناوری اطلاعات و ارتباطات شهرداری تهران (data.tehran.ir)",
+ "url": "https://d-learn.ir/wp-content/uploads/2024/01/tehran-mahalat-population.xlsx",
+ "table": "جمعیت محله‌های شهر تهران",
+ "year": "نزدیک سرشماری ۱۳۹۵ (سال در جدول منبع مشخص نشده)",
+ "neighborhoods_in_source": 17,
+ "neighborhoods_matched": 16,
+ "population_matched": 291528,
+ "census_total": 307940,
+ "unmatched": [
+  "خرمشهر",
+  "آذربایجان"
+ ],
+ "source_rows_without_polygon": [
+  {
+   "name": "سلامت",
+   "population": 15941
+  }
+ ],
+ "note": "جمعیت کل منطقه در جدول منبع ۳۰۷٬۴۶۹ نفر است و با سرشماری ۱۳۹۵ (۳۰۷٬۹۴۰ نفر) هم‌خوان است. دو محله OSM (آذربایجان و خرمشهر) در جدول منبع ردیف جدا ندارند و جمعیت آن‌ها خالی است. ردیف «سلامت» در منبع، چندضلعی جدا در OSM ندارد."
+}

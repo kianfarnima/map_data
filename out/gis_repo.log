@@ -1,0 +1,97 @@
+Possible issue encountered when converting Shape #105 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+Possible issue encountered when converting Shape #327 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+Possible issue encountered when converting Shape #423 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+Possible issue encountered when converting Shape #29 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+Possible issue encountered when converting Shape #51 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+Possible issue encountered when converting Shape #38 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+Possible issue encountered when converting Shape #2 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+Possible issue encountered when converting Shape #68 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+Possible issue encountered when converting Shape #105 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+Possible issue encountered when converting Shape #327 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+Possible issue encountered when converting Shape #423 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+Possible issue encountered when converting Shape #519 to GeoJSON: Shapefile format requires that polygons contain at least one exterior ring, but the Shape was entirely made up of interior holes (defined by counter-clockwise orientation in the shapefile format). The rings were still included but were encoded as GeoJSON exterior rings instead of holes.
+neighborhoods: 18
+Tehran_park/Tehran_park.shp | in district=4 | area_ha=41.8 | len_km=0.0
+vegetation/woods-shape.shp | in district=14 | area_ha=15.2 | len_km=0.0
+water/lake-shape.shp | in district=3 | area_ha=3.0 | len_km=0.0
+history shrin/place-of-worship-shape.shp | in district=1 | area_ha=0.0 | len_km=0.0
+police militari/military-area-shape.shp | in district=2 | area_ha=120.1 | len_km=0.0
+منطقه 12/Farsude.shp | in district=35 | area_ha=3.9 | len_km=0.0
+elmi/administrativ-area-shape.shp | in district=1 | area_ha=4.9 | len_km=0.0
+sport/stadium-shape.shp | in district=1 | area_ha=0.2 | len_km=0.0
+hotel camp muzeh/pool-shape.shp | in district=1 | area_ha=0.4 | len_km=0.0
+GIS - معابر تهران/major_roads.shp | in district=355 | area_ha=0.0 | len_km=79.4
+squar stree brigh/street-line.shp | in district=332 | area_ha=0.0 | len_km=73.6
+squar stree brigh/square-line.shp | in district=10 | area_ha=0.0 | len_km=1.1
+squar stree brigh/bridge-line-line.shp | in district=14 | area_ha=0.0 | len_km=3.2
+road 1/highway-line.shp | in district=9 | area_ha=0.0 | len_km=0.9
+road 1/single-railway-line.shp | in district=1 | area_ha=0.0 | len_km=0.1
+منطقه 12/Metro_line.shp | in district=6 | area_ha=0.0 | len_km=17.7
+منطقه 12/Metro_Station.shp | in district=2 | area_ha=0.0 | len_km=0.0
+منطقه 12/Road.shp | in district=91 | area_ha=0.0 | len_km=9.7
+منطقه 12/Land_use.shp | in district=36 | area_ha=4.9 | len_km=0.0
+population zones inside district: 233849
+zoning area inside district (ha): 1201
+{
+ "source": "https://github.com/aminkalan/GIS",
+ "shapefiles": 114,
+ "duplicate_rows_removed": true,
+ "layers_used": 19,
+ "layers_with_feature": 27,
+ "layers_without_feature_in_district": 87,
+ "features_extracted": 918,
+ "census_zone_population_inside": 233849,
+ "census_zone_population_sum": 268242,
+ "zoning_area_ha": 1201.3,
+ "neighborhood_columns": 45,
+ "region_stats_rows": 78,
+ "note": "همه ۷۹ فایل shapefile مخزن بررسی شد. فقط لایه‌هایی که در منطقه ۱۱ عارضه دارند استخراج شدند؛ بقیه در جدول پوشش با صفر آمده‌اند. جمعیت نواحی سرشماری با نسبت مساحت هم‌پوشانی به محله‌ها نسبت داده شد. مساحت و طول با تصویر محلی متریک محاسبه شده است."
+}
+columns: 45
+{
+ "تعداد پارک (مخزن GIS)": 4.0,
+ "مساحت پارک (مترمربع)": 418015.0,
+ "مساحت درختزار (مترمربع)": 151954.0,
+ "مساحت پهنه آبی (مترمربع)": 29791.0,
+ "تعداد محل عبادت": 1.0,
+ "مساحت محل عبادت (مترمربع)": 421.0,
+ "مساحت اراضی نظامی (مترمربع)": 1200878.0,
+ "مساحت بافت فرسوده (مترمربع)": 38628.0,
+ "مساحت اراضی اداری (مترمربع)": 49112.0,
+ "تعداد استادیوم": 1.0,
+ "مساحت استادیوم (مترمربع)": 1681.0,
+ "تعداد استخر": 1.0,
+ "مساحت استخر (مترمربع)": 3953.0,
+ "طول معابر اصلی مخزن (کیلومتر)": 79.38,
+ "طول خیابان‌های مخزن (کیلومتر)": 73.61,
+ "تعداد میدان و تقاطع": 10.0,
+ "طول میدان و تقاطع (کیلومتر)": 1.13,
+ "تعداد پل": 14.0,
+ "طول پل (کیلومتر)": 3.22,
+ "طول بزرگراه مخزن (کیلومتر)": 0.9,
+ "طول راه‌آهن (کیلومتر)": 0.12,
+ "طول خط مترو مخزن (کیلومتر)": 17.7,
+ "تعداد ایستگاه مترو مخزن": 2.0,
+ "طول معابر لایه منطقه ۱۲ (کیلومتر)": 9.74,
+ "تعداد قطعه کاربری منطقه ۱۲": 36.0,
+ "مساحت قطعه کاربری منطقه ۱۲ (مترمربع)": 48539.0,
+ "جمعیت نواحی سرشماری (نفر)": 233847.0,
+ "خانوار نواحی سرشماری": 61047.0,
+ "جمعیت مرد (نواحی سرشماری)": 121216.0,
+ "جمعیت زن (نواحی سرشماری)": 112633.0,
+ "جمعیت باسواد (نواحی سرشماری)": 194079.0,
+ "جمعیت شاغل (نواحی سرشماری)": 68252.0,
+ "جمعیت بیکار (نواحی سرشماری)": 4545.0,
+ "واحد مسکونی (نواحی سرشماری)": 55432.0,
+ "جمعیت زیر ۵ سال (نواحی سرشماری)": 19008.0,
+ "جمعیت بالای ۶ سال (نواحی سرشماری)": 214840.0,
+ "بعد خانوار نواحی سرشماری (نفر)": 3.83,
+ "نرخ باسوادی نواحی سرشماری (درصد)": 90.3,
+ "نرخ اشتغال نواحی سرشماری (درصد)": 93.8,
+ "مساحت پهنه‌بندی (مترمربع)": 12013315.0,
+ "مساحت پهنه مسکونی (مترمربع)": 5986658.0,
+ "مساحت پهنه تجاری و خدمات (مترمربع)": 3145933.0,
+ "مساحت پهنه مختلط (مترمربع)": 680907.0,
+ "مساحت سایر پهنه‌ها (مترمربع)": 2199816.0,
+ "تعداد پهنه (قطعه)": 162.0
+}

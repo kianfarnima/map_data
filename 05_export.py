@@ -2,6 +2,7 @@
 import csv
 import json
 import html
+import os
 from collections import Counter, defaultdict
 from datetime import date
 from openpyxl import Workbook
@@ -16,6 +17,52 @@ rows = list(csv.DictReader(open(f"out/{SLUG}_pois.csv", encoding="utf-8-sig")))
 streets = list(csv.DictReader(open(f"out/{SLUG}_streets.csv", encoding="utf-8-sig")))
 stats = json.load(open("out/stats.json"))
 BBOXINFO = json.load(open("data/bbox.json"))
+
+# neighborhood indicators (13_indicators.py): used by the map, the workbook and
+# the report
+ind_path = f"out/{SLUG}_neighborhood_indicators.csv"
+INDLIST = list(csv.DictReader(open(ind_path, encoding="utf-8-sig"))) \
+    if os.path.exists(ind_path) else []
+
+
+def _num(v):
+    try:
+        return float(str(v).replace(",", ""))
+    except (TypeError, ValueError):
+        return None
+
+
+IND = {}
+for r in INDLIST:
+    if r.get("محله") == "کل منطقه":
+        continue
+    IND[r["محله"]] = {k: _num(v) for k, v in r.items()
+                       if k != "محله" and _num(v) is not None}
+INDCOLS = [k for k in (INDLIST[0].keys() if INDLIST else [])
+           if k != "محله" and any(k in v for v in IND.values())]
+
+# transit lines and their stops in order (16_transit.py)
+transit_path = f"out/{SLUG}_transit_stops.csv"
+TRANSIT_STOPS = list(csv.DictReader(open(transit_path, encoding="utf-8-sig"))) \
+    if os.path.exists(transit_path) else []
+transit_geo_path = f"out/{SLUG}_transit_lines.geojson"
+TRANSIT_GEO = json.load(open(transit_geo_path)) if os.path.exists(transit_geo_path) \
+    else {"type": "FeatureCollection", "features": []}
+POPMETA = json.load(open("out/population_meta.json")) \
+    if os.path.exists("out/population_meta.json") else {}
+
+# GIS repository extraction (17_gis_repo.py)
+GIS_IND = list(csv.DictReader(open(f"out/{SLUG}_gis_repo_neighborhood.csv",
+                                   encoding="utf-8-sig"))) \
+    if os.path.exists(f"out/{SLUG}_gis_repo_neighborhood.csv") else []
+GIS_LAYERS = list(csv.DictReader(open(f"out/{SLUG}_gis_repo_layers.csv",
+                                      encoding="utf-8-sig"))) \
+    if os.path.exists(f"out/{SLUG}_gis_repo_layers.csv") else []
+GIS_STATS = list(csv.DictReader(open(f"out/{SLUG}_gis_repo_region_stats.csv",
+                                     encoding="utf-8-sig"))) \
+    if os.path.exists(f"out/{SLUG}_gis_repo_region_stats.csv") else []
+GIS_META = json.load(open("out/gis_repo_meta.json")) \
+    if os.path.exists("out/gis_repo_meta.json") else {}
 
 HDR = {
     "name": "نام", "name_en": "نام لاتین", "neighborhood": "محله",
@@ -186,10 +233,8 @@ with open(f"out/{SLUG}_neighborhoods_summary.csv", "w", newline="", encoding="ut
         w.writerow([name, nb["n"]] + [by_nb[name][g] for g in groups])
 
 # ---- neighborhood indicator sheet (built by 13_indicators.py)
-import os
-ind_path = f"out/{SLUG}_neighborhood_indicators.csv"
-if os.path.exists(ind_path):
-    ind = list(csv.DictReader(open(ind_path, encoding="utf-8-sig")))
+if INDLIST:
+    ind = INDLIST
     if ind:
         ws = wb.create_sheet("شاخص محله")
         ws.sheet_view.rightToLeft = True
@@ -208,6 +253,68 @@ if os.path.exists(ind_path):
         ws.column_dimensions["A"].width = 30
         for j in range(2, len(ind[0]) + 1):
             ws.column_dimensions[get_column_letter(j)].width = 15
+
+# ---- GIS repository tables (17_gis_repo.py)
+if GIS_IND:
+    cols = list(GIS_IND[0].keys())
+    ws = wb.create_sheet("داده‌های مخزن GIS")
+    ws.sheet_view.rightToLeft = True
+    ws.freeze_panes = "B2"
+    head_row(ws, 1, cols)
+    for i, rec in enumerate(GIS_IND, 2):
+        for j, c in enumerate(cols, 1):
+            v = rec.get(c, "")
+            if c != "محله" and v not in ("", None):
+                try:
+                    v = float(v)
+                    if v == int(v):
+                        v = int(v)
+                except ValueError:
+                    pass
+            ws.cell(row=i, column=j, value=v)
+    ws.column_dimensions["A"].width = 30
+    for j in range(2, len(cols) + 1):
+        ws.column_dimensions[get_column_letter(j)].width = 18
+if GIS_STATS:
+    cols = list(GIS_STATS[0].keys())
+    ws = wb.create_sheet("آمار منطقه‌ای GIS")
+    ws.sheet_view.rightToLeft = True
+    ws.freeze_panes = "A2"
+    head_row(ws, 1, cols)
+    for i, rec in enumerate(GIS_STATS, 2):
+        for j, c in enumerate(cols, 1):
+            v = rec.get(c, "")
+            if c == "مقدار" and v not in ("", None):
+                try:
+                    v = float(v)
+                    if v == int(v):
+                        v = int(v)
+                except ValueError:
+                    pass
+            ws.cell(row=i, column=j, value=v)
+    for j, wdt in enumerate([64, 14, 14, 10, 52, 46], 1):
+        ws.column_dimensions[get_column_letter(j)].width = wdt
+    ws.auto_filter.ref = f"A1:{get_column_letter(len(cols))}{len(GIS_STATS) + 1}"
+
+# ---- transit lines with stops in order (16_transit.py)
+if TRANSIT_STOPS:
+    tcols = list(TRANSIT_STOPS[0].keys())
+    ws = wb.create_sheet("خطوط حمل‌ونقل")
+    ws.sheet_view.rightToLeft = True
+    ws.freeze_panes = "A2"
+    head_row(ws, 1, tcols)
+    for i, rec in enumerate(TRANSIT_STOPS, 2):
+        for j, c in enumerate(tcols, 1):
+            v = rec.get(c, "")
+            if c in ("عرض جغرافیایی", "طول جغرافیایی", "ترتیب ایستگاه"):
+                v = float(v)
+                if v == int(v):
+                    v = int(v)
+            ws.cell(row=i, column=j, value=v)
+    ws.column_dimensions["A"].width = 34
+    ws.column_dimensions["H"].width = 10
+    ws.column_dimensions["I"].width = 24
+    ws.auto_filter.ref = f"A1:{get_column_letter(len(tcols))}{len(TRANSIT_STOPS) + 1}"
 
 # ---- data sheets
 by_group = defaultdict(list)
@@ -255,26 +362,80 @@ body{margin:0;font-family:Tahoma,sans-serif;background:#f5f6f8}
 .pop b{font-size:13px}
 .nb{fill:#1f4e78;fill-opacity:.05;stroke:#1f4e78;stroke-width:1.2;stroke-dasharray:4 3}
 .nbl{font-size:11px;color:#1f4e78;font-weight:bold;text-shadow:0 0 3px #fff}
+#legend{position:fixed;left:14px;bottom:14px;background:#fff;border:1px solid #ccc;border-radius:4px;
+  padding:8px 10px;font-size:11px;z-index:999;display:none;line-height:1.7;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+#legend .sw{display:inline-block;width:22px;height:11px;margin-left:5px;vertical-align:middle;border:1px solid #999}
 </style></head><body>
 <div id="head"><b>داده‌های __TITLE__</b> &nbsp;|&nbsp; __N__ رکورد &nbsp;|&nbsp; __NB__ محله &nbsp;|&nbsp; منبع: OpenStreetMap</div>
-<div id="bar"></div><div id="map"></div>
+<div id="bar"></div><div id="map"></div><div id="legend"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
-var DATA=__DATA__, COL=__COL__, BD=__BD__, AREAS=__AREAS__;
+var DATA=__DATA__, COL=__COL__, BD=__BD__, AREAS=__AREAS__, IND=__IND__, INDCOLS=__INDCOLS__, TRANSIT=__TRANSIT__;
 var map=L.map('map').setView([35.6857,51.4023],14);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(map);
 var bd=L.geoJSON(BD,{style:{color:'#c0392b',weight:3,fill:false,dashArray:'6 4'}}).addTo(map);
-L.geoJSON(AREAS,{style:{className:'nb',color:'#1f4e78',weight:1.2,dashArray:'4 3',fillOpacity:.05},
+var POPKEYS=['جمعیت (نفر)','تراکم جمعیت (نفر در کیلومترمربع)','تعداد ساختمان','سهم زیربنا از محله (درصد)','میانگین طبقات','سهم فضای سبز (درصد)','فضای سبز سرانه (مترمربع به ازای نفر)','طول معابر (کیلومتر)','تعداد کاربری (POI)','دسترسی ۴۰۰ متری: سلامت (درصد)','دسترسی ۴۰۰ متری: فضای سبز (درصد)'];
+var PAL=['#fee5d9','#fcbba1','#fc9272','#fb6a4a','#cb181d'];
+var curCol='', BREAKS=[];
+function fmt(v){return Math.round(v*10)/10;}
+function nbPopup(name){
+  var d=IND[name]||{}, h='<b>'+name+'</b>';
+  POPKEYS.forEach(function(k){ if(d[k]!==undefined) h+='<br>'+k+': '+d[k]; });
+  return '<div class="pop">'+h+'</div>';
+}
+function nbStyle(f){
+  var base={className:'nb',color:'#1f4e78',weight:1.2,dashArray:'4 3',fillOpacity:.05};
+  if(!curCol) return base;
+  var d=IND[f.properties.name]||{}, v=d[curCol];
+  if(v===undefined) return {className:'nb',color:'#999',weight:.8,fillColor:'#e0e0e0',fillOpacity:.5};
+  var i=0; while(i<BREAKS.length && v>BREAKS[i]) i++;
+  return {className:'nb',color:'#666',weight:.8,fillColor:PAL[i],fillOpacity:.75};
+}
+var areaLayer=L.geoJSON(AREAS,{style:nbStyle,
   onEachFeature:function(f,l){if(f.properties.name){l.bindTooltip(f.properties.name,{permanent:false,direction:'center'});
-  l.bindPopup('<b>'+f.properties.name+'</b><br>سطح: '+f.properties.level+'<br>مساحت داخل منطقه: '+f.properties.district_km2+' کیلومترمربع')}} }).addTo(map);
+  l.bindPopup(nbPopup(f.properties.name));}} }).addTo(map);
 map.fitBounds(bd.getBounds());
+var tLayer=L.geoJSON(TRANSIT,{style:function(f){var m=f.properties['حالت'];
+  return {color:m==='مترو'?'#6a1b9a':(m==='اتوبوس'?'#00838f':'#ef6c00'),weight:m==='مترو'?4:2.5,opacity:.85};},
+  onEachFeature:function(f,l){var p=f.properties;
+  l.bindPopup('<div class="pop"><b>'+p['خط']+'</b><br>'+p['حالت']+' — کد '+p['کد']+'<br>'+p['از']+' به '+p['به']+
+    '<br><div style="max-height:170px;overflow:auto">'+String(p.stops||'').split('، ').join('<br>')+'</div></div>');}});
+map.addLayer(tLayer);
 var cluster=L.markerClusterGroup({chunkedLoading:true,maxClusterRadius:48});
 map.addLayer(cluster);
 var markers={}, active={}, activeNb={};
 var bar=document.getElementById('bar');
 function addLabel(parent,txt,cls){var s=document.createElement('span');s.className=cls||'sec';s.textContent=txt;parent.appendChild(s);}
-addLabel(bar,'گروه:','sec');
+addLabel(bar,'رنگ محله بر اساس:','sec');
+var selCol=document.createElement('select');
+selCol.style.cssText='font-size:12px;max-width:220px';
+selCol.innerHTML='<option value="">بدون رنگ</option>'+INDCOLS.map(function(k){
+  return '<option value="'+k+'">'+k+'</option>';}).join('');
+selCol.onchange=function(){
+  curCol=selCol.value; BREAKS=[];
+  if(curCol){var v=[]; Object.keys(IND).forEach(function(n){if(IND[n][curCol]!==undefined)v.push(IND[n][curCol]);});
+    v.sort(function(a,b){return a-b;});
+    for(var i=1;i<=4;i++)BREAKS.push(v[Math.min(v.length-1,Math.floor(v.length*i/5))]);}
+  areaLayer.setStyle(nbStyle); legend();
+};
+bar.appendChild(selCol);
+var legendBox=document.getElementById('legend');
+function legend(){
+  if(!curCol){legendBox.style.display='none';legendBox.innerHTML='';return;}
+  var v=[]; Object.keys(IND).forEach(function(n){if(IND[n][curCol]!==undefined)v.push(IND[n][curCol]);});
+  v.sort(function(a,b){return a-b;});
+  var h='<b>'+curCol+'</b><br>', lo=v[0];
+  BREAKS.forEach(function(b,i){h+='<span class="sw" style="background:'+PAL[i]+'"></span>'+fmt(lo)+' – '+fmt(b)+'<br>'; lo=b;});
+  h+='<span class="sw" style="background:'+PAL[4]+'"></span>'+fmt(lo)+' – '+fmt(v[v.length-1])+'<br>';
+  h+='<span class="sw" style="background:#e0e0e0"></span>بدون داده';
+  legendBox.innerHTML=h; legendBox.style.display='block';
+}
+var tl=document.createElement('label');
+tl.innerHTML=' | <input type="checkbox" checked><span class="dot" style="background:#6a1b9a"></span>خطوط حمل‌ونقل';
+tl.querySelector('input').onchange=function(e){e.target.checked?map.addLayer(tLayer):map.removeLayer(tLayer);};
+bar.appendChild(tl);
+addLabel(bar,' | گروه:','sec');
 Object.keys(COL).forEach(function(g){
   active[g]=true;
   var l=document.createElement('label');
@@ -313,6 +474,9 @@ map_html = (map_html.replace("__DATA__", json.dumps(pts, ensure_ascii=False))
             .replace("__COL__", json.dumps(cmap, ensure_ascii=False))
             .replace("__BD__", json.dumps(boundary, ensure_ascii=False))
             .replace("__AREAS__", json.dumps(areas, ensure_ascii=False))
+            .replace("__IND__", json.dumps(IND, ensure_ascii=False))
+            .replace("__INDCOLS__", json.dumps(INDCOLS, ensure_ascii=False))
+            .replace("__TRANSIT__", json.dumps(TRANSIT_GEO, ensure_ascii=False))
             .replace("__TITLE__", html.escape(TITLE))
             .replace("__N__", format(len(pts), ","))
             .replace("__NB__", str(len([n for n in stats["neighborhoods"]
@@ -362,6 +526,54 @@ brows = "".join(
 mk = stats["match_kinds"]
 match_txt = "، ".join(f"{k}: {v:,}" for k, v in mk.items())
 
+
+pop_rows = "".join(
+    f"<tr><td>{html.escape(r['محله'])}</td><td>{r.get('جمعیت (نفر)') or '—'}</td>"
+    f"<td>{r.get('تراکم جمعیت (نفر در کیلومترمربع)') or '—'}</td>"
+    f"<td>{r.get('فضای سبز سرانه (مترمربع به ازای نفر)') or '—'}</td>"
+    f"<td>{r.get('کاربری سلامت به ازای هزار نفر') or '—'}</td></tr>"
+    for r in INDLIST if r.get("محله") != "کل منطقه")
+_tby = {r["شناسه OSM"]: r["حالت"] for r in TRANSIT_STOPS}
+_tmode = "، ".join(f"{k}: {v}" for k, v in Counter(_tby.values()).items())
+
+try:
+    _pop_sum = sum(int(r["جمعیت (نفر)"]) for r in INDLIST
+                   if r.get("محله") != "کل منطقه" and r.get("جمعیت (نفر)"))
+except ValueError:
+    _pop_sum = 0
+_census = POPMETA.get("census_total", "")
+
+gis_used = [r for r in GIS_LAYERS if r["وضعیت"] == "استفاده شد"]
+gis_feat = [r for r in GIS_LAYERS if int(float(r["تعداد در منطقه"] or 0)) > 0]
+gis_zero = [r for r in GIS_LAYERS if r["وضعیت"] == "بدون عارضه در منطقه"]
+gis_dup = [r for r in GIS_LAYERS if "تکرار" in r["وضعیت"]]
+gis_other = [r for r in gis_feat if r["وضعیت"] != "استفاده شد"]
+
+gis_layer_rows = "".join(
+    f"<tr><td>{html.escape(r['لایه'])}</td><td>{html.escape(r['فایل'])}</td>"
+    f"<td>{int(float(r['تعداد در منطقه'])):,}</td>"
+    f"<td>{round(float(r['مساحت (مترمربع)']) / 1e4, 1):,}</td>"
+    f"<td>{r['طول (کیلومتر)']}</td><td>{r['محله‌های دارای داده']}</td></tr>"
+    for r in gis_used)
+
+gis_nb_rows = "".join(
+    f"<tr><td>{html.escape(r['محله'])}</td>"
+    f"<td>{int(float(r['جمعیت نواحی سرشماری (نفر)'])):,}</td>"
+    f"<td>{int(float(r['خانوار نواحی سرشماری'])):,}</td>"
+    f"<td>{int(float(r['مساحت پارک (مترمربع)'])):,}</td>"
+    f"<td>{int(float(r['مساحت پهنه مسکونی (مترمربع)'])):,}</td>"
+    f"<td>{int(float(r['مساحت بافت فرسوده (مترمربع)'])):,}</td>"
+    f"<td>{r['طول معابر اصلی مخزن (کیلومتر)']}</td>"
+    f"<td>{int(float(r['تعداد ایستگاه مترو مخزن']))}</td></tr>"
+    for r in GIS_IND if r["محله"] != "کل منطقه")
+
+gis_stat_rows = "".join(
+    f"<tr><td>{html.escape(r['شاخص'])}</td><td>{r['مقدار']}</td>"
+    f"<td>{html.escape(r['واحد'])}</td><td>{html.escape(r['سال'])}</td>"
+    f"<td>{html.escape(r['منبع'])}</td></tr>"
+    for r in GIS_STATS)
+_gis_nb = next((r for r in GIS_IND if r["محله"] == "کل منطقه"), {})
+_gis_census = int(float(_gis_nb.get("جمعیت نواحی سرشماری (نفر)", 0) or 0))
 
 report = f"""<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
 <title>گزارش داده‌های {html.escape(TITLE)}</title>
@@ -429,16 +641,59 @@ tr:nth-child(even){{background:#f7f9fc}}
 <tr><td>دارای ساعت کاری</td><td>{stats['with_hours']:,}</td></tr>
 <tr><td>دارای آدرس</td><td>{stats['with_addr']:,}</td></tr>
 </table>
-<h2>۸. محدودیت‌ها</h2>
+<h2>۸. جمعیت و حمل‌ونقل عمومی</h2>
+<p>جمعیت هر محله برآورد شهرداری تهران (data.tehran.ir) است و سال آن «نزدیک ۱۳۹۵» است.
+جمع {len([r for r in INDLIST if r.get("محله") != "کل منطقه" and r.get("جمعیت (نفر)")])} محله
+{_pop_sum:,} نفر است و با جمعیت سرشماری منطقه ({_census:,} نفر) هم‌خوان است.
+دو محله آذربایجان و خرمشهر در جدول منبع ردیف جدا ندارند، پس سرانه آن دو خالی است.</p>
+<table><tr><th>محله</th><th>جمعیت</th><th>تراکم (نفر در کیلومترمربع)</th>
+<th>فضای سبز سرانه (مترمربع به ازای نفر)</th><th>سلامت به ازای ۱۰۰۰ نفر</th></tr>{pop_rows}</table>
+<p>خطوط حمل‌ونقل عمومی از رابطه‌های مسیر OSM خوانده شدند: {len(_tby)} خط ({html.escape(_tmode)})
+و {len(TRANSIT_STOPS)} ایستگاه. ترتیب ایستگاه‌ها همان ترتیب عضوهای رابطه در OSM است.
+هر خط دو جهت جدا دارد. نقشه تعاملی این خطوط را با رنگ بنفش (مترو) و سبزآبی (اتوبوس) نشان می‌دهد
+و با انتخاب یک شاخص، هر محله را روی همان نقشه رنگ می‌کند.</p>
+<h2>۹. داده‌های مخزن GIS (aminkalan/GIS)</h2>
+<p>مخزن <a href="https://github.com/aminkalan/GIS">aminkalan/GIS</a> در تاریخ تهیه بررسی شد:
+{len(GIS_LAYERS)} فایل shapefile و چند جدول آماری. {len(gis_feat)} لایه در منطقه ۱۱ عارضه
+دارد؛ {len(gis_used)} لایه به جدول شاخص محله اضافه شد و {len(gis_other)} لایه تکراری، مرزی یا
+بافر معابر بود. {len(gis_zero)} لایه هیچ عارضه‌ای در این منطقه ندارد. لایه‌ها بیشتر شهر تهران را می‌پوشانند،
+ولی پوشش آن‌ها در جنوب شهر کم است. همه لایه‌ها یک‌به‌یک خوانده و روی مرز محله‌ها بریده شدند.
+هر عارضه یک بار شمرده شد و مساحت و طول بین محله‌ها به نسبت هم‌پوشانی تقسیم شد.</p>
+<table><tr><th>لایه</th><th>فایل</th><th>عارضه در منطقه</th><th>مساحت (هکتار)</th>
+<th>طول (کیلومتر)</th><th>محله دارای داده</th></tr>{gis_layer_rows}</table>
+<p>جدول شاخص هر محله {len(GIS_IND[0]) - 1 if GIS_IND else 0} ستون تازه گرفت: جمعیت و خانوار
+نواحی سرشماری ۱۳۹۵، سواد و اشتغال، پهنه‌بندی کاربری زمین، مساحت پهنه مسکونی و تجاری، پارک،
+درختزار، پهنه آبی، اراضی نظامی، بافت فرسوده، معابر اصلی، پل، بزرگراه، خط و ایستگاه مترو.</p>
+<table><tr><th>محله</th><th>جمعیت نواحی سرشماری</th><th>خانوار</th><th>پارک (m²)</th>
+<th>پهنه مسکونی (m²)</th><th>بافت فرسوده (m²)</th><th>معابر اصلی (km)</th>
+<th>ایستگاه مترو</th></tr>{gis_nb_rows}</table>
+<p>جمع جمعیت نواحی سرشماری داخل منطقه {_gis_census:,} نفر است. این عدد کمتر از سرشماری
+۱۳۹۵ منطقه ({_census:,} نفر) است، چون لایه نواحی سرشماری مخزن همه نواحی منطقه را ندارد.
+پس این ستون فقط برای مقایسه نسبی محله‌هاست و جای جمعیت جدول اصلی را نمی‌گیرد.
+نرخ باسوادی {_gis_nb.get('نرخ باسوادی نواحی سرشماری (درصد)', '')} درصد و نرخ اشتغال
+{_gis_nb.get('نرخ اشتغال نواحی سرشماری (درصد)', '')} درصد است.</p>
+<h2>۹-ب. آمار منطقه‌ای مخزن GIS</h2>
+<p>این جدول از فایل‌های آماری مخزن برای منطقه ۱۱ است: پارکینگ، میادین و بازارها، مجموعه‌های
+ورزشی، ضایعات، ایمنی معابر، دسترسی معلولان، حمل‌ونقل و ترافیک، برآورد جمعیت و قیمت مسکن.</p>
+<table><tr><th>شاخص</th><th>مقدار</th><th>واحد</th><th>سال</th><th>منبع</th></tr>{gis_stat_rows}</table>
+<div class="note">
+<p><b>محدودیت داده مخزن:</b> بسیاری از لایه‌های مخزن (مراکز درمانی، آموزشی، کتابخانه، پارکینگ،
+هتل، موزه، ایستگاه اتوبوس و مترو، بناهای تاریخی) در این منطقه صفر عارضه دارند، چون داده آن‌ها
+کامل و شهر-wide نیست. برای همین در جدول پوشش با صفر آمده‌اند و در شاخص محله ستون نساخته‌اند.
+ستون‌های ساخته‌شده فقط از لایه‌هایی است که در منطقه عارضه دارند.</p>
+</div>
+<h2>۱۰. محدودیت‌ها</h2>
 <div class="note">
 <p><b>این داده از گوگل مپ نیست.</b> استخراج انبوه از Google Maps با شرایط استفاده گوگل مغایر است.
 Google Places API هم کلید پرداختی و متن شرایط دارد و اطلاعات محله‌ها را به این شکل نمی‌دهد.
-داده بالا از OpenStreetMap است که آزاد و قابل استفاده و قابل به‌روزرسانی است.</p>
+داده بالا از OpenStreetMap است که آزاد و قابل استفاده و قابل به‌روزرسانی است.
+خط ساختمان از لایه Microsoft Global ML Building Footprints (CDLA Permissive 2.0) می‌آید،
+چون پوشش ساختمان OpenStreetMap در این منطقه کم است.</p>
 <p>پوشش OpenStreetMap در تهران کامل نیست. برای نمونه فقط {stats['with_phone']:,} رکورد از
 {stats['total']:,} رکورد شماره تلفن دارد. برای داده کامل تجاری می‌توانید Google Places API را
 با کلید خودتان استفاده کنید.</p>
 </div>
-<h2>۹. فایل‌های خروجی</h2>
+<h2>۱۱. فایل‌های خروجی</h2>
 <table>
 <tr><th>فایل</th><th>محتوا</th></tr>
 <tr><td>{SLUG}_pois.xlsx</td><td>کاربرگ اکسل با شیت جداگانه برای هر گروه، محله و ماتریس محله/گروه</td></tr>
@@ -449,8 +704,17 @@ Google Places API هم کلید پرداختی و متن شرایط دارد و 
 <tr><td>{SLUG}_neighborhoods_in_district.geojson</td><td>بخش داخل منطقه از مرز محله‌ها</td></tr>
 <tr><td>{SLUG}_neighborhood_areas.csv</td><td>مساحت و کیفیت مرز هر محله</td></tr>
 <tr><td>{SLUG}_map.html</td><td>نقشه تعاملی با فیلتر گروه و محله</td></tr>
-<tr><td>{SLUG}_neighborhood_indicators.csv</td><td>جدول شاخص هر محله: تراکم، دسترسی ۴۰۰ و ۸۰۰ متری، فضای سبز، طبقات</td></tr>
+<tr><td>{SLUG}_neighborhood_indicators.csv</td><td>جدول شاخص هر محله: تراکم، دسترسی ۲۰۰/۴۰۰/۸۰۰ متری و فاصله تا ایستگاه حمل‌ونقل عمومی، فضای سبز، طبقات</td></tr>
 <tr><td>{SLUG}_polygons.geojson</td><td>هندسه چندضلعی عوارض (ساختمان، فضای سبز و سایر)</td></tr>
+<tr><td>{SLUG}_buildings_ms.geojson</td><td>ردپای ساختمان‌ها از لایه Microsoft (پوشش کامل منطقه)</td></tr>
+<tr><td>{SLUG}_neighborhood_population.csv</td><td>جمعیت هر محله (برآورد شهرداری، نزدیک ۱۳۹۵)</td></tr>
+<tr><td>{SLUG}_transit_stops.csv</td><td>خطوط حمل‌ونقل عمومی و ترتیب ایستگاه‌ها</td></tr>
+<tr><td>{SLUG}_transit_lines.geojson</td><td>مسیر خطوط حمل‌ونقل برای GIS</td></tr>
+<tr><td>{SLUG}_gis_repo_neighborhood.csv</td><td>شاخص‌های محله از مخزن GIS: سرشماری، پهنه‌بندی، پارک، معابر و مترو</td></tr>
+<tr><td>{SLUG}_gis_repo_layers.csv</td><td>پوشش هر ۷۹ لایه مخزن GIS در منطقه ۱۱</td></tr>
+<tr><td>{SLUG}_gis_repo_region_stats.csv</td><td>آمار منطقه ۱۱ از جدول‌های مخزن GIS</td></tr>
+<tr><td>{SLUG}_gis_repo_layers.geojson</td><td>عارضه‌های استخراج‌شده از مخزن GIS برای GIS</td></tr>
+<tr><td>{SLUG}_houseprice.csv</td><td>سری ماهانه قیمت مسکن منطقه ۱۱ (بانک مرکزی)</td></tr>
 </table>
 </body></html>"""
 open(f"out/{SLUG}_report.html", "w", encoding="utf-8").write(report)
