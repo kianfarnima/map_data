@@ -359,6 +359,19 @@ if os.path.exists(_gis_path):
                     vals[k] = v
         GIS[name] = vals
 
+# Population basis.  The municipality table is the official figure of the
+# district.  Two neighborhoods have no row there, so their population comes
+# from the census-tract layer of the GIS repository.  The column "مبنای جمعیت"
+# names the basis of each row and "اختلاف مبناها (درصد)" shows the gap.
+POP_MUNI = dict(POP)
+for _name in POP_META.get("unmatched", []):
+    _cen = (GIS.get(_name) or {}).get("جمعیت نواحی سرشماری (نفر)")
+    if _cen:
+        POP[_name] = int(round(float(_cen)))
+BASIS_OFFICIAL = "رسمی منطقه (۱۳۹۵)"
+BASIS_MUNI = "شهرداری (۱۳۹۵)"
+BASIS_CENSUS = "سرشماری (نواحی)"
+
 stats = {n["name"]: {"floors": [], "footprint": 0.0, "floor_area": 0.0,
                      "buildings": 0, "levels_known": 0, "levels_n": 0,
                      "ms_footprint": 0.0, "ms_buildings": 0,
@@ -517,6 +530,15 @@ def build_row(name, area_km2, s, pts, extra, ms=True):
     floor_area = footprint * levels_used
     ha = area_km2 * 100
     pop = CENSUS_TOTAL if name == "کل منطقه" else POP.get(name)
+    cen = (GIS.get(name) or {}).get("جمعیت نواحی سرشماری (نفر)")
+    cen = int(round(float(cen))) if cen else None
+    if name == "کل منطقه":
+        basis = BASIS_OFFICIAL
+    elif name in POP_MUNI:
+        basis = BASIS_MUNI
+    else:
+        basis = BASIS_CENSUS
+    pop_diff = round((pop - cen) / cen * 100, 1) if (pop and cen) else ""
     health = sum(v for c, v in s["cats"].items() if c in SETS["سلامت"])
     edu = sum(v for c, v in s["cats"].items() if c in SETS["آموزش"])
     shop = sum(v for c, v in s["cats"].items() if c in SETS["خرید روزانه"])
@@ -528,6 +550,8 @@ def build_row(name, area_km2, s, pts, extra, ms=True):
         "محله": name,
         "مساحت (کیلومترمربع)": round(area_km2, 3),
         "جمعیت (نفر)": pop or "",
+        "مبنای جمعیت": basis,
+        "اختلاف مبناها (درصد)": pop_diff,
         "تراکم جمعیت (نفر در کیلومترمربع)": round(pop / area_km2) if pop else "",
         "تعداد ساختمان": s["ms_buildings"] if ms else s["buildings"],
         "تعداد ساختمان در OSM": s["buildings"],
@@ -578,11 +602,104 @@ for n in NB:
 rows.append(build_row("کل منطقه", dist_area, tot, grid_points(district_m),
                       GIS.get("کل منطقه", {})))
 
+# ---------------------------------------------------------------- population sensitivity
+# Two bases beside the official column: the census-tract layer and the 1403
+# district estimate split by the share of housing units of each neighborhood.
+# Ranks use density and 1 is the densest neighborhood.
+EST_1403 = 322571
+UNITS = {n["name"]: float((GIS.get(n["name"]) or {}).get("واحد مسکونی (نواحی سرشماری)") or 0)
+         for n in NB}
+_units_sum = sum(UNITS.values())
+P1403 = {n: (round(EST_1403 * UNITS[n] / _units_sum) if _units_sum else "") for n in UNITS}
+
+
+def _density(v, area):
+    try:
+        return float(v) / area if v and area else None
+    except (TypeError, ValueError):
+        return None
+
+
+D_A, D_B, D_C = {}, {}, {}
+for n in NB:
+    nm = n["name"]
+    D_A[nm] = _density(POP.get(nm), n["area_km2"])
+    D_B[nm] = _density((GIS.get(nm) or {}).get("جمعیت نواحی سرشماری (نفر)"), n["area_km2"])
+    D_C[nm] = _density(P1403.get(nm), n["area_km2"])
+
+
+def _rank_desc(d):
+    vals = sorted(((k, v) for k, v in d.items() if v is not None), key=lambda kv: -kv[1])
+    return {k: i + 1 for i, (k, _) in enumerate(vals)}
+
+
+R_A, R_B, R_C = _rank_desc(D_A), _rank_desc(D_B), _rank_desc(D_C)
+
+
+def _spearman(a, b):
+    keys = sorted(set(a) & set(b))
+    if len(keys) < 3:
+        return None
+    n = len(keys)
+    d2 = sum((a[k] - b[k]) ** 2 for k in keys)
+    return round(1 - 6 * d2 / (n * (n * n - 1)), 3)
+
+
+SHIFT = {n: max(abs(R_A[n] - R_B[n]), abs(R_A[n] - R_C[n]), abs(R_B[n] - R_C[n]))
+         for n in R_A}
+
+
+def _insert_after(d, anchor, items):
+    out = {}
+    for k, v in d.items():
+        out[k] = v
+        if k == anchor:
+            out.update(items)
+    return out
+
+
+_new_rows = []
+for r in rows:
+    nm = r["محله"]
+    if nm == "کل منطقه":
+        add = {"جمعیت برآورد ۱۴۰۳ (نفر)": EST_1403, "رتبه تراکم (شهرداری)": "",
+               "رتبه تراکم (سرشماری)": "", "رتبه تراکم (برآورد ۱۴۰۳)": "",
+               "بیشترین تغییر رتبه": "", "نفر بر واحد مسکونی (سرشماری)": ""}
+    else:
+        add = {
+            "جمعیت برآورد ۱۴۰۳ (نفر)": P1403.get(nm, ""),
+            "رتبه تراکم (شهرداری)": R_A.get(nm, ""),
+            "رتبه تراکم (سرشماری)": R_B.get(nm, ""),
+            "رتبه تراکم (برآورد ۱۴۰۳)": R_C.get(nm, ""),
+            "بیشترین تغییر رتبه": SHIFT.get(nm, ""),
+            "نفر بر واحد مسکونی (سرشماری)":
+                round(POP[nm] / UNITS[nm], 2) if (POP.get(nm) and UNITS.get(nm)) else "",
+        }
+    _new_rows.append(_insert_after(r, "اختلاف مبناها (درصد)", add))
+rows = _new_rows
+
 head = list(rows[0].keys())
 with open(f"out/{SLUG}_neighborhood_indicators.csv", "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=head)
     w.writeheader()
     w.writerows(rows)
+
+with open(f"out/{SLUG}_pop_sensitivity.csv", "w", newline="", encoding="utf-8-sig") as f:
+    w = csv.writer(f)
+    w.writerow(["محله", "مساحت (کیلومترمربع)", "جمعیت شهرداری (نفر)",
+                "جمعیت سرشماری (نفر)", "جمعیت برآورد ۱۴۰۳ (نفر)",
+                "تراکم شهرداری", "تراکم سرشماری", "تراکم برآورد ۱۴۰۳",
+                "رتبه شهرداری", "رتبه سرشماری", "رتبه برآورد ۱۴۰۳",
+                "بیشترین تغییر رتبه", "نفر بر واحد مسکونی (سرشماری)"])
+    for n in NB:
+        nm = n["name"]
+        w.writerow([nm, round(n["area_km2"], 3), POP.get(nm, ""),
+                    (GIS.get(nm) or {}).get("جمعیت نواحی سرشماری (نفر)", ""),
+                    P1403.get(nm, ""),
+                    round(D_A[nm]) if D_A[nm] else "", round(D_B[nm]) if D_B[nm] else "",
+                    round(D_C[nm]) if D_C[nm] else "", R_A.get(nm, ""), R_B.get(nm, ""),
+                    R_C.get(nm, ""), SHIFT.get(nm, ""),
+                    round(POP[nm] / UNITS[nm], 2) if (POP.get(nm) and UNITS.get(nm)) else ""])
 
 # indicators inside the neighborhood layer, for GIS use
 nbi = {r["محله"]: r for r in rows}
@@ -610,11 +727,29 @@ meta = {
     "transit_measures": [f"share within {TRANSIT_RADIUS} m", "mean distance to nearest stop (m)"],
     "population_source": POP_META.get("source", "") if POP else "",
     "population_matched": len(POP),
-    "population_unknown": POP_META.get("unmatched", []),
+    "population_unknown": [n for n in POP_META.get("unmatched", []) if n not in POP],
+    "population_basis": {"official": BASIS_MUNI,
+                        "filled_from_census": BASIS_CENSUS,
+                        "district_row": BASIS_OFFICIAL},
+    "population_filled": {n: POP[n] for n in POP_META.get("unmatched", []) if n in POP},
+    "population_sum_18": sum(POP[n["name"]] for n in NB if n["name"] in POP),
+    "population_district_official": CENSUS_TOTAL,
+    "population_estimate_1403": EST_1403,
+    "population_estimate_1403_basis":
+        "برآورد جمعیت ۱۴۰۳ منطقه (مخزن GIS)، تقسیم‌شده با سهم واحد مسکونی هر محله",
+    "pop_sensitivity": {
+        "rank_measure": "تراکم جمعیت (نفر در کیلومترمربع)، رتبه ۱ = متراکم‌ترین",
+        "spearman_municipality_census": _spearman(R_A, R_B),
+        "spearman_municipality_estimate1403": _spearman(R_A, R_C),
+        "spearman_census_estimate1403": _spearman(R_B, R_C),
+        "max_rank_shift": max(SHIFT.values()) if SHIFT else 0,
+        "neighborhoods_shift_3plus": [n for n, s in sorted(SHIFT.items(), key=lambda kv: -kv[1])
+                                      if s >= 3],
+    },
     "levels_known_buildings": sum(1 for f in build_feats if _levels(f["properties"])),
     "gis_repo_columns": len(GIS.get(next(iter(GIS), ""), {})) if GIS else 0,
     "gis_repo_source": "https://github.com/aminkalan/GIS (17_gis_repo.py)",
-    "note": "ستون‌های «مخزن GIS» از ۷۹ فایل shapefile و جدول‌های آماری مخزن aminkalan/GIS گرفته شدند و به همین جدول افزوده شدند. پلی‌گون‌ها، ساختمان‌ها و فضای سبز از PBF استخراج شدند؛ خروجی خام قبلی فقط نقطه مرکز داشت. ساختمان‌های چندضلعی از نوع relation هم از عضوهای راه ساخته شدند. پوشش ساختمان OSM در این محله‌ها کم است (۱۵۷۳ ساختمان)، پس تعداد و مساحت زیربنا از لایه Microsoft گرفته شد و تعداد OSM در ستون جدا آمده است. معابر و ساختمان‌ها از شمارش کاربری (POI) جدا شدند و دوبار شمرده نمی‌شوند. جمعیت هر محله برآورد شهرداری تهران (data.tehran.ir، نزدیک سرشماری ۱۳۹۵) است؛ ۱۶ محله ردیف دارند و برای آذربایجان و خرمشهر جمعیت خالی است، پس سرانه آن دو محاسبه نشده.",
+    "note": "ستون‌های «مخزن GIS» از ۷۹ فایل shapefile و جدول‌های آماری مخزن aminkalan/GIS گرفته شدند و به همین جدول افزوده شدند. پلی‌گون‌ها، ساختمان‌ها و فضای سبز از PBF استخراج شدند؛ خروجی خام قبلی فقط نقطه مرکز داشت. ساختمان‌های چندضلعی از نوع relation هم از عضوهای راه ساخته شدند. پوشش ساختمان OSM در این محله‌ها کم است (۱۵۷۳ ساختمان)، پس تعداد و مساحت زیربنا از لایه Microsoft گرفته شد و تعداد OSM در ستون جدا آمده است. معابر و ساختمان‌ها از شمارش کاربری (POI) جدا شدند و دوبار شمرده نمی‌شوند. جمعیت هر محله برآورد شهرداری تهران (data.tehran.ir، نزدیک سرشماری ۱۳۹۵) است. این عدد مبنای رسمی هر محله و مخرج همه شاخص‌های سرانه است. آذربایجان و خرمشهر در جدول شهرداری ردیف ندارند؛ جمعیت آن دو از لایه نواحی سرشماری مخزن GIS گرفته شد و ستون «مبنای جمعیت» این را نشان می‌دهد. ستون «اختلاف مبناها (درصد)» فاصله جمعیت شهرداری و نواحی سرشماری را در هر محله می‌دهد. جمع ۱۸ محله ۳۱۶٬۲۷۷ نفر است، ۲٫۷٪ بیشتر از جمعیت رسمی منطقه (۳۰۷٬۹۴۰)، چون آن دو محله از مبنای دوم پر شده‌اند.",
 }
 json.dump(meta, open("out/indicators_meta.json", "w"), ensure_ascii=False, indent=1)
 print(json.dumps(meta, ensure_ascii=False, indent=1))

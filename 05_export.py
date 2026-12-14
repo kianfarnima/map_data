@@ -51,6 +51,15 @@ TRANSIT_GEO = json.load(open(transit_geo_path)) if os.path.exists(transit_geo_pa
 POPMETA = json.load(open("out/population_meta.json")) \
     if os.path.exists("out/population_meta.json") else {}
 
+# population sensitivity and the Monirieh diagnosis (13_indicators.py, 18_pop_sensitivity.py)
+SENS_PATH = f"out/{SLUG}_pop_sensitivity.csv"
+SENS = list(csv.DictReader(open(SENS_PATH, encoding="utf-8-sig"))) \
+    if os.path.exists(SENS_PATH) else []
+SENS_META = json.load(open("out/pop_sensitivity_meta.json")) \
+    if os.path.exists("out/pop_sensitivity_meta.json") else {}
+IND_META = json.load(open("out/indicators_meta.json")) \
+    if os.path.exists("out/indicators_meta.json") else {}
+
 # GIS repository extraction (17_gis_repo.py)
 GIS_IND = list(csv.DictReader(open(f"out/{SLUG}_gis_repo_neighborhood.csv",
                                    encoding="utf-8-sig"))) \
@@ -373,9 +382,15 @@ body{margin:0;font-family:Tahoma,sans-serif;background:#f5f6f8}
 <script>
 var DATA=__DATA__, COL=__COL__, BD=__BD__, AREAS=__AREAS__, IND=__IND__, INDCOLS=__INDCOLS__, TRANSIT=__TRANSIT__;
 var map=L.map('map').setView([35.6857,51.4023],14);
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(map);
+var esriBase=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles &copy; <a href="https://www.esri.com">Esri</a> &mdash; Source: Esri, Maxar, Earthstar Geographics, and the GIS User Community'}).addTo(map);
+var esriLabels=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Labels &copy; Esri'}).addTo(map);
+var esriStreet=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles &copy; Esri'});
+var esriGray=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Tiles &copy; Esri'});
+L.control.layers({'تصویر ماهواره‌ای (Esri)':esriBase,'نقشه خیابان (Esri)':esriStreet,'خاکستری روشن (Esri)':esriGray},{'برچسب نام‌ها (Esri)':esriLabels},{position:'topleft',collapsed:false}).addTo(map);
+L.control.scale({imperial:false,position:'bottomright'}).addTo(map);
+L.geoJSON(BD,{style:{color:'#ffffff',weight:6,fill:false,opacity:.85}}).addTo(map);
 var bd=L.geoJSON(BD,{style:{color:'#c0392b',weight:3,fill:false,dashArray:'6 4'}}).addTo(map);
-var POPKEYS=['جمعیت (نفر)','تراکم جمعیت (نفر در کیلومترمربع)','تعداد ساختمان','سهم زیربنا از محله (درصد)','میانگین طبقات','سهم فضای سبز (درصد)','فضای سبز سرانه (مترمربع به ازای نفر)','طول معابر (کیلومتر)','تعداد کاربری (POI)','دسترسی ۴۰۰ متری: سلامت (درصد)','دسترسی ۴۰۰ متری: فضای سبز (درصد)'];
+var POPKEYS=['جمعیت (نفر)','مبنای جمعیت','جمعیت برآورد ۱۴۰۳ (نفر)','رتبه تراکم (شهرداری)','رتبه تراکم (سرشماری)','بیشترین تغییر رتبه','تراکم جمعیت (نفر در کیلومترمربع)','تعداد ساختمان','سهم زیربنا از محله (درصد)','میانگین طبقات','سهم فضای سبز (درصد)','فضای سبز سرانه (مترمربع به ازای نفر)','طول معابر (کیلومتر)','تعداد کاربری (POI)','دسترسی ۴۰۰ متری: سلامت (درصد)','دسترسی ۴۰۰ متری: فضای سبز (درصد)'];
 var PAL=['#fee5d9','#fcbba1','#fc9272','#fb6a4a','#cb181d'];
 var curCol='', BREAKS=[];
 function fmt(v){return Math.round(v*10)/10;}
@@ -529,10 +544,57 @@ match_txt = "، ".join(f"{k}: {v:,}" for k, v in mk.items())
 
 pop_rows = "".join(
     f"<tr><td>{html.escape(r['محله'])}</td><td>{r.get('جمعیت (نفر)') or '—'}</td>"
+    f"<td>{html.escape(str(r.get('مبنای جمعیت') or '—'))}</td>"
+    f"<td>{r.get('اختلاف مبناها (درصد)') if r.get('اختلاف مبناها (درصد)') != '' else '—'}</td>"
     f"<td>{r.get('تراکم جمعیت (نفر در کیلومترمربع)') or '—'}</td>"
     f"<td>{r.get('فضای سبز سرانه (مترمربع به ازای نفر)') or '—'}</td>"
     f"<td>{r.get('کاربری سلامت به ازای هزار نفر') or '—'}</td></tr>"
     for r in INDLIST if r.get("محله") != "کل منطقه")
+
+
+def _fmt(v):
+    try:
+        return f"{int(float(v)):,}"
+    except (TypeError, ValueError):
+        return "—"
+
+
+sens_rows = "".join(
+    f"<tr><td>{html.escape(r['محله'])}</td><td>{_fmt(r['جمعیت شهرداری (نفر)'])}</td>"
+    f"<td>{_fmt(r['جمعیت سرشماری (نفر)'])}</td><td>{_fmt(r['جمعیت برآورد ۱۴۰۳ (نفر)'])}</td>"
+    f"<td>{r['رتبه شهرداری'] or '—'}</td><td>{r['رتبه سرشماری'] or '—'}</td>"
+    f"<td>{r['رتبه برآورد ۱۴۰۳'] or '—'}</td><td>{r['بیشترین تغییر رتبه']}</td></tr>"
+    for r in SENS)
+PS = IND_META.get("pop_sensitivity", {})
+EST_1403 = int(IND_META.get("population_estimate_1403", 0) or 0)
+_rho_ab = PS.get("spearman_municipality_census")
+_rho_ac = PS.get("spearman_municipality_estimate1403")
+_rho_bc = PS.get("spearman_census_estimate1403")
+_maxshift = PS.get("max_rank_shift")
+_shift3 = sum(1 for r in SENS if int(r["بیشترین تغییر رتبه"] or 0) >= 3)
+SM = SENS_META.get("monirieh", {})
+_mon_muni = int(SM.get("municipality_pop") or 0)
+_mon_census = int(SM.get("census_pop_area_split") or 0)
+_mon_centroid = int(SM.get("census_pop_centroid") or 0)
+_mon_cov = SM.get("zone_coverage_pct", "")
+_mon_zones = SM.get("zones_touching", "")
+_mon_area = SM.get("area_km2", "")
+_mon_units = int(SM.get("housing_units") or 0)
+_mon_ppu = SM.get("persons_per_unit", "")
+_mon_cppu = SM.get("census_persons_per_unit", "")
+_dist_cppu = SM.get("district_census_persons_per_unit", "")
+_short = SM.get("district_census_shortfall_pct", "")
+_mon_gap = round((_mon_muni - _mon_census) / _mon_census * 100, 1) if _mon_census else ""
+_mon_zone_list = list(csv.DictReader(open(f"out/{SLUG}_monirieh_zones.csv",
+                                         encoding="utf-8-sig"))) \
+    if os.path.exists(f"out/{SLUG}_monirieh_zones.csv") else []
+mon_zone_rows = "".join(
+    f"<tr><td>{r['شناسه ناحیه']}</td><td>{_fmt(r['جمعیت ناحیه'])}</td>"
+    f"<td>{_fmt(r['واحد مسکونی ناحیه'])}</td><td>{_fmt(r['مساحت داخل محله (مترمربع)'])}</td>"
+    f"<td>{r['سهم مساحت داخل محله (درصد)']}٪</td>"
+    f"<td>{_fmt(r['جمعیت نسبت‌داده‌شده (نفر)'])}</td>"
+    f"<td>{r['مرکز ناحیه داخل محله']}</td></tr>"
+    for r in _mon_zone_list[:6])
 _tby = {r["شناسه OSM"]: r["حالت"] for r in TRANSIT_STOPS}
 _tmode = "، ".join(f"{k}: {v}" for k, v in Counter(_tby.values()).items())
 
@@ -643,15 +705,49 @@ tr:nth-child(even){{background:#f7f9fc}}
 </table>
 <h2>۸. جمعیت و حمل‌ونقل عمومی</h2>
 <p>جمعیت هر محله برآورد شهرداری تهران (data.tehran.ir) است و سال آن «نزدیک ۱۳۹۵» است.
-جمع {len([r for r in INDLIST if r.get("محله") != "کل منطقه" and r.get("جمعیت (نفر)")])} محله
-{_pop_sum:,} نفر است و با جمعیت سرشماری منطقه ({_census:,} نفر) هم‌خوان است.
-دو محله آذربایجان و خرمشهر در جدول منبع ردیف جدا ندارند، پس سرانه آن دو خالی است.</p>
-<table><tr><th>محله</th><th>جمعیت</th><th>تراکم (نفر در کیلومترمربع)</th>
+این عدد مبنای رسمی و مخرج همه شاخص‌های سرانه است. جمع {len([r for r in INDLIST if r.get("محله") != "کل منطقه" and r.get("جمعیت (نفر)")])} محله
+{_pop_sum:,} نفر است. جمعیت رسمی منطقه ({_census:,} نفر) با سرشماری ۱۳۹۵ هم‌خوان است؛
+جمع محله‌ها ۲٫۷٪ بیشتر است، چون آذربایجان و خرمشهر در جدول شهرداری ردیف ندارند و جمعیت
+آن‌ها از لایه نواحی سرشماری گرفته شد. ستون «مبنای جمعیت» مبنای هر ردیف را می‌گوید و
+ستون «اختلاف مبناها (درصد)» فاصله جمعیت شهرداری و نواحی سرشماری را.</p>
+<table><tr><th>محله</th><th>جمعیت</th><th>مبنای جمعیت</th><th>اختلاف مبناها (درصد)</th><th>تراکم (نفر در کیلومترمربع)</th>
 <th>فضای سبز سرانه (مترمربع به ازای نفر)</th><th>سلامت به ازای ۱۰۰۰ نفر</th></tr>{pop_rows}</table>
+<h3 style="color:#1f4e78">۸-ب. آزمون حساسیت: سه مبنای جمعیت</h3>
+<p>هر محله با سه مبنا جمعیت گرفت: جدول شهرداری (مبنای رسمی)، نواحی سرشماری مخزن GIS،
+و برآورد ۱۴۰۳ منطقه ({EST_1403:,} نفر) که با سهم واحد مسکونی هر محله تقسیم شد.
+رتبه‌ها بر پایه تراکم جمعیت است و رتبه ۱ یعنی متراکم‌ترین محله.</p>
+<p>همبستگی رتبه‌ها: شهرداری و سرشماری {_rho_ab}، شهرداری و برآورد ۱۴۰۳ {_rho_ac}،
+سرشماری و برآورد ۱۴۰۳ {_rho_bc}. {_shift3} محله سه رتبه یا بیشتر جابه‌جا می‌شوند؛
+بیشترین جابه‌جایی {_maxshift} رتبه است. یعنی رتبه محله‌ها به مبنای جمعیت وابسته است
+و باید مبنای هر عدد کنارش نوشته شود.</p>
+<table><tr><th>محله</th><th>جمعیت شهرداری</th><th>جمعیت سرشماری</th>
+<th>برآورد ۱۴۰۳</th><th>رتبه شهرداری</th><th>رتبه سرشماری</th><th>رتبه برآورد ۱۴۰۳</th>
+<th>بیشترین تغییر رتبه</th></tr>{sens_rows}</table>
+<h3 style="color:#1f4e78">۸-پ. ریشه اختلاف منیریه</h3>
+<p>منیریه بیشترین اختلاف دو مبنا را دارد: شهرداری {_mon_muni:,} نفر و نواحی سرشماری
+{_mon_census:,} نفر، یعنی {_mon_gap} درصد. سه آزمون نشان می‌دهد مرز علت این اختلاف نیست:</p>
+<ul>
+<li><b>پوشش:</b> {_mon_zones} ناحیه سرشماری {_mon_cov} درصد مساحت منیریه
+({_mon_area} کیلومترمربع) را می‌پوشانند. حفره پوششی ندارد.</li>
+<li><b>روش نسبت‌دهی:</b> اگر کل جمعیت هر ناحیه به محله‌ای داده شود که مرکز ناحیه در آن است،
+عدد {_mon_centroid:,} نفر می‌شود؛ نزدیک همان {_mon_census:,} نفر. پس تقسیم مساحتی خطا را نمی‌سازد.</li>
+<li><b>نفر بر واحد مسکونی:</b> {_mon_muni:,} نفر با {_mon_units:,} واحد مسکونی یعنی
+{_mon_ppu} نفر در هر واحد. همین عدد با جمعیت سرشماری {_mon_cppu} و در کل منطقه
+{_dist_cppu} است. عدد شهرداری از الگوی واحد مسکونی فاصله دارد.</li>
+</ul>
+<p>جمع لایه نواحی سرشماری در منطقه {_gis_census:,} نفر است، {_short} درصد کمتر از سرشماری
+۱۳۹۵ ({_census:,}). پس اختلاف از عددهای جمعیت می‌آید، نه از هندسه مرز. ۱۵ محله از ۱۶ محله‌ای
+که ردیف شهرداری دارند همین جهت را دارند. جدول زیر شش ناحیه بزرگ منیریه را نشان می‌دهد؛
+فهرست کامل ۲۰ ناحیه در فایل {SLUG}_monirieh_zones.csv است.</p>
+<table><tr><th>ناحیه</th><th>جمعیت</th><th>واحد مسکونی</th><th>مساحت داخل محله (m²)</th>
+<th>سهم مساحت در محله</th><th>جمعیت نسبت‌داده‌شده</th><th>مرکز داخل محله</th></tr>{mon_zone_rows}</table>
 <p>خطوط حمل‌ونقل عمومی از رابطه‌های مسیر OSM خوانده شدند: {len(_tby)} خط ({html.escape(_tmode)})
 و {len(TRANSIT_STOPS)} ایستگاه. ترتیب ایستگاه‌ها همان ترتیب عضوهای رابطه در OSM است.
 هر خط دو جهت جدا دارد. نقشه تعاملی این خطوط را با رنگ بنفش (مترو) و سبزآبی (اتوبوس) نشان می‌دهد
 و با انتخاب یک شاخص، هر محله را روی همان نقشه رنگ می‌کند.</p>
+<p>نقشه پایه تصویر ماهواره‌ای <b>Esri World Imagery</b> با لایه برچسب نام‌ها است.
+کلید لایه در گوشه نقشه سه نقشه پایه دارد: تصویر ماهواره‌ای، نقشه خیابان و خاکستری روشن.
+خط‌کش مقیاس هم در گوشه پایین راست نقشه است.</p>
 <h2>۹. داده‌های مخزن GIS (aminkalan/GIS)</h2>
 <p>مخزن <a href="https://github.com/aminkalan/GIS">aminkalan/GIS</a> در تاریخ تهیه بررسی شد:
 {len(GIS_LAYERS)} فایل shapefile و چند جدول آماری. {len(gis_feat)} لایه در منطقه ۱۱ عارضه

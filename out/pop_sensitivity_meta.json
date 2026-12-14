@@ -1,0 +1,18 @@
+{
+ "unit": "منیریه",
+ "monirieh": {
+  "area_km2": 0.999,
+  "municipality_pop": 26997,
+  "census_pop_area_split": 15290,
+  "census_pop_centroid": 15554,
+  "zone_coverage_pct": 100.0,
+  "zones_touching": 20,
+  "housing_units": 3875,
+  "persons_per_unit": 6.97,
+  "census_persons_per_unit": 3.95,
+  "district_persons_per_unit": 5.56,
+  "district_census_persons_per_unit": 4.22,
+  "district_census_shortfall_pct": 24.1
+ },
+ "note": "پوشش یعنی چه درصد از مساحت محله زیر نواحی سرشماری است. «مرکز ناحیه» روش دومی است که کل جمعیت یک ناحیه را به محله‌ای می‌دهد که مرکز آن در آن است."
+}

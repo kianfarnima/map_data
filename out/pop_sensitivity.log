@@ -1,0 +1,44 @@
+/workspace/chats/7aabc292edd72f1aeee04ec5/.venv/lib/python3.12/site-packages/shapefile.py:4177: UserWarning: Specified encoding: cp1256 different to encoding read from .cpg file: utf_8
+  warnings.warn(
+/workspace/chats/7aabc292edd72f1aeee04ec5/18_pop_sensitivity.py:77: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  g = transform(T_UTM, g)
+/workspace/chats/7aabc292edd72f1aeee04ec5/18_pop_sensitivity.py:46: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+  return transform(lambda x, y, z=None: to_m(x, y), g)
+census zones touching district: 132
+{
+ "unit": "منیریه",
+ "monirieh": {
+  "area_km2": 0.999,
+  "municipality_pop": 26997,
+  "census_pop_area_split": 15290,
+  "census_pop_centroid": 15554,
+  "zone_coverage_pct": 100.0,
+  "zones_touching": 20,
+  "housing_units": 3875,
+  "persons_per_unit": 6.97,
+  "census_persons_per_unit": 3.95,
+  "district_persons_per_unit": 5.56,
+  "district_census_persons_per_unit": 4.22,
+  "district_census_shortfall_pct": 24.1
+ },
+ "note": "پوشش یعنی چه درصد از مساحت محله زیر نواحی سرشماری است. «مرکز ناحیه» روش دومی است که کل جمعیت یک ناحیه را به محله‌ای می‌دهد که مرکز آن در آن است."
+}
+coverage by zone in Monirieh: 100.0 %
+مخصوص | 100.0 | 7.11 | 69.6 | 19455 | 11472
+منیریه | 100.0 | 6.97 | 76.6 | 26997 | 15290
+امیریه | 100.0 | 6.96 | 75.5 | 31062 | 17695
+فروزش - امیر بهادر | 100.0 | 6.9 | 64.0 | 24934 | 15202
+قلمستان - براداران جوادیان | 100.0 | 6.59 | 52.6 | 13184 | 8637
+آگاهی | 100.0 | 6.46 | 52.9 | 17407 | 11387
+اسکندری | 100.0 | 6.3 | 57.7 | 18600 | 11795
+شیخ هادی | 100.0 | 6.3 | 64.1 | 30541 | 18617
+عباسی | 100.0 | 5.79 | 3.6 | 17882 | 17254
+راه آهن | 100.0 | 5.3 | 26.1 | 12711 | 10078
+حر | 100.0 | 5.23 | 6.9 | 16444 | 15385
+هلال احمر | 100.0 | 5.13 | 18.6 | 11793 | 9947
+جمالزاده | 100.0 | 4.8 | 29.1 | 12840 | 9947
+انبار نفت | 100.0 | 4.6 | 0.7 | 12430 | 12342
+جمهوری | 100.0 | 4.32 | 17.2 | 12927 | 11033
+فلسطین - انقلاب | 100.0 | 3.78 | -5.4 | 12321 | 13017
+آذربایجان | 100.0 |  |  |  | 14544
+خرمشهر | 100.0 |  |  |  | 10205
